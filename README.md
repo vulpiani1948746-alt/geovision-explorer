@@ -44,7 +44,33 @@ scarica con `download_dataset.py`.
 | condition (giorno → notte/pioggia) | 23 | 37 | 0.892 (33/37) | 1.000 |
 | alternate (pari/dispari) | 30 | 30 | 0.800 (24/30) | 1.000 |
 
-Con 4 classi e 30–37 immagini questi numeri servono solo a verificare la pipeline.
+### Baseline visual-only su 25 luoghi vicini di MMS-VPR completo
+
+```bash
+python download_mms_subset.py      # scarica Images.tar.gz (2.1 GB), estrae 25 luoghi, cancella l'archivio
+python prepare_mms_subset.py       # split per video/data di origine, max 5 immagini per gruppo
+python baseline_visual.py --reference data/mms_full_reference --test data/mms_full_test --k 5 --out results/baseline_visual_mms25.csv
+```
+
+Luoghi: incroci N-1-\*, N-2-\*, N-3-\* e strade Eh-1-\*, Eh-2-\*, Eh-3-\* (prime tre righe della mappa).
+La maggior parte delle immagini sono frame di video (`IMG_0996_frame_155.jpg`): frame vicini sono
+quasi identici, quindi lo split raggruppa per video di origine (o per data, per le foto social).
+
+| Split | Reference | Test | Top-1 | Recall@5 |
+|---|---|---|---|---|
+| per video/data (senza leakage) | 1732 | 805 | **0.481** | 0.793 |
+| casuale per immagine (`--random`, con leakage) | 1764 | 773 | 0.580 | 0.865 |
+
+- Lo split casuale gonfia l'accuracy di circa 10 punti: il benchmark ufficiale usa uno split
+  casuale 80/20 (CLIP 0.885 su 208 luoghi, con classificatore addestrato), quindi i numeri non
+  sono direttamente confrontabili.
+- Il margine top1–top2 è un segnale di incertezza utile: mediana 0.033 sulle predizioni corrette,
+  0.013 su quelle sbagliate. Rispondendo solo sul 50% delle immagini più sicure l'accuracy sale a
+  0.622, sul 25% a 0.761.
+- Le immagini sono larghe 256 px: adatte al riconoscimento visivo, non all'OCR delle insegne.
+  Per l'OCR servono video propri a risoluzione piena.
+
+Con 4 classi e 30–37 immagini, i numeri del campione servono solo a verificare la pipeline.
 Su 4 errori dello split condition, 3 hanno un margine top1–top2 di circa 0.01: un primo indizio
 che il margine possa servire come segnale di incertezza per la fusione adattiva.
 Dettaglio per immagine in `results/`.
@@ -55,8 +81,10 @@ Dettaglio per immagine in `results/`.
 geovision-explorer/
 ├── data/                 # non versionata, vedi data/README.md
 ├── results/              # output degli esperimenti (CSV)
-├── download_dataset.py
+├── download_dataset.py         # campione MMS-VPR (4 luoghi)
 ├── prepare_dataset.py
+├── download_mms_subset.py      # 25 luoghi da MMS-VPR completo
+├── prepare_mms_subset.py
 ├── baseline_visual.py
 └── extract_frames.py
 ```
