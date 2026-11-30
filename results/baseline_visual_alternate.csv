@@ -1,0 +1,31 @@
+image,true,pred,correct,top1_score,margin_top1_top2,top3
+data/mms_test/Eh-12-7/02 Image street Eh-12-7_perspective 2_daytime.jpg,Eh-12-7,Eh-12-7,1,0.7867,0.006,Eh-12-7|N-14-1|Ev-1-8
+data/mms_test/Eh-12-7/04 Image street Eh-12-7_perspective 4_daytime.jpg,Eh-12-7,Eh-12-7,1,0.741,0.1128,Eh-12-7|Ev-1-8|S-1
+data/mms_test/Eh-12-7/06 Image street Eh-12-7_perspective 2_night.jpg,Eh-12-7,Eh-12-7,1,0.8125,0.083,Eh-12-7|N-14-1|Ev-1-8
+data/mms_test/Eh-12-7/08 Image street Eh-12-7_perspective 4_night.jpg,Eh-12-7,Eh-12-7,1,0.6687,0.0868,Eh-12-7|N-14-1|Ev-1-8
+data/mms_test/Ev-1-8/10 Image street Ev-1-8_perspective 2_sunny.jpg,Ev-1-8,Ev-1-8,1,0.8032,0.0133,Ev-1-8|N-14-1|Eh-12-7
+data/mms_test/Ev-1-8/12 Image street Ev-1-8_perspective 3_sunny.jpg,Ev-1-8,Ev-1-8,1,0.8384,0.0071,Ev-1-8|N-14-1|Eh-12-7
+data/mms_test/Ev-1-8/14 Image street Ev-1-8_perspective 1_night.jpg,Ev-1-8,Ev-1-8,1,0.766,0.0276,Ev-1-8|N-14-1|Eh-12-7
+data/mms_test/Ev-1-8/16 Image street Ev-1-8_perspective 3_night.jpg,Ev-1-8,N-14-1,0,0.7616,0.0223,N-14-1|Ev-1-8|Eh-12-7
+data/mms_test/N-14-1/18 Image node N-14-1_perspective 2_night.jpg,N-14-1,N-14-1,1,0.7487,0.126,N-14-1|S-1|Eh-12-7
+data/mms_test/N-14-1/20 Image node N-14-1_perspective 4_night.jpg,N-14-1,Ev-1-8,0,0.7061,0.0143,Ev-1-8|N-14-1|S-1
+data/mms_test/N-14-1/22 Image node N-14-1_perspective 1_daytime.jpg,N-14-1,N-14-1,1,0.6915,0.0045,N-14-1|Ev-1-8|Eh-12-7
+data/mms_test/N-14-1/24 Image node N-14-1_perspective 3_daytime.jpg,N-14-1,N-14-1,1,0.698,0.0387,N-14-1|Ev-1-8|S-1
+data/mms_test/N-14-1/26 Image node N-14-1_perspective 5_rain.jpg,N-14-1,Ev-1-8,0,0.6079,0.0009,Ev-1-8|N-14-1|S-1
+data/mms_test/N-14-1/28 Image node N-14-1_perspective 7_rain.jpg,N-14-1,N-14-1,1,0.7241,0.0154,N-14-1|Ev-1-8|S-1
+data/mms_test/N-14-1/30 Image node N-14-1_perspective 4_daytime.jpg,N-14-1,Ev-1-8,0,0.6834,0.0311,Ev-1-8|N-14-1|Eh-12-7
+data/mms_test/N-14-1/32 Image node N-14-1_perspective 1_night.jpg,N-14-1,N-14-1,1,0.7565,0.0709,N-14-1|S-1|Ev-1-8
+data/mms_test/S-1/Social media -temporal enhancement-S-1 2019 Event 2.jpg,S-1,S-1,1,0.6222,0.0069,S-1|N-14-1|Eh-12-7
+data/mms_test/S-1/Social media -temporal enhancement-S-1 2020 Event 1.jpg,S-1,S-1,1,0.6615,0.0481,S-1|N-14-1|Ev-1-8
+data/mms_test/S-1/Social media -temporal enhancement-S-1 2020 Event 3.jpg,S-1,N-14-1,0,0.6202,0.0145,N-14-1|S-1|Ev-1-8
+data/mms_test/S-1/Social media -temporal enhancement-S-1 2021 Event 1.jpg,S-1,S-1,1,0.5558,0.0272,S-1|N-14-1|Ev-1-8
+data/mms_test/S-1/Social media -temporal enhancement-S-1 2021 Event 3.jpg,S-1,N-14-1,0,0.5947,0.0082,N-14-1|S-1|Ev-1-8
+data/mms_test/S-1/Social media -temporal enhancement-S-1 2022 Event 1.jpg,S-1,S-1,1,0.6731,0.0944,S-1|N-14-1|Ev-1-8
+data/mms_test/S-1/Social media -temporal enhancement-S-1 2023 Event 3.jpg,S-1,S-1,1,0.721,0.084,S-1|N-14-1|Ev-1-8
+data/mms_test/S-1/Social media -temporal enhancement-S-1 2023 Event 5.jpg,S-1,S-1,1,0.7306,0.088,S-1|N-14-1|Eh-12-7
+data/mms_test/S-1/Social media -temporal enhancement-S-1 2023 Event 6.jpg,S-1,S-1,1,0.7577,0.0346,S-1|N-14-1|Ev-1-8
+data/mms_test/S-1/Social media -temporal enhancement-S-1 2024 Event 1.jpg,S-1,S-1,1,0.7248,0.076,S-1|N-14-1|Ev-1-8
+data/mms_test/S-1/Social media -temporal enhancement-S-1 2024 Event 2.jpg,S-1,S-1,1,0.6108,0.0878,S-1|Eh-12-7|Ev-1-8
+data/mms_test/S-1/Social media -temporal enhancement-S-1 2025 Event 1.jpg,S-1,S-1,1,0.8783,0.2405,S-1|Ev-1-8|N-14-1
+data/mms_test/S-1/Social media -temporal enhancement-S-1 2025 Event 3-2.jpg,S-1,S-1,1,0.8013,0.1032,S-1|N-14-1|Ev-1-8
+data/mms_test/S-1/Social media -temporal enhancement-S-1 2025 Event 4.jpg,S-1,S-1,1,0.6609,0.0707,S-1|Ev-1-8|N-14-1

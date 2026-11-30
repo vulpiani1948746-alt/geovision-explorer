@@ -10,6 +10,7 @@ data/*
 # Risultati generati (tenere solo quelli selezionati, se serve)
 results/*
 !results/.gitkeep
+!results/*.csv
 
 # Sistema
 .DS_Store
