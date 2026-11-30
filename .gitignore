@@ -1,0 +1,16 @@
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+
+# Dati: dataset, video e frame non vanno su GitHub (peso + privacy)
+data/*
+!data/README.md
+
+# Risultati generati (tenere solo quelli selezionati, se serve)
+results/*
+!results/.gitkeep
+
+# Sistema
+.DS_Store
+.ipynb_checkpoints/
