@@ -78,24 +78,37 @@ Con 4 classi e 30–37 immagini, i numeri del campione servono solo a verificare
 python prepare_rome.py      # foto -> data/rome_reference, fotogrammi dei video (1 ogni 0,5 s) -> data/rome_test
 python baseline_visual.py --reference data/rome_reference --test data/rome_test --k 3 --out results/rome_visual.csv
 python baseline_ocr.py      # EasyOCR + confronto con annotations/poi_names.csv
+python fusion_fixed.py      # fusione a pesi fissi, peso scelto leave-one-video-out
 ```
 
 Annotazioni: `annotations/rome_day1.csv` (file -> locale) e `annotations/poi_names.csv` (nomi e parole
-chiave delle insegne). Database: 16 locali con foto di riferimento (39 foto). Test: 400 fotogrammi da
-15 video di 12 locali. Calzedonia (P01) ha solo il video ed è usato come locale "sconosciuto".
+chiave delle insegne). Database: 15 locali con foto di riferimento (39 foto; bar e gelateria Pezzotti
+sono lo stesso locale, P04). Test: 400 fotogrammi da 15 video di 12 locali. Calzedonia (P01) ha solo il
+video ed è usato come locale "sconosciuto".
 
 | Metodo | Top-1 | Note |
 |---|---|---|
-| Visual-only (OpenCLIP) | **0.820** (328/400) | Recall@3 0.920; voto di maggioranza per video: 15/15 |
-| OCR-only (EasyOCR + fuzzy matching) | 0.585 (234/400) | risponde sul 64,2% dei fotogrammi; quando risponde è giusto al 91,1% |
-| Oracolo (giusto se almeno uno dei due è giusto) | 0.898 (359/400) | limite superiore per una fusione |
+| A. Visual-only (OpenCLIP) | 0.820 (328/400) | Recall@3 0.920; voto di maggioranza per video: 15/15 |
+| B. OCR-only (EasyOCR + fuzzy matching) | 0.600 (240/400) | risponde sul 65% dei fotogrammi; quando risponde è giusto al 92,3% |
+| C. Fusione fissa, alpha = 0.5 | 0.858 | |
+| C. Fusione fissa, alpha scelto leave-one-video-out | **0.887** | alpha scelto = 0.1 per tutti i video |
+| Oracolo (giusto se almeno uno dei due è giusto) | 0.900 (360/400) | limite superiore per una fusione |
+
+Fusione: `P = alpha * softmax(sim/0.01) + (1 - alpha) * softmax(score_ocr)`. Quando l'OCR non legge
+nessun nome la parte testuale è uniforme e la decisione resta al visivo. Il peso alpha è scelto con
+leave-one-video-out (per ogni video, il migliore sugli altri 14), quindi non sul test.
 
 Osservazioni:
-- I due metodi sbagliano in casi diversi: in 31 fotogrammi l'OCR è giusto e il visivo sbagliato.
-  Una fusione ben fatta può quindi superare entrambi.
-- Errori visivi: molti fotogrammi finiscono su Il Fagottino (P07), che ha 4 foto di riferimento.
-- Errori OCR: insegne con caratteri stilizzati o inclinate non vengono lette (Bonfellino P17, Il Cannolo
-  P18); parole comuni a più locali ("gastronomia") causano confusione (P07, P19 -> P12).
+- I due metodi sbagliano in casi diversi: in 32 fotogrammi l'OCR è giusto e il visivo sbagliato.
+  La fusione fissa recupera quasi tutto lo spazio fino all'oracolo (0.887 contro 0.900).
+- La fusione fissa con softmax si adatta già in parte da sola: se l'OCR non legge nulla, conta solo il
+  visivo. Il metodo adattivo (Esperimento D) dovrà quindi battere 0.887, non 0.820.
+- Errori rimasti: quasi tutti finiscono su Il Fagottino (P07), che ha 4 foto di riferimento e una
+  facciata generica (35 errori su 45).
+- Errori OCR: insegne con caratteri stilizzati o inclinate non vengono lette (Bonellino P17, Il Cannolo
+  Siciliano P18); parole comuni a più locali ("gastronomia") causano confusione.
+- "Moca" sull'insegna del bar Pezzotti è il marchio del caffè, non il nome del locale: i loghi dei
+  fornitori possono comparire su più locali e ingannare l'OCR.
 - Per Calzedonia (sconosciuto) il punteggio visivo è più basso (mediana 0.638 contro 0.733 dei locali
   noti): una soglia può servire a rifiutare i locali sconosciuti.
 - Foto e video sono della stessa uscita: risultati ottimistici. La valutazione finale va fatta con
@@ -126,7 +139,7 @@ geovision-explorer/
 | 2 | Dataset ristoranti (10–20 POI, split per sessione) | uscita 1 fatta, manca la notte |
 | 3 | Miglioramento baseline visiva | da fare |
 | 4 | Baseline OCR-only | prima versione fatta |
-| 5 | Fusione a pesi fissi | da fare |
+| 5 | Fusione a pesi fissi | prima versione fatta (0.887) |
 | 6 | Adaptive fusion (contributo) | da fare |
 | 7+ | Video, multi-POI, demo | estensioni |
 

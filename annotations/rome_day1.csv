@@ -4,14 +4,14 @@ IMG_9020.MOV,video,P02,Bar Gelateria,day1,verticale
 IMG_9021.HEIC,photo,P02,Bar Gelateria,day1,
 IMG_9022.MOV,video,P03,Kebabone,day1,
 IMG_9023.HEIC,photo,P03,Kebabone,day1,
-IMG_9024.HEIC,photo,P04,Pezzotti Gelateria,day1,
-IMG_9025.HEIC,photo,P04,Pezzotti Gelateria,day1,occlusione: auto in primo piano
-IMG_9026.MOV,video,P04,Pezzotti Gelateria,day1,insegna coperta da piante e semaforo
-IMG_9027.HEIC,photo,P05,Bar (insegna Caffè Moca),day1,"nome da verificare; nessun video; Moca è il marchio del caffè, non il nome del bar"
-IMG_9028.HEIC,photo,P05,Bar (insegna Caffè Moca),day1,"controluce; Moca è il marchio del caffè, non il nome del bar"
-IMG_9029.MOV,video,P06,A Casa di Lele?,day1,nome da verificare
-IMG_9030.HEIC,photo,P06,A Casa di Lele?,day1,
-IMG_9031.HEIC,photo,P06,A Casa di Lele?,day1,
+IMG_9024.HEIC,photo,P04,Pezzotti (Bar Gelateria),day1,
+IMG_9025.HEIC,photo,P04,Pezzotti (Bar Gelateria),day1,occlusione: auto in primo piano
+IMG_9026.MOV,video,P04,Pezzotti (Bar Gelateria),day1,insegna coperta da piante e semaforo
+IMG_9027.HEIC,photo,P04,Pezzotti (Bar Gelateria),day1,lato bar di Pezzotti (insegna Caffè Moca BAR)
+IMG_9028.HEIC,photo,P04,Pezzotti (Bar Gelateria),day1,lato bar di Pezzotti (insegna Caffè Moca BAR); controluce
+IMG_9029.MOV,video,P06,A Casa di Ale,day1,
+IMG_9030.HEIC,photo,P06,A Casa di Ale,day1,
+IMG_9031.HEIC,photo,P06,A Casa di Ale,day1,
 IMG_9032.MOV,video,P07,Il Fagottino,day1,
 IMG_9033.HEIC,photo,P07,Il Fagottino,day1,
 IMG_9034.HEIC,photo,P07,Il Fagottino,day1,
@@ -27,11 +27,11 @@ IMG_9043.HEIC,photo,P10,Pane & Vino Alimentari,day1,
 IMG_9044.HEIC,photo,P10,Pane & Vino Alimentari,day1,
 IMG_9045.HEIC,photo,P11,Professione Casa,day1,a destra anche Garden Bar
 IMG_9046.HEIC,photo,P12,Garden Bar,day1,
-IMG_9047.MOV,video,P13,Osteria,day1,riflesso del sole; nome completo da verificare
-IMG_9048.MOV,video,P13,Osteria,day1,persone davanti
-IMG_9049.HEIC,photo,P13,Osteria,day1,
-IMG_9050.HEIC,photo,P13,Osteria,day1,
-IMG_9051.HEIC,photo,P13,Osteria,day1,
+IMG_9047.MOV,video,P13,Osteria degli Ubertini,day1,riflesso del sole
+IMG_9048.MOV,video,P13,Osteria degli Ubertini,day1,persone davanti
+IMG_9049.HEIC,photo,P13,Osteria degli Ubertini,day1,
+IMG_9050.HEIC,photo,P13,Osteria degli Ubertini,day1,
+IMG_9051.HEIC,photo,P13,Osteria degli Ubertini,day1,
 IMG_9052.MOV,video,P14,California Cookhouse,day1,
 IMG_9053.MOV,video,P14,California Cookhouse,day1,occlusione: auto in primo piano
 IMG_9054.HEIC,photo,P14,California Cookhouse,day1,occlusione: auto
@@ -44,14 +44,14 @@ IMG_9060.HEIC,photo,P15,Pinsa & Fantasia,day1,da lontano; auto in primo piano
 IMG_9061.HEIC,photo,P15,Pinsa & Fantasia,day1,da lontano; auto in primo piano
 IMG_9062.HEIC,photo,MULTI,P16+P17,day1,da lontano; palo in primo piano
 IMG_9063.HEIC,photo,MULTI,P16+P17,day1,da lontano; palo in primo piano
-IMG_9064.HEIC,photo,MULTI,P16+P17,day1,Bar Roxy e Bonfellino affiancati
-IMG_9065.HEIC,photo,MULTI,P16+P17,day1,Bar Roxy e Bonfellino affiancati
-IMG_9066.MOV,video,P17,Bonfellino?,day1,nome da verificare
-IMG_9067.HEIC,photo,P17,Bonfellino?,day1,
-IMG_9068.HEIC,photo,P17,Bonfellino?,day1,
-IMG_9069.HEIC,photo,P17,Bonfellino?,day1,occlusione: foglie e cassonetti
-IMG_9070.HEIC,photo,P17,Bonfellino?,day1,occlusione: foglie e cassonetti
-IMG_9071.HEIC,photo,P17,Bonfellino?,day1,da lontano; auto in primo piano
+IMG_9064.HEIC,photo,MULTI,P16+P17,day1,Bar Roxy e Bonellino affiancati
+IMG_9065.HEIC,photo,MULTI,P16+P17,day1,Bar Roxy e Bonellino affiancati
+IMG_9066.MOV,video,P17,Bonellino,day1,
+IMG_9067.HEIC,photo,P17,Bonellino,day1,
+IMG_9068.HEIC,photo,P17,Bonellino,day1,
+IMG_9069.HEIC,photo,P17,Bonellino,day1,occlusione: foglie e cassonetti
+IMG_9070.HEIC,photo,P17,Bonellino,day1,occlusione: foglie e cassonetti
+IMG_9071.HEIC,photo,P17,Bonellino,day1,da lontano; auto in primo piano
 IMG_9072.MOV,video,P18,Il Cannolo Siciliano,day1,
 IMG_9073.HEIC,photo,P18,Il Cannolo Siciliano,day1,
 IMG_9074.HEIC,photo,P18,Il Cannolo Siciliano,day1,
