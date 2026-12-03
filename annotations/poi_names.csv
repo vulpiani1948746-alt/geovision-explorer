@@ -3,12 +3,12 @@ P01,Calzedonia,calzedonia
 P02,Bar Gelateria,bar gelateria
 P03,Kebabone,kebabone;kebab
 P04,Pezzotti Gelateria,pezzotti;gelateria
-P05,Bar (moca?),moca;bar
+P05,Bar (insegna Caffè Moca),bar;moca
 P06,A Casa di Lele?,a casa di;pizza fritti;fatti a mano
-P07,Il Fagottino,fagottino;bistrot caffetteria;cocktail bar pizzeria
+P07,Il Fagottino,fagottino;dolce salato;bar gastronomia;bistrot caffetteria;cocktail bar pizzeria
 P08,Pizza Light,pizza light;filetti di baccala
-P09,Fabozzi / Macelleria,fabozzi;macelleria
-P10,Pane & Vino Alimentari,pane vino;alimentari
+P09,Onoranze Funebri Fabozzi,fabozzi;onoranze funebri
+P10,Pane & Vino Alimentari,pane vino;alimentari;prodotti sardi
 P11,Professione Casa,professione casa
 P12,Garden Bar,garden bar;caffetteria gastronomia
 P13,Osteria,osteria
@@ -16,5 +16,5 @@ P14,California Cookhouse,california cookhouse;burgers burritos;poke bowls tacos
 P15,Pinsa & Fantasia,pinsa fantasia;friggitoria;tavola calda
 P16,Bar Roxy,bar roxy
 P17,Bonfellino?,bonfellino
-P18,Il Cannolo (Gelateria Pasticceria),il cannolo;gelateria pasticceria caffetteria
+P18,Il Cannolo Siciliano,cannolo siciliano;gelateria pasticceria caffetteria
 P19,Corsetti Gastronomia,corsetti;gastronomia

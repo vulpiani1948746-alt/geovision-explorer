@@ -81,13 +81,13 @@ python baseline_ocr.py      # EasyOCR + confronto con annotations/poi_names.csv
 ```
 
 Annotazioni: `annotations/rome_day1.csv` (file -> locale) e `annotations/poi_names.csv` (nomi e parole
-chiave delle insegne). Database: 17 locali con foto di riferimento (40 foto). Test: 400 fotogrammi da
+chiave delle insegne). Database: 16 locali con foto di riferimento (39 foto). Test: 400 fotogrammi da
 15 video di 12 locali. Calzedonia (P01) ha solo il video ed è usato come locale "sconosciuto".
 
 | Metodo | Top-1 | Note |
 |---|---|---|
 | Visual-only (OpenCLIP) | **0.820** (328/400) | Recall@3 0.920; voto di maggioranza per video: 15/15 |
-| OCR-only (EasyOCR + fuzzy matching) | 0.542 (217/400) | risponde sul 63,5% dei fotogrammi; quando risponde è giusto all'85,4% |
+| OCR-only (EasyOCR + fuzzy matching) | 0.585 (234/400) | risponde sul 64,2% dei fotogrammi; quando risponde è giusto al 91,1% |
 | Oracolo (giusto se almeno uno dei due è giusto) | 0.898 (359/400) | limite superiore per una fusione |
 
 Osservazioni:

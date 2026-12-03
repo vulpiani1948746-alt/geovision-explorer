@@ -1,28 +1,28 @@
 image,true,pred,correct,top1_score,margin_top1_top2,top3,ocr_text
-data/rome_test/P02/IMG_9020_t000.00s.jpg,P02,P02,1,1.1683,0.0,P02:1.17|P05:1.17|P07:1.17,Ga1 | 4 | 51 | 2M | Hn | MoP | @6 | Col' | Re- | BAR | CECA | STuk | N21l
-data/rome_test/P02/IMG_9020_t000.50s.jpg,P02,P02,1,1.6001,0.0,P02:1.60|P05:1.60|P07:1.60,9 | N | 2/ | @ | So: | Areiabad | BAR | CelAre | STuk | MOe
-data/rome_test/P02/IMG_9020_t001.00s.jpg,P02,P02,1,1.6446,0.0,P02:1.64|P05:1.64|P07:1.64,MOP | 8k | Vo^ | 15 | Auanded | BAR | CelAe | Stul
-data/rome_test/P02/IMG_9020_t001.50s.jpg,P02,P02,1,1.6432,0.0,P02:1.64|P05:1.64|P07:1.64,8 | J0 | Foic | 4rti58sr | BAR | CeCAIEN
-data/rome_test/P02/IMG_9020_t002.00s.jpg,P02,P02,1,1.3485,0.0,P02:1.35|P05:1.35|P07:1.35,5 | on3od | BAR | CelAen
-data/rome_test/P02/IMG_9020_t002.50s.jpg,P02,P02,1,1.62,0.0,P02:1.62|P05:1.62|P07:1.62,BAR | CeLer | Rap
-data/rome_test/P02/IMG_9020_t003.00s.jpg,P02,P02,1,1.3168,0.0,P02:1.32|P05:1.32|P07:1.32,BAR | CecAerA | Rapido: | 'LULARI -
+data/rome_test/P02/IMG_9020_t000.00s.jpg,P02,P02,1,1.134,0.0,P02:1.13|P05:1.13|P07:1.13,Ga1 | 4 | 51 | 2M | Hn | MoP | @6 | Col' | Re- | BAR | CECA | STuk | N21l
+data/rome_test/P02/IMG_9020_t000.50s.jpg,P02,P02,1,1.553,0.0,P02:1.55|P05:1.55|P07:1.55,9 | N | 2/ | @ | So: | Areiabad | BAR | CelAre | STuk | MOe
+data/rome_test/P02/IMG_9020_t001.00s.jpg,P02,P02,1,1.5962,0.0,P02:1.60|P05:1.60|P07:1.60,MOP | 8k | Vo^ | 15 | Auanded | BAR | CelAe | Stul
+data/rome_test/P02/IMG_9020_t001.50s.jpg,P02,P02,1,1.5948,0.0,P02:1.59|P05:1.59|P07:1.59,8 | J0 | Foic | 4rti58sr | BAR | CeCAIEN
+data/rome_test/P02/IMG_9020_t002.00s.jpg,P02,P02,1,1.3089,0.0,P02:1.31|P05:1.31|P07:1.31,5 | on3od | BAR | CelAen
+data/rome_test/P02/IMG_9020_t002.50s.jpg,P02,P02,1,1.5723,0.0,P02:1.57|P05:1.57|P07:1.57,BAR | CeLer | Rap
+data/rome_test/P02/IMG_9020_t003.00s.jpg,P02,P02,1,1.278,0.0,P02:1.28|P05:1.28|P07:1.28,BAR | CecAerA | Rapido: | 'LULARI -
 data/rome_test/P02/IMG_9020_t003.50s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,4RI | Cecer | Rahido: | Rnite ) | LLULARI - | 'Tablet
 data/rome_test/P02/IMG_9020_t004.00s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"7 | CecaTer | Rahido: | Raazlotel | ""LLULARI  | Tablet _"
 data/rome_test/P02/IMG_9020_t004.50s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,CECALERM | Rapido: | Rraniere € | 'ELLULARI | TablET _
 data/rome_test/P02/IMG_9020_t005.00s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,CecaT | ERu | Rakido; | Raaarore | CELLULARI- | TABLE
 data/rome_test/P02/IMG_9020_t005.51s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,CELATERMD | Ira | Rapidg | CELLULARI
 data/rome_test/P02/IMG_9020_t006.01s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,2 | [e91 | R | CEI | CELATERW
-data/rome_test/P02/IMG_9020_t006.51s.jpg,P02,P02,1,0.4659,0.0,P02:0.47|P04:0.47|P18:0.47,IR | GELATERI | 777gs]
-data/rome_test/P02/IMG_9020_t007.01s.jpg,P02,P02,1,0.7974,0.0,P02:0.80|P04:0.80|P18:0.80,HR | CELATERIA | 0n8e
-data/rome_test/P02/IMG_9020_t007.51s.jpg,P02,P02,1,0.4984,0.0,P02:0.50|P04:0.50|P18:0.50,B4R | @ELATERIA
-data/rome_test/P02/IMG_9020_t008.01s.jpg,P02,P02,1,0.354,0.0,P02:0.35|P04:0.35|P18:0.35,B4R | GELTERI
+data/rome_test/P02/IMG_9020_t006.51s.jpg,P02,P02,1,0.4533,0.0,P02:0.45|P04:0.45|P18:0.45,IR | GELATERI | 777gs]
+data/rome_test/P02/IMG_9020_t007.01s.jpg,P02,P02,1,0.7759,0.0,P02:0.78|P04:0.78|P18:0.78,HR | CELATERIA | 0n8e
+data/rome_test/P02/IMG_9020_t007.51s.jpg,P02,P02,1,0.4849,0.0,P02:0.48|P04:0.48|P18:0.48,B4R | @ELATERIA
+data/rome_test/P02/IMG_9020_t008.01s.jpg,P02,P02,1,0.3444,0.0,P02:0.34|P04:0.34|P18:0.34,B4R | GELTERI
 data/rome_test/P02/IMG_9020_t008.51s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,BdRI | @ELATERM
 data/rome_test/P02/IMG_9020_t009.01s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,B4R | CELTERM
 data/rome_test/P02/IMG_9020_t009.51s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,BdRI | ElTERH
 data/rome_test/P02/IMG_9020_t010.01s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,C=l | R | CELTERH | Ra
 data/rome_test/P02/IMG_9020_t010.51s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,J7 | CELLUL | CELTERA | Rah
 data/rome_test/P02/IMG_9020_t011.01s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,3 | CELLULAF | CELTERA | Rapid
-data/rome_test/P02/IMG_9020_t011.51s.jpg,P02,P02,1,0.4132,0.0,P02:0.41|P04:0.41|P18:0.41,CELLULARI | GELTERA | Rapidol
+data/rome_test/P02/IMG_9020_t011.51s.jpg,P02,P02,1,0.4021,0.0,P02:0.40|P04:0.40|P18:0.40,CELLULARI | GELTERA | Rapidol
 data/rome_test/P02/IMG_9020_t012.01s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,2547EE4 | CELLULARI | Rapido
 data/rome_test/P02/IMG_9020_t012.51s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,2475EA | Rahido | CELLULARI
 data/rome_test/P02/IMG_9020_t013.01s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,5EEA | Rapido | CELLULARI | TA | Ripars
@@ -30,126 +30,126 @@ data/rome_test/P02/IMG_9020_t013.51s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00
 data/rome_test/P02/IMG_9020_t014.01s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,ESAI | Rapido | CELLULARi | TABL
 data/rome_test/P02/IMG_9020_t014.51s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,EA | 74881 | Rapido | CELLULARI
 data/rome_test/P02/IMG_9020_t015.01s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,~E | 9a9a7 | Rapido | R | CELLULARI
-data/rome_test/P03/IMG_9022_t000.00s.jpg,P03,P03,1,1.7,1.7,P03:1.70|P02:0.00|P04:0.00,L HOA | [Spe | erhwieTaNn | JABO} | %Ao | 7ae01e | Kebabone | RALARED | 81anerMA
-data/rome_test/P03/IMG_9022_t000.50s.jpg,P03,P03,1,1.5855,1.5855,P03:1.59|P02:0.00|P04:0.00,[Spe | A #tpA | ersMHEAHn | 'Jaboh | EE | cino | 2243 | 4eaeue | 1AFE | Kebabone | Invirya | BALAREG  | SHAWERMAE
-data/rome_test/P03/IMG_9022_t001.00s.jpg,P03,P03,1,1.9389,1.9389,P03:1.94|P02:0.00|P04:0.00,"1spl | 1904 | Jiryswiceun | M6o | ciavo | 243 | 4ae91E | ""JABONF | Kebabone | RALAFE | SANERE"
-data/rome_test/P03/IMG_9022_t001.50s.jpg,P03,P03,1,1.999,1.999,P03:2.00|P02:0.00|P04:0.00,"Kigapne | 94 | Gain | cavo | ""243 | 4713A9 | Kebabone | 5ALASE | SHAWERMAE"
-data/rome_test/P03/IMG_9022_t002.00s.jpg,P03,P03,1,1.4953,1.4953,P03:1.50|P02:0.00|P04:0.00,VL: | AE BOIE | Jain | BAbONe | Qvo | 71991 | ALAFED | Kebabone | AWerVA | FALAFE | @awerVa
-data/rome_test/P03/IMG_9022_t002.50s.jpg,P03,P03,1,2.6711,2.6711,P03:2.67|P02:0.00|P04:0.00,OVE | J1 | Ichri | BAbohe | 41AE911 | 'ALAFEDE | KEBABON | JAWiERyAE | FALATE | 4AWER
-data/rome_test/P03/IMG_9022_t003.00s.jpg,P03,P03,1,0.776,0.776,P03:0.78|P02:0.00|P04:0.00,DVG | 'qeio | MR | ebaBoNE | K1sae01E | MANCb | BABONF | YALAFEDE | JAWERVAE | FALAFED | IMErMA+
-data/rome_test/P03/IMG_9022_t003.51s.jpg,P03,P03,1,0.774,0.774,P03:0.77|P02:0.00|P04:0.00,IEQWG | #dBOÉ | 333e | obiju | 'ai | Suarh | 'BARONE | K1AME | IerPAuC | 7ACARE | JAWMIERMAE | KeBABONE | EAlATED
-data/rome_test/P03/IMG_9022_t004.01s.jpg,P03,P03,1,1.5097,1.5097,P03:1.51|P02:0.00|P04:0.00,QIOT | FÉyopE | ondl 2u8 | 2676 | yerueogeo  | K1AEDIE | 'BABONF | JALAREL  | Ha9nirvae | KeBABONE | 09isu
-data/rome_test/P03/IMG_9022_t004.51s.jpg,P03,P03,1,1.1275,1.1275,P03:1.13|P02:0.00|P04:0.00,EOr | EabonE | 9676 7 Hoa | vrrubdagyeuo | 5816 | 69  | mk | Mo | KEAME | obhds | 'BABONE | ;ALAREL | HAWNEERVAE | KeBABONE =
-data/rome_test/P03/IMG_9022_t005.01s.jpg,P03,P03,1,2.371,2.371,P03:2.37|P02:0.00|P04:0.00,OH | íonponf | Yeribuiqalo  | ohnul 209 | Knrk | 0AME | EBABONE | HALAREE | HAWiERVAE | KEBABONE | FALAFEL | GHANERMA
-data/rome_test/P03/IMG_9022_t005.51s.jpg,P03,P03,1,1.4173,1.4173,P03:1.42|P02:0.00|P04:0.00,EXFTVE | ELPOIE | Yerubukials | 1E=E | redal | ebabowe | FALATE  | BANerva | KEBABONE | FALAFEL | SAXER
-data/rome_test/P03/IMG_9022_t006.01s.jpg,P03,P03,1,2.53,2.53,P03:2.53|P02:0.00|P04:0.00,ETR | Upedal' | (bibdiciaio | 2616 | 89: | 1TME | Ao4 | EBABONE | FALAFE | HAMiERMA | KEBABONE | FALAFEL | JAWErMA
-data/rome_test/P03/IMG_9022_t006.51s.jpg,P03,P03,1,2.0197,2.0197,P03:2.02|P02:0.00|P04:0.00,7us7u] | EET5OIE | EsdBoh > | Speddl | Fahbdaghalo | D | Kerasok | FEAQIE | e | 'EBABONE | FALARED | {HIAWNEERMAE | KEBABONE | FALAFEG | ATERMVA
-data/rome_test/P03/IMG_9022_t007.01s.jpg,P03,P03,1,1.2136,1.2136,P03:1.21|P02:0.00|P04:0.00,7tan | EEOIF | EBdBOnE | Specla | pdaqhelo | WS | '(EBABONE | [FMIE | 78i | Kerhbche | FALAFED | SHAWERVA E | KEBABONE | FALAFEL | EPMA
-data/rome_test/P03/IMG_9022_t007.51s.jpg,P03,P03,1,2.2143,2.2143,P03:2.21|P02:0.00|P04:0.00,Yascuntu) | ~Keaasonoi | N | Speclal  | Ichello | 'KEBABOIE | Kebabohe | [ZMQIE | FALATEL | SH[AWERMAE | KEBABONE | RALAFED | @MA
-data/rome_test/P03/IMG_9022_t008.01s.jpg,P03,P03,1,2.2876,2.2876,P03:2.29|P02:0.00|P04:0.00,Yosantm] | Jnl | VEDIE | EbubonE | Speclal | Ke8 Lu Q7eilo | Ms | KEBABONE | Kebabohe | veBABONE | [EM | FALATEL | SHAMERMA; | VAFEL
-data/rome_test/P03/IMG_9022_t008.51s.jpg,P03,P03,1,2.3657,2.3657,P03:2.37|P02:0.00|P04:0.00,Ynsa | EBdBOnE | TFDIE | 4 | Speclal | KEBAB Dhean *0 | Wcs | KEBABONE | Kebaboke = | {EBABONE | KFF91 | FALAFEL | @IAMERMA | AFEL
-data/rome_test/P03/IMG_9022_t009.01s.jpg,P03,P03,1,2.1219,2.1219,P03:2.12|P02:0.00|P04:0.00,Girsa-n | Vcnsur  | Aaruo | E9abone | EEEoIE | 4 | KEBAG DIAC | Mss | KEBABONE | Kebabohe | BONE | KEQ1 | Speclal | GEAERVA | BALATEL | MTNAERMA
-data/rome_test/P03/IMG_9022_t009.51s.jpg,P03,P03,1,2.7644,2.7644,P03:2.76|P02:0.00|P04:0.00,"""(nsa_T | Vonsure | Albrme | JabonETS | 54 | Speclal | KEBABbIAG] = | MS | KEBABONE | Kebabone | K44391 | Balas | Sra | FALAFED | TMERMA}"
-data/rome_test/P03/IMG_9022_t010.01s.jpg,P03,P03,1,2.8064,2.8064,P03:2.81|P02:0.00|P04:0.00,(Érsa wiT | une | Esdbone | SPO | 5 | ISpedal | KEBAB @ AGNFI_G | W | KEBABONE | iibnme | one | KE+EM1 | SEA | FALAFEL | GHAMERMA;
-data/rome_test/P03/IMG_9022_t010.52s.jpg,P03,P03,1,3.707,3.707,P03:3.71|P02:0.00|P04:0.00,4/5M1 | (uusa tsu) | A | alarmo | rone  | 1 | Speclal | KEBAB D] AGNELLQ | Ws | KEBABONE | Kebabone | Galan | FALAFED | SHAAERMAE | @HAMERMA
-data/rome_test/P03/IMG_9022_t011.02s.jpg,P03,P03,1,2.7677,2.7677,P03:2.77|P02:0.00|P04:0.00,4/EOE | '4nsai Lus | 2a | 40 | Vcrisufo | De | Bpeclal | KFBAB biGNeLO | 48 | KEBABONE | Kebabone | Balare | BALAFEL | Gangrva | TAMERMA
-data/rome_test/P03/IMG_9022_t011.52s.jpg,P03,P03,1,3.147,2.9572,P03:3.15|P10:0.19|P02:0.00,KGZETE | '4ura'_ Luusk | 7430 | A g | 51 | Opea | KEBAB DI AENELLO | (48 | KEBABONE | KeBABONE | PAlanE | FALAFEL | Ganerva; | SonerVA
-data/rome_test/P03/IMG_9022_t012.02s.jpg,P03,P03,1,4.0821,4.0821,P03:4.08|P02:0.00|P04:0.00,RETEJEE | '4xsl_luusk | Vsue | 6s | KEBAB DI ACNEL | Ns | KEBABONE | KeBABONE | FALAFEL | BALASEL | AMieRy
-data/rome_test/P03/IMG_9022_t012.52s.jpg,P03,P03,1,3.3816,3.3816,P03:3.38|P02:0.00|P04:0.00,"TEE | 402 , ( | 73 | vunisve | 06 | w | KEBABDI | KeBABONE | KeF | BALAFED"
-data/rome_test/P03/IMG_9022_t013.02s.jpg,P03,P03,1,4.3528,4.3528,P03:4.35|P02:0.00|P04:0.00,TEEOG | '4ua | T3 | ME | KEBAB DI A | KeBABONE | KEBAB | Wsy | ALAFED
-data/rome_test/P03/IMG_9022_t013.52s.jpg,P03,P03,1,3.3181,3.3181,P03:3.32|P02:0.00|P04:0.00,'40ra | TFOE | 7 | Joh | ~ | V0E | KEBAB D | kebaBoNE | Su | JeN
-data/rome_test/P03/IMG_9022_t014.02s.jpg,P03,P03,1,2.5447,2.5447,P03:2.54|P02:0.00|P04:0.00,"Lgeo  | 77OE | 73 | & | PE | Kauboie | KEBAB D | uo4+ | aBoNe | AGsb | Jlen | saonE ,"
-data/rome_test/P03/IMG_9022_t014.52s.jpg,P03,P03,1,3.4052,3.4052,P03:3.41|P02:0.00|P04:0.00,|géi | ocla | Ksubont | KEBAB DI | 'Kebabone | J6e | TPEA | PIO | 813077 | @
-data/rome_test/P03/IMG_9022_t015.02s.jpg,P03,P03,1,3.0524,3.0524,P03:3.05|P02:0.00|P04:0.00,Tzsi | AC | 4io: | KEBAB DI F | d0YA | Juo | 7S | 7' | VOiE | Kebabone
-data/rome_test/P03/IMG_9022_t015.52s.jpg,P03,P03,1,2.8618,2.8618,P03:2.86|P02:0.00|P04:0.00,00 | EaOIE | 54801 | KEBAB DI A | Joz | Vase | ZEEEUF | PJ' | anica | Keuoee  | 4 | 'KebaboNe
-data/rome_test/P03/IMG_9022_t016.02s.jpg,P03,P03,1,1.3695,1.3695,P03:1.37|P02:0.00|P04:0.00,7onl | KEBAB DI AG | Yuc | Vei | 7TEU | To | ~ | 7eujol ) | 4 | 5 | 'Rebabohe
-data/rome_test/P03/IMG_9022_t016.52s.jpg,P03,P03,1,1.1993,1.1993,P03:1.20|P02:0.00|P04:0.00,KESAB DI AGN | aeeh | 3ce | ~x | STETT | 2' | 4 | Klal | 'Rebhbohe
-data/rome_test/P03/IMG_9022_t017.02s.jpg,P03,P03,1,0.4033,0.4033,P03:0.40|P02:0.00|P04:0.00,KEAAB DI AGNEL | vhh | (r7 | 2 | 7l | Kpealal | 'RebAbOHe | Fa
+data/rome_test/P03/IMG_9022_t000.00s.jpg,P03,P03,1,1.6664,1.6664,P03:1.67|P02:0.00|P04:0.00,L HOA | [Spe | erhwieTaNn | JABO} | %Ao | 7ae01e | Kebabone | RALARED | 81anerMA
+data/rome_test/P03/IMG_9022_t000.50s.jpg,P03,P03,1,1.5541,1.5541,P03:1.55|P02:0.00|P04:0.00,[Spe | A #tpA | ersMHEAHn | 'Jaboh | EE | cino | 2243 | 4eaeue | 1AFE | Kebabone | Invirya | BALAREG  | SHAWERMAE
+data/rome_test/P03/IMG_9022_t001.00s.jpg,P03,P03,1,1.9005,1.9005,P03:1.90|P02:0.00|P04:0.00,"1spl | 1904 | Jiryswiceun | M6o | ciavo | 243 | 4ae91E | ""JABONF | Kebabone | RALAFE | SANERE"
+data/rome_test/P03/IMG_9022_t001.50s.jpg,P03,P03,1,1.9594,1.9594,P03:1.96|P02:0.00|P04:0.00,"Kigapne | 94 | Gain | cavo | ""243 | 4713A9 | Kebabone | 5ALASE | SHAWERMAE"
+data/rome_test/P03/IMG_9022_t002.00s.jpg,P03,P03,1,1.4657,1.4657,P03:1.47|P02:0.00|P04:0.00,VL: | AE BOIE | Jain | BAbONe | Qvo | 71991 | ALAFED | Kebabone | AWerVA | FALAFE | @awerVa
+data/rome_test/P03/IMG_9022_t002.50s.jpg,P03,P03,1,2.6183,2.6183,P03:2.62|P02:0.00|P04:0.00,OVE | J1 | Ichri | BAbohe | 41AE911 | 'ALAFEDE | KEBABON | JAWiERyAE | FALATE | 4AWER
+data/rome_test/P03/IMG_9022_t003.00s.jpg,P03,P03,1,0.7606,0.7606,P03:0.76|P02:0.00|P04:0.00,DVG | 'qeio | MR | ebaBoNE | K1sae01E | MANCb | BABONF | YALAFEDE | JAWERVAE | FALAFED | IMErMA+
+data/rome_test/P03/IMG_9022_t003.51s.jpg,P03,P03,1,0.7587,0.7587,P03:0.76|P02:0.00|P04:0.00,IEQWG | #dBOÉ | 333e | obiju | 'ai | Suarh | 'BARONE | K1AME | IerPAuC | 7ACARE | JAWMIERMAE | KeBABONE | EAlATED
+data/rome_test/P03/IMG_9022_t004.01s.jpg,P03,P03,1,1.4798,1.4798,P03:1.48|P02:0.00|P04:0.00,QIOT | FÉyopE | ondl 2u8 | 2676 | yerueogeo  | K1AEDIE | 'BABONF | JALAREL  | Ha9nirvae | KeBABONE | 09isu
+data/rome_test/P03/IMG_9022_t004.51s.jpg,P03,P03,1,1.1052,1.1052,P03:1.11|P02:0.00|P04:0.00,EOr | EabonE | 9676 7 Hoa | vrrubdagyeuo | 5816 | 69  | mk | Mo | KEAME | obhds | 'BABONE | ;ALAREL | HAWNEERVAE | KeBABONE =
+data/rome_test/P03/IMG_9022_t005.01s.jpg,P03,P03,1,2.3241,2.3241,P03:2.32|P02:0.00|P04:0.00,OH | íonponf | Yeribuiqalo  | ohnul 209 | Knrk | 0AME | EBABONE | HALAREE | HAWiERVAE | KEBABONE | FALAFEL | GHANERMA
+data/rome_test/P03/IMG_9022_t005.51s.jpg,P03,P03,1,1.3893,1.3893,P03:1.39|P02:0.00|P04:0.00,EXFTVE | ELPOIE | Yerubukials | 1E=E | redal | ebabowe | FALATE  | BANerva | KEBABONE | FALAFEL | SAXER
+data/rome_test/P03/IMG_9022_t006.01s.jpg,P03,P03,1,2.48,2.48,P03:2.48|P02:0.00|P04:0.00,ETR | Upedal' | (bibdiciaio | 2616 | 89: | 1TME | Ao4 | EBABONE | FALAFE | HAMiERMA | KEBABONE | FALAFEL | JAWErMA
+data/rome_test/P03/IMG_9022_t006.51s.jpg,P03,P03,1,1.9797,1.9797,P03:1.98|P02:0.00|P04:0.00,7us7u] | EET5OIE | EsdBoh > | Speddl | Fahbdaghalo | D | Kerasok | FEAQIE | e | 'EBABONE | FALARED | {HIAWNEERMAE | KEBABONE | FALAFEG | ATERMVA
+data/rome_test/P03/IMG_9022_t007.01s.jpg,P03,P03,1,1.1896,1.1896,P03:1.19|P02:0.00|P04:0.00,7tan | EEOIF | EBdBOnE | Specla | pdaqhelo | WS | '(EBABONE | [FMIE | 78i | Kerhbche | FALAFED | SHAWERVA E | KEBABONE | FALAFEL | EPMA
+data/rome_test/P03/IMG_9022_t007.51s.jpg,P03,P03,1,2.1705,2.1705,P03:2.17|P02:0.00|P04:0.00,Yascuntu) | ~Keaasonoi | N | Speclal  | Ichello | 'KEBABOIE | Kebabohe | [ZMQIE | FALATEL | SH[AWERMAE | KEBABONE | RALAFED | @MA
+data/rome_test/P03/IMG_9022_t008.01s.jpg,P03,P03,1,2.2424,2.2424,P03:2.24|P02:0.00|P04:0.00,Yosantm] | Jnl | VEDIE | EbubonE | Speclal | Ke8 Lu Q7eilo | Ms | KEBABONE | Kebabohe | veBABONE | [EM | FALATEL | SHAMERMA; | VAFEL
+data/rome_test/P03/IMG_9022_t008.51s.jpg,P03,P03,1,2.319,2.319,P03:2.32|P02:0.00|P04:0.00,Ynsa | EBdBOnE | TFDIE | 4 | Speclal | KEBAB Dhean *0 | Wcs | KEBABONE | Kebaboke = | {EBABONE | KFF91 | FALAFEL | @IAMERMA | AFEL
+data/rome_test/P03/IMG_9022_t009.01s.jpg,P03,P03,1,2.08,2.08,P03:2.08|P02:0.00|P04:0.00,Girsa-n | Vcnsur  | Aaruo | E9abone | EEEoIE | 4 | KEBAG DIAC | Mss | KEBABONE | Kebabohe | BONE | KEQ1 | Speclal | GEAERVA | BALATEL | MTNAERMA
+data/rome_test/P03/IMG_9022_t009.51s.jpg,P03,P03,1,2.7097,2.7097,P03:2.71|P02:0.00|P04:0.00,"""(nsa_T | Vonsure | Albrme | JabonETS | 54 | Speclal | KEBABbIAG] = | MS | KEBABONE | Kebabone | K44391 | Balas | Sra | FALAFED | TMERMA}"
+data/rome_test/P03/IMG_9022_t010.01s.jpg,P03,P03,1,2.7509,2.7509,P03:2.75|P02:0.00|P04:0.00,(Érsa wiT | une | Esdbone | SPO | 5 | ISpedal | KEBAB @ AGNFI_G | W | KEBABONE | iibnme | one | KE+EM1 | SEA | FALAFEL | GHAMERMA;
+data/rome_test/P03/IMG_9022_t010.52s.jpg,P03,P03,1,3.6337,3.6337,P03:3.63|P02:0.00|P04:0.00,4/5M1 | (uusa tsu) | A | alarmo | rone  | 1 | Speclal | KEBAB D] AGNELLQ | Ws | KEBABONE | Kebabone | Galan | FALAFED | SHAAERMAE | @HAMERMA
+data/rome_test/P03/IMG_9022_t011.02s.jpg,P03,P03,1,2.7129,2.7129,P03:2.71|P02:0.00|P04:0.00,4/EOE | '4nsai Lus | 2a | 40 | Vcrisufo | De | Bpeclal | KFBAB biGNeLO | 48 | KEBABONE | Kebabone | Balare | BALAFEL | Gangrva | TAMERMA
+data/rome_test/P03/IMG_9022_t011.52s.jpg,P03,P03,1,3.0847,2.8987,P03:3.08|P10:0.19|P02:0.00,KGZETE | '4ura'_ Luusk | 7430 | A g | 51 | Opea | KEBAB DI AENELLO | (48 | KEBABONE | KeBABONE | PAlanE | FALAFEL | Ganerva; | SonerVA
+data/rome_test/P03/IMG_9022_t012.02s.jpg,P03,P03,1,4.0014,4.0014,P03:4.00|P02:0.00|P04:0.00,RETEJEE | '4xsl_luusk | Vsue | 6s | KEBAB DI ACNEL | Ns | KEBABONE | KeBABONE | FALAFEL | BALASEL | AMieRy
+data/rome_test/P03/IMG_9022_t012.52s.jpg,P03,P03,1,3.3148,3.3148,P03:3.31|P02:0.00|P04:0.00,"TEE | 402 , ( | 73 | vunisve | 06 | w | KEBABDI | KeBABONE | KeF | BALAFED"
+data/rome_test/P03/IMG_9022_t013.02s.jpg,P03,P03,1,4.2667,4.2667,P03:4.27|P02:0.00|P04:0.00,TEEOG | '4ua | T3 | ME | KEBAB DI A | KeBABONE | KEBAB | Wsy | ALAFED
+data/rome_test/P03/IMG_9022_t013.52s.jpg,P03,P03,1,3.2525,3.2525,P03:3.25|P02:0.00|P04:0.00,'40ra | TFOE | 7 | Joh | ~ | V0E | KEBAB D | kebaBoNE | Su | JeN
+data/rome_test/P03/IMG_9022_t014.02s.jpg,P03,P03,1,2.4943,2.4943,P03:2.49|P02:0.00|P04:0.00,"Lgeo  | 77OE | 73 | & | PE | Kauboie | KEBAB D | uo4+ | aBoNe | AGsb | Jlen | saonE ,"
+data/rome_test/P03/IMG_9022_t014.52s.jpg,P03,P03,1,3.3378,3.3378,P03:3.34|P02:0.00|P04:0.00,|géi | ocla | Ksubont | KEBAB DI | 'Kebabone | J6e | TPEA | PIO | 813077 | @
+data/rome_test/P03/IMG_9022_t015.02s.jpg,P03,P03,1,2.992,2.992,P03:2.99|P02:0.00|P04:0.00,Tzsi | AC | 4io: | KEBAB DI F | d0YA | Juo | 7S | 7' | VOiE | Kebabone
+data/rome_test/P03/IMG_9022_t015.52s.jpg,P03,P03,1,2.8053,2.8053,P03:2.81|P02:0.00|P04:0.00,00 | EaOIE | 54801 | KEBAB DI A | Joz | Vase | ZEEEUF | PJ' | anica | Keuoee  | 4 | 'KebaboNe
+data/rome_test/P03/IMG_9022_t016.02s.jpg,P03,P03,1,1.3424,1.3424,P03:1.34|P02:0.00|P04:0.00,7onl | KEBAB DI AG | Yuc | Vei | 7TEU | To | ~ | 7eujol ) | 4 | 5 | 'Rebabohe
+data/rome_test/P03/IMG_9022_t016.52s.jpg,P03,P03,1,1.1755,1.1755,P03:1.18|P02:0.00|P04:0.00,KESAB DI AGN | aeeh | 3ce | ~x | STETT | 2' | 4 | Klal | 'Rebhbohe
+data/rome_test/P03/IMG_9022_t017.02s.jpg,P03,P03,1,0.3953,0.3953,P03:0.40|P02:0.00|P04:0.00,KEAAB DI AGNEL | vhh | (r7 | 2 | 7l | Kpealal | 'RebAbOHe | Fa
 data/rome_test/P03/IMG_9022_t017.53s.jpg,P03,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,k | KBAEDFAGNELLO | Yhch| | Speckal | RBRBOHE | [44
 data/rome_test/P03/IMG_9022_t018.03s.jpg,P03,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,#BAD DLAGIVELLO | 4e | Speclal | REBROHE | [z
-data/rome_test/P03/IMG_9022_t018.53s.jpg,P03,P03,1,0.2168,0.2168,P03:0.22|P02:0.00|P04:0.00,KBAB 8AGNELLO | 5ElA | Speclal | HrkE
+data/rome_test/P03/IMG_9022_t018.53s.jpg,P03,P03,1,0.2125,0.2125,P03:0.21|P02:0.00|P04:0.00,KBAB 8AGNELLO | 5ElA | Speclal | HrkE
 data/rome_test/P03/IMG_9022_t019.03s.jpg,P03,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Speclal | IEBHBUYAGNELLO | RRE
-data/rome_test/P03/IMG_9022_t019.53s.jpg,P03,P06,0,0.8216,0.8216,P06:0.82|P02:0.00|P03:0.00,~ | Speclay | LBprHGVELLO | RRK | ELE | Ki
-data/rome_test/P04/IMG_9026_t000.00s.jpg,P04,P04,1,2.1244,2.1244,P04:2.12|P02:0.00|P03:0.00,Ef- | 2 | Ai | CUOLE | 4 | Hod | Pézzotti | a85 ;
-data/rome_test/P04/IMG_9026_t000.50s.jpg,P04,P04,1,2.6477,2.6477,P04:2.65|P02:0.00|P03:0.00,[E: - ) | 2 | ACUOLE | 4 | & | HBD | Pézzotti | ESE ;
-data/rome_test/P04/IMG_9026_t001.00s.jpg,P04,P04,1,2.6028,2.6028,P04:2.60|P02:0.00|P03:0.00,AEd] | ? | SeUOLE | 4 | 8 | HBo | Pézzotti | #5 ;
-data/rome_test/P04/IMG_9026_t001.50s.jpg,P04,P04,1,1.3537,1.3537,P04:1.35|P02:0.00|P03:0.00,Fasn] | OSCUOLE | Hbo | QIIC | Pézzetti | EasE
+data/rome_test/P03/IMG_9022_t019.53s.jpg,P03,P06,0,0.8053,0.8053,P06:0.81|P02:0.00|P03:0.00,~ | Speclay | LBprHGVELLO | RRK | ELE | Ki
+data/rome_test/P04/IMG_9026_t000.00s.jpg,P04,P04,1,2.0824,2.0824,P04:2.08|P02:0.00|P03:0.00,Ef- | 2 | Ai | CUOLE | 4 | Hod | Pézzotti | a85 ;
+data/rome_test/P04/IMG_9026_t000.50s.jpg,P04,P04,1,2.5953,2.5953,P04:2.60|P02:0.00|P03:0.00,[E: - ) | 2 | ACUOLE | 4 | & | HBD | Pézzotti | ESE ;
+data/rome_test/P04/IMG_9026_t001.00s.jpg,P04,P04,1,2.5513,2.5513,P04:2.55|P02:0.00|P03:0.00,AEd] | ? | SeUOLE | 4 | 8 | HBo | Pézzotti | #5 ;
+data/rome_test/P04/IMG_9026_t001.50s.jpg,P04,P04,1,1.3269,1.3269,P04:1.33|P02:0.00|P03:0.00,Fasn] | OSCUOLE | Hbo | QIIC | Pézzetti | EasE
 data/rome_test/P04/IMG_9026_t002.00s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,cca | dscayss1 | Pézz%y3 | OSCUOLE | Hbd | TEsE
 data/rome_test/P04/IMG_9026_t002.50s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,dacavsna | OSCUOLE | Nbo | [;c | ancca
-data/rome_test/P04/IMG_9026_t003.00s.jpg,P04,P04,1,1.2483,1.2483,P04:1.25|P02:0.00|P03:0.00,"""dssasy] | IOSCUOLE | anoca | pézzotti"
-data/rome_test/P04/IMG_9026_t003.50s.jpg,P04,P04,1,2.6377,2.6377,P04:2.64|P02:0.00|P03:0.00,"Hbo | ""G3EAE ~ | anOcQ | @ézzotti | EsE ;"
+data/rome_test/P04/IMG_9026_t003.00s.jpg,P04,P04,1,1.2236,1.2236,P04:1.22|P02:0.00|P03:0.00,"""dssasy] | IOSCUOLE | anoca | pézzotti"
+data/rome_test/P04/IMG_9026_t003.50s.jpg,P04,P04,1,2.5856,2.5856,P04:2.59|P02:0.00|P03:0.00,"Hbo | ""G3EAE ~ | anOcQ | @ézzotti | EsE ;"
 data/rome_test/P04/IMG_9026_t004.00s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,ancca | 701 | Mbo | R | tdafbri
 data/rome_test/P04/IMG_9026_t004.50s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Mbo | 4 | 3FFr | aucca
 data/rome_test/P04/IMG_9026_t005.00s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
 data/rome_test/P04/IMG_9026_t005.50s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
 data/rome_test/P04/IMG_9026_t006.00s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
-data/rome_test/P06/IMG_9029_t000.00s.jpg,P06,P06,1,1.3317,0.0,P06:1.33|P11:1.33|P02:0.00,Pizm Irh | QiMA | Jl5Ristoranie | 4 casa di al | 78 Dicembr | ( | C€a5à | Buobo Na | con i vos | svere la | bccsad] | Sak a Wtli n | Cilite | letter | Mentre
-data/rome_test/P06/IMG_9029_t000.50s.jpg,P06,P06,1,2.0038,0.0,P06:2.00|P11:2.00|P02:0.00,DL | Pizo Ini  | C | Wi | au nm | BistoranieE | ADnee | 4 casa di @ | Qa | apbo | 18 Dicemt | 'Bawe Sasec do ttli F | (ry | Cisarà | Babboa | Venite con i 1 | scrivere la let | 0C8sa | Mentro
-data/rome_test/P06/IMG_9029_t001.00s.jpg,P06,P06,1,1.3517,0.0018,P06:1.35|P11:1.35|P02:0.00,"Pin, Iru | 22 | MiEd | ALE RIsTORANTE  | enee | 4 casa ( | Qan | Man Huraets | E8 Dic | '{ume fedede | ci sarà | Ba | Venite | 1 | JcsaDli | Cre | 38 | scrivere"
+data/rome_test/P06/IMG_9029_t000.00s.jpg,P06,P06,1,1.2997,0.0,P06:1.30|P11:1.30|P02:0.00,Pizm Irh | QiMA | Jl5Ristoranie | 4 casa di al | 78 Dicembr | ( | C€a5à | Buobo Na | con i vos | svere la | bccsad] | Sak a Wtli n | Cilite | letter | Mentre
+data/rome_test/P06/IMG_9029_t000.50s.jpg,P06,P06,1,1.9557,0.0,P06:1.96|P11:1.96|P02:0.00,DL | Pizo Ini  | C | Wi | au nm | BistoranieE | ADnee | 4 casa di @ | Qa | apbo | 18 Dicemt | 'Bawe Sasec do ttli F | (ry | Cisarà | Babboa | Venite con i 1 | scrivere la let | 0C8sa | Mentro
+data/rome_test/P06/IMG_9029_t001.00s.jpg,P06,P06,1,1.3192,0.0018,P06:1.32|P11:1.32|P02:0.00,"Pin, Iru | 22 | MiEd | ALE RIsTORANTE  | enee | 4 casa ( | Qan | Man Huraets | E8 Dic | '{ume fedede | ci sarà | Ba | Venite | 1 | JcsaDli | Cre | 38 | scrivere"
 data/rome_test/P06/IMG_9029_t001.50s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"CsaDL | Pim fre | """" | Quvetuita | 5104 DZe | RIsTORanTE ] | Ecn | 4 ( | Ud | 'Barwe Seste | Gr | do hli woi | '39"
-data/rome_test/P06/IMG_9029_t002.00s.jpg,P06,P06,1,0.1058,0.0804,P06:0.11|P11:0.03|P02:0.00,KN | casa0L | Piuz frii t | 00as? | QuvEqituna | Disere | ecgppel | 7aMMM | Lauie | RISTORANTE | Eollno | 'Buone Feste da  | lutti nor | Crarir | PFeal
-data/rome_test/P06/IMG_9029_t002.50s.jpg,P06,P06,1,0.3539,0.0,P06:0.35|P11:0.35|P02:0.00,278 | Pia Fri | | AcAsA | 0 | quivedi TuTTA | Serie a | Elecoppe | Uhmn a Moh | USA Di | STORANTE | Gona | 4AfA | @cn (LE | Qol
-data/rome_test/P06/IMG_9029_t003.00s.jpg,P06,P06,1,1.1256,0.2272,P06:1.13|P11:0.90|P02:0.00,"278 | Pizo, friti | | Illle | quivediTutta | serie | Coppel | T8M| | CaSA DI ALE RISTORANTE | LeaeDerata | Capodanno | Quuanno naxun mcri Jiaw | nato | Buone Seste da tutti noi | Grazic | 9 (usc i | DLE | @case | aCAsA"
-data/rome_test/P06/IMG_9029_t003.50s.jpg,P06,P06,1,2.0491,0.8559,P06:2.05|P11:1.19|P02:0.00,"Di | JLE | 278 | Pio, fricti , | ACASA | zLE | quiVediTUTTA | LaseRIE | ELECOPPE! | CaSA DI ALE RISTORANTE | DUen | FEVtA Di Naiale | CapODANNO | Quetannn nessifi rrcri | unnnura | Menedi Lhucung | SBuone Seste da tutti | not | casn | c9Sa | (ari"
-data/rome_test/P06/IMG_9029_t004.00s.jpg,P06,P06,1,3.6641,1.5906,P06:3.66|P11:2.07|P08:0.22,"DL | LE | Pizzo, fricti ! | 9 CasA | DILALe | Qui VEDI JUTTA | La serie | SqHPe! | ele | CASA DI | @Gile | FESTVITA | ueT | Qucsanno | casa | 278] | Io"
-data/rome_test/P06/IMG_9029_t004.50s.jpg,P06,P06,1,1.7113,0.3029,P06:1.71|P11:1.41|P08:0.12,"Pizzo, fritti s | A CASA | DILE | QUI VEDI | E2S | Eeoppe | as | LLLE  | CaSaDi | 278] | IUTTA"
-data/rome_test/P06/IMG_9029_t005.00s.jpg,P06,P06,1,1.6815,0.9915,P06:1.68|P11:0.69|P08:0.38,"DL= | Pizzo, Fritti  | ACASA | DILOLE | QUi VEDL TUTTA | 42E | EsEoppel | ILE | AcASa"
-data/rome_test/P06/IMG_9029_t005.50s.jpg,P06,P06,1,6.3707,4.5222,P06:6.37|P11:1.85|P08:1.47,DL | LE | Pizza; | DILDLE | QUI VEDUTUTTA | LA SERIE A | ELe CoPPE! | [ |  | GASA | fritti | | A CASA
-data/rome_test/P06/IMG_9029_t006.00s.jpg,P06,P06,1,3.5767,2.3625,P06:3.58|P08:1.21|P11:0.33,"Pizza, fritti | | aCasa | Qui VEPiTUTTA | Ele | {eore | Miamono | {RGASA DLLE | LLE"
-data/rome_test/P06/IMG_9029_t006.50s.jpg,P06,P06,1,5.7741,4.122,P06:5.77|P08:1.65|P11:0.45,"0 | Pizza, fricti | | 1 CaSa | DILE | Qui VEDATUTTA | ELE | E5e8ppe | amene Fab a Hano | DLGLE | fasA "
-data/rome_test/P06/IMG_9029_t007.00s.jpg,P06,P06,1,4.838,3.6236,P06:4.84|P08:1.21|P11:0.72,Pizza; fritti | @ CASA | Qui | IUTTA | Es28pPèl | Ele | 'Lhueh a Mano | 2LE | HGaSA QL  | ULE | VEDD
-data/rome_test/P06/IMG_9029_t007.50s.jpg,P06,P06,1,0.9853,0.2635,P06:0.99|P11:0.72|P08:0.20,"L | Pizza, tritui s | @CASA | @ | QuveroTuTA | LSEea | Elecoppe | hwie buti 0 man | SLE | Cis{ | RifaE?"
-data/rome_test/P06/IMG_9029_t008.00s.jpg,P06,P06,1,0.3239,0.0,P06:0.32|P08:0.32|P02:0.00,"E | p4 SAfF | Pizza, Irei | | acasn | @L | Ytta | Quy | XEPRI | EtE Coppe | 'ccie Rauti 0 HAono :"
-data/rome_test/P06/IMG_9029_t008.50s.jpg,P06,P06,1,5.3237,3.5365,P06:5.32|P08:1.79|P11:0.91,"Pizza, fritti | | Casa | MLLLE | VeSTTyTTA | auteonpe | Coppe! | Irin Yatti | Mano | C~LF | Gagl"
-data/rome_test/P06/IMG_9029_t009.01s.jpg,P06,P06,1,6.8518,4.7867,P06:6.85|P08:2.07|P11:1.90,"LE |  | 0 | Pizza, | MLLE | Qui VE227xTA | Le | Seriea | EtE Coppe | Fihnechne K ui 4 bhano | taouuuEC | Ooanar | 59SA | fritti | casa"
-data/rome_test/P06/IMG_9029_t009.51s.jpg,P06,P06,1,4.0323,2.8876,P06:4.03|P08:1.14|P02:0.00,"9 | Pizza, | Q | bueicbti  | 0 | Vmno | i4] | C98ADI | fritti"
-data/rome_test/P06/IMG_9029_t010.01s.jpg,P06,P06,1,5.091,3.1358,P06:5.09|P08:1.96|P02:0.00,"8' | 0 | Pizza, | WufreHy | Htt Atti 0 mano  | CASe | fritti"
-data/rome_test/P06/IMG_9029_t010.51s.jpg,P06,P06,1,6.0061,3.9211,P06:6.01|P08:2.08|P11:0.62,"9 | 9} | Pizza, | W5 | {: | Xroxrkun#tr | Athmemo fatti 0 mano | CAsa | fritti"
-data/rome_test/P06/IMG_9029_t011.01s.jpg,P06,P06,1,5.3327,3.1509,P06:5.33|P08:2.18|P02:0.00,"B} | Pizza, | Attuccine Fatti 0 mano  | AcAse | fritti"
-data/rome_test/P06/IMG_9029_t011.51s.jpg,P06,P06,1,7.4559,5.2484,P06:7.46|P08:2.21|P11:0.34,"Pizza, | 8 | 9} | Wlkrr | 7kne ' Viesk | Uwtavim | lottuccine Fatti 0 mano | fritti | CaSa"
-data/rome_test/P06/IMG_9029_t012.01s.jpg,P06,P06,1,7.4001,5.2082,P06:7.40|P08:2.19|P11:0.28,"Pizza, fritti | 8 | 0I | a:t; | Crge Fuav | 0 | fottuccine Fatti a mano | CASA"
-data/rome_test/P06/IMG_9029_t012.51s.jpg,P06,P06,1,9.5686,7.3305,P06:9.57|P08:2.24|P11:0.41,"Pizza, | 9 | 0L | 7lznt | llene | Doustariou | ttuccine fatti a mano | 1sM> | 2300) | fritti | CASA"
-data/rome_test/P06/IMG_9029_t013.01s.jpg,P06,P06,1,8.9054,6.9293,P06:8.91|P08:1.98|P11:0.58,"Pizza, fritti | 8 | Casa @! | Wna WPiozo | 7len ' Pasta | Ikene | roestaciette | cine fatti a mano | My | 142/10) | 22396)"
-data/rome_test/P06/IMG_9029_t013.51s.jpg,P06,P06,1,8.8382,7.1569,P06:8.84|P08:1.68|P11:0.32,"Pizza , fritti | A CaSA | Wen ' Pozt | 7lcne < Poste | Hlenue | ne fatti a mano | NtiikD | 19,00 | 210) | @424 | 'Ouskncirv"
-data/rome_test/P06/IMG_9029_t014.01s.jpg,P06,P06,1,9.0317,7.3276,P06:9.03|P08:1.70|P11:0.07,"Pizza, fritti | Acasa 0L 5 1e | fatti a mano"
-data/rome_test/P06/IMG_9029_t014.51s.jpg,P06,P06,1,7.7918,6.1536,P06:7.79|P08:1.64|P11:0.17,"Pizza, fritti | Acasa DLGe | Wlcn ' Picrn | 7llen < Pozto | HUlcnt | Uapuskorimu | 'atti a | mano | 16; 0n> | 291 | 2;,w"
-data/rome_test/P06/IMG_9029_t015.01s.jpg,P06,P06,1,10.4471,8.2387,P06:10.45|P08:2.21|P11:0.27,"Pizza, fritti | CaSA.OL5 E | Wllon ' Picra | Wlten < Voosto | Ukert | fatti a | mano | Vi 79 | 12119 [ | 2,1)"
-data/rome_test/P06/IMG_9029_t015.51s.jpg,P06,P06,1,8.725,7.0962,P06:8.73|P08:1.63|P02:0.00,"Pizza , fritti | ~AsAo_ _e | Vt | : | 7Wve"" | atti a mano | 1"""
-data/rome_test/P06/IMG_9029_t016.01s.jpg,P06,P06,1,7.9308,5.728,P06:7.93|P08:2.20|P02:0.00,"fritti | 'SADf | Vk | Wlkae | tti | 0 | mano | Xwtefnnvt | Pizza,"
-data/rome_test/P06/IMG_9029_t016.51s.jpg,P06,P06,1,8.6136,6.3983,P06:8.61|P08:2.22|P02:0.00,"fritt | '1 | Pe | atti a | mano | Pizza,"
-data/rome_test/P06/IMG_9029_t017.01s.jpg,P06,P06,1,5.5471,3.3441,P06:5.55|P08:2.20|P02:0.00,"fri | 2uuE | Ikm Vas | 'atti | al mano | 29'"""" | Pizza,"
-data/rome_test/P07/IMG_9032_t000.00s.jpg,P07,P07,1,2.8933,1.6654,P07:2.89|P02:1.23|P05:1.23,BAR | 1 | D'EU | SIAM | LhcOTTINO | ~uhcomo | PIZZERIA | mcomo  | yuKtail ' | cay
-data/rome_test/P07/IMG_9032_t000.50s.jpg,P07,P07,1,3.6588,2.1321,P07:3.66|P02:1.53|P05:1.53,BAR | 1 | cal | D'EL | SIAN | IhcOTTINO | 'LRcomo | PIZZERIA | Vfcomo | osKTlL '
-data/rome_test/P07/IMG_9032_t001.00s.jpg,P07,P07,1,2.8888,2.5808,P07:2.89|P02:0.31|P05:0.31,1 | ( | D' | SI | LRcOTTIN | ~uhcomo - | PIZZERIA | como  | 'BAR _ | s5uXThll ~
-data/rome_test/P07/IMG_9032_t001.50s.jpg,P07,P07,1,4.1609,2.5346,P07:4.16|P02:1.63|P05:1.63,1hca | ~LRcomo | PIZZERIA | ~hcomo= | BAR | Fugxtail ^
-data/rome_test/P07/IMG_9032_t002.00s.jpg,P07,P07,1,3.9511,2.7085,P07:3.95|P02:1.24|P05:1.24,IL | WURcofno . | PIZZERIA | keomo | BAR | Gukthil ~
-data/rome_test/P07/IMG_9032_t002.50s.jpg,P07,P07,1,2.7789,1.1796,P07:2.78|P02:1.60|P05:1.60,"PIzZERIA | ""uhcomo | como | BAR | Goextail ~"
-data/rome_test/P07/IMG_9032_t003.00s.jpg,P07,P07,1,5.0784,3.457,P07:5.08|P02:1.62|P05:1.62,PIZZERIA | 1w | 'Lhcomno | BAR | Aucomo | CocKtail ~
-data/rome_test/P07/IMG_9032_t003.50s.jpg,P07,P07,1,4.5508,2.9387,P07:4.55|P02:1.61|P05:1.61,PIZZER | Lhcoino | BAR | euhcomo | CocKTAIL ~
-data/rome_test/P07/IMG_9032_t004.00s.jpg,P07,P02,0,1.6436,0.0,P02:1.64|P05:1.64|P07:1.64,"PIZ | 'Lhconno- | BAR | ""tivz | WAfo | SSEKTAil | ~ucomo"
-data/rome_test/P07/IMG_9032_t004.50s.jpg,P07,P02,0,1.6115,0.0,P02:1.61|P05:1.61|P07:1.61,"""uficomo- | BAR | GJEKTAIL | ~ucoino | sapr;"
-data/rome_test/P07/IMG_9032_t005.00s.jpg,P07,P07,1,0.2569,0.1338,P07:0.26|P12:0.12|P19:0.12,"""1fcOl"" | Tro | Ba | GaS | PK(o | GocKTAIL | 7 SALATO | PLhCono ~ | ""Gags | GStroHOMA | bafes"
-data/rome_test/P07/IMG_9032_t005.50s.jpg,P07,P12,0,2.1969,0.0,P12:2.20|P19:2.20|P07:0.31,LhCO~ | { | Hw | Mutde | H | Jw (auo | PKCHU | GASTRONCN | coEKTAIl | PRU7S) | ' SALATO | s1lcoiino _ | GASTRONOMIA | 24r | cono  | 7717 | Cafr; | 0157777
-data/rome_test/P07/IMG_9032_t006.00s.jpg,P07,P12,0,1.0178,0.0,P12:1.02|P19:1.02|P07:0.39,"Iacer | Hpal | Murale | 12"" | Falio | GASTRONo | Pru/o | coEKtai | SALATO | ""LhcOTiNo - | ""aaa | GASTRONOMIA | Safes |"
-data/rome_test/P07/IMG_9032_t006.51s.jpg,P07,P12,0,2.2447,0.0,P12:2.24|P19:2.24|P02:0.00,"H0M' | aiel | HIN? | IN Falio | SALATO | zhcOtTNG | Gastaonom | PKINZ ) | CoEKte | SALATO | ""LhcWnTNo - | GASTRONOMIA | EAR | 'Ucono | 77717 | CafesT | 0157777"
-data/rome_test/P07/IMG_9032_t007.01s.jpg,P07,P12,0,1.2736,0.0,P12:1.27|P19:1.27|P02:0.00,"Ce0 | ""6 | dr | In Pelio | 11/1 | Ql R1al 1 | zhcOTTNO | GoEKta | ""R0) | SALATO | ""Lhc8niNo | GASTEONOMIA | 2 | 'uRcono | CaF""st777 7 | A157  17 | 88 | Mrale"
-data/rome_test/P07/IMG_9032_t007.51s.jpg,P07,P12,0,2.5765,0.342,P12:2.58|P19:2.23|P02:0.34,"o | CE | h a ' | dk | Marrdle | Palo | 1 | Caljiu | SAL | LhcTTTNG | Astaono | GoEK | 0/) | SALATO | ""LhcÍnTN? | GASTRONOMIA | Bar | siksomo | Cafest--717 | AIST*77 | VCfirurc"
-data/rome_test/P07/IMG_9032_t008.01s.jpg,P07,P12,0,2.0448,0.5027,P12:2.04|P19:1.54|P02:0.50,IL | Chl | hpa | 43 RlIA | di | Mafdle | 2 | IN PALIo | Ato | Sal | fc8tTN8 | DoLCE | GastaonoMi | Vu7s ) | 6y | SALATO | 'zhcÍNTN8 | GASTRONOMIA | BaR | 'ubcono | Caffs77731) | AIST777 | Venisure | IFE
-data/rome_test/P07/IMG_9032_t008.51s.jpg,P07,P12,0,3.8998,1.6493,P12:3.90|P19:2.25|P02:1.65,"CE 0 | 'DOL' | 1L | ap' | 43 RIFIA | 5as | 06 | Nafale | 5s1lQ | In PAl ^ | hcOTTINO | 25 | G Steon | PRu ) | SALATO | hcp_TNO | GASTRONOMIA | BAR | ""ufcomo | Caffs77771,> | Vegisufe | 8I37777 | AE"
-data/rome_test/P07/IMG_9032_t009.01s.jpg,P07,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"pI,1 | '` ~ | LfiCOTtNo | Uorno | Caff:/"
-data/rome_test/P07/IMG_9032_t009.51s.jpg,P07,P12,0,3.8981,1.6492,P12:3.90|P19:2.25|P02:1.65,L | IL | 1 ^ | nqn | moons | Ri | Manralles | H4 | IN Pl LIo | Ucun | TTo | 1v7 ) | SALATO | LhcTifN8 | GASTRONOMIA | BAR | 0inu | 'LfcoTo | affg77sR1:) | 9r5ui | BIS7707 | A2 | 0u1ro
-data/rome_test/P07/IMG_9032_t010.01s.jpg,P07,P12,0,0.2399,0.0,P12:0.24|P19:0.24|P02:0.00,Ri | Nare | SALATO | zhcTCZNG | GAStronovia | Bap | CafFs7 =-1~ | 'LFcomo | 8I377)7
-data/rome_test/P07/IMG_9032_t010.51s.jpg,P07,P12,0,3.9029,1.6528,P12:3.90|P19:2.25|P02:1.65,"fc | SALA ! ~ | 1hgTiTnG | GASTRONOMIA | BAR | Caffz77531a) | ""/s1n | LRCOTNo  | 8I57307 | Mioone"
-data/rome_test/P07/IMG_9032_t011.01s.jpg,P07,P12,0,3.898,1.6482,P12:3.90|P19:2.25|P02:1.65,"SALA! | 1fT8iTNG | GASTRONOMIA | BAR | Caffst571) | n718e | LCOTTNO  | RISTRO7 | ""Pc `"
-data/rome_test/P07/IMG_9032_t011.51s.jpg,P07,P12,0,3.9061,1.6555,P12:3.91|P19:2.25|P02:1.66,SAL | O | Fs - | 1f8TiTNO | GASTRONOMIA | BAR | CaffsT777} | 1is11)1 | S | LhcOTTNO | 11R' | 0911 / | 8137207 | Glovoo | rr | moone
-data/rome_test/P07/IMG_9032_t012.01s.jpg,P07,P12,0,2.9498,1.3454,P12:2.95|P02:1.60|P05:1.60,"0 | CE0 | 3777 | Ecc-vo | e | SALATO | ìhnTTiìNN8 | GASTRONOMIA | BAR | 11S [ I,i | Slato | zhcOTINO | Cyffiiki | Caff7 | 3I37307 | Glovoa | moone"
-data/rome_test/P07/IMG_9032_t012.51s.jpg,P07,P12,0,3.2615,1.5653,P12:3.26|P19:1.70|P02:1.57,0 | 0c0 | zficOno | Fcc  ~ | 63uc | SALATO | 1hRGTiìN8 | GASTRONOMIIA | Biin | BAR | Caf | 31377)7 | 2841 | roo
-data/rome_test/P07/IMG_9032_t013.01s.jpg,P07,P02,0,0.6663,0.0,P02:0.67|P05:0.67|P07:0.67,0 | SALATO | OLCE @ SAATC | 1s1186v | ufRzGCTì8 | GASTESISM | 4an1 1 11 Ia | LfGTTTNC | BaR | 3137707 | caft | /L | fc ~ v | 252 | s | Glovor | (noone
-data/rome_test/P07/IMG_9032_t013.51s.jpg,P07,P12,0,3.05,1.1426,P12:3.05|P19:1.91|P07:1.81,SALATO | LfAcOTTINO | OLCE Q5a1 | 115 1 16)1 | nfRGTirì8 | A/  (AA | Co | BAR | GASTRONOMIA | hcor  | 31377217 | caFt | JL_ | 2184 | Glovo | na | Moon
+data/rome_test/P06/IMG_9029_t002.00s.jpg,P06,P06,1,0.1036,0.0789,P06:0.10|P11:0.02|P02:0.00,KN | casa0L | Piuz frii t | 00as? | QuvEqituna | Disere | ecgppel | 7aMMM | Lauie | RISTORANTE | Eollno | 'Buone Feste da  | lutti nor | Crarir | PFeal
+data/rome_test/P06/IMG_9029_t002.50s.jpg,P06,P06,1,0.3454,0.0,P06:0.35|P11:0.35|P02:0.00,278 | Pia Fri | | AcAsA | 0 | quivedi TuTTA | Serie a | Elecoppe | Uhmn a Moh | USA Di | STORANTE | Gona | 4AfA | @cn (LE | Qol
+data/rome_test/P06/IMG_9029_t003.00s.jpg,P06,P06,1,1.0995,0.2227,P06:1.10|P11:0.88|P02:0.00,"278 | Pizo, friti | | Illle | quivediTutta | serie | Coppel | T8M| | CaSA DI ALE RISTORANTE | LeaeDerata | Capodanno | Quuanno naxun mcri Jiaw | nato | Buone Seste da tutti noi | Grazic | 9 (usc i | DLE | @case | aCAsA"
+data/rome_test/P06/IMG_9029_t003.50s.jpg,P06,P06,1,2.0035,0.8389,P06:2.00|P11:1.16|P02:0.00,"Di | JLE | 278 | Pio, fricti , | ACASA | zLE | quiVediTUTTA | LaseRIE | ELECOPPE! | CaSA DI ALE RISTORANTE | DUen | FEVtA Di Naiale | CapODANNO | Quetannn nessifi rrcri | unnnura | Menedi Lhucung | SBuone Seste da tutti | not | casn | c9Sa | (ari"
+data/rome_test/P06/IMG_9029_t004.00s.jpg,P06,P06,1,3.5819,1.5582,P06:3.58|P11:2.02|P08:0.21,"DL | LE | Pizzo, fricti ! | 9 CasA | DILALe | Qui VEDI JUTTA | La serie | SqHPe! | ele | CASA DI | @Gile | FESTVITA | ueT | Qucsanno | casa | 278] | Io"
+data/rome_test/P06/IMG_9029_t004.50s.jpg,P06,P06,1,1.671,0.2965,P06:1.67|P11:1.37|P08:0.11,"Pizzo, fritti s | A CASA | DILE | QUI VEDI | E2S | Eeoppe | as | LLLE  | CaSaDi | 278] | IUTTA"
+data/rome_test/P06/IMG_9029_t005.00s.jpg,P06,P06,1,1.6437,0.9703,P06:1.64|P11:0.67|P08:0.37,"DL= | Pizzo, Fritti  | ACASA | DILOLE | QUi VEDL TUTTA | 42E | EsEoppel | ILE | AcASa"
+data/rome_test/P06/IMG_9029_t005.50s.jpg,P06,P06,1,6.2306,4.4266,P06:6.23|P11:1.80|P08:1.43,DL | LE | Pizza; | DILDLE | QUI VEDUTUTTA | LA SERIE A | ELe CoPPE! | [ |  | GASA | fritti | | A CASA
+data/rome_test/P06/IMG_9029_t006.00s.jpg,P06,P06,1,3.4994,2.3144,P06:3.50|P08:1.19|P11:0.33,"Pizza, fritti | | aCasa | Qui VEPiTUTTA | Ele | {eore | Miamono | {RGASA DLLE | LLE"
+data/rome_test/P06/IMG_9029_t006.50s.jpg,P06,P06,1,5.651,4.0385,P06:5.65|P08:1.61|P11:0.44,"0 | Pizza, fricti | | 1 CaSa | DILE | Qui VEDATUTTA | ELE | E5e8ppe | amene Fab a Hano | DLGLE | fasA "
+data/rome_test/P06/IMG_9029_t007.00s.jpg,P06,P06,1,4.7341,3.5489,P06:4.73|P08:1.19|P11:0.70,Pizza; fritti | @ CASA | Qui | IUTTA | Es28pPèl | Ele | 'Lhueh a Mano | 2LE | HGaSA QL  | ULE | VEDD
+data/rome_test/P06/IMG_9029_t007.50s.jpg,P06,P06,1,0.9619,0.2574,P06:0.96|P11:0.70|P08:0.20,"L | Pizza, tritui s | @CASA | @ | QuveroTuTA | LSEea | Elecoppe | hwie buti 0 man | SLE | Cis{ | RifaE?"
+data/rome_test/P06/IMG_9029_t008.00s.jpg,P06,P06,1,0.3161,0.0,P06:0.32|P08:0.32|P02:0.00,"E | p4 SAfF | Pizza, Irei | | acasn | @L | Ytta | Quy | XEPRI | EtE Coppe | 'ccie Rauti 0 HAono :"
+data/rome_test/P06/IMG_9029_t008.50s.jpg,P06,P06,1,5.207,3.4627,P06:5.21|P08:1.74|P11:0.89,"Pizza, fritti | | Casa | MLLLE | VeSTTyTTA | auteonpe | Coppe! | Irin Yatti | Mano | C~LF | Gagl"
+data/rome_test/P06/IMG_9029_t009.01s.jpg,P06,P06,1,6.6995,4.684,P06:6.70|P08:2.02|P11:1.86,"LE |  | 0 | Pizza, | MLLE | Qui VE227xTA | Le | Seriea | EtE Coppe | Fihnechne K ui 4 bhano | taouuuEC | Ooanar | 59SA | fritti | casa"
+data/rome_test/P06/IMG_9029_t009.51s.jpg,P06,P06,1,3.9477,2.8305,P06:3.95|P08:1.12|P02:0.00,"9 | Pizza, | Q | bueicbti  | 0 | Vmno | i4] | C98ADI | fritti"
+data/rome_test/P06/IMG_9029_t010.01s.jpg,P06,P06,1,4.9821,3.0737,P06:4.98|P08:1.91|P02:0.00,"8' | 0 | Pizza, | WufreHy | Htt Atti 0 mano  | CASe | fritti"
+data/rome_test/P06/IMG_9029_t010.51s.jpg,P06,P06,1,5.8758,3.8409,P06:5.88|P08:2.03|P11:0.60,"9 | 9} | Pizza, | W5 | {: | Xroxrkun#tr | Athmemo fatti 0 mano | CAsa | fritti"
+data/rome_test/P06/IMG_9029_t011.01s.jpg,P06,P06,1,5.218,3.0886,P06:5.22|P08:2.13|P02:0.00,"B} | Pizza, | Attuccine Fatti 0 mano  | AcAse | fritti"
+data/rome_test/P06/IMG_9029_t011.51s.jpg,P06,P06,1,7.2976,5.1431,P06:7.30|P08:2.15|P11:0.33,"Pizza, | 8 | 9} | Wlkrr | 7kne ' Viesk | Uwtavim | lottuccine Fatti 0 mano | fritti | CaSa"
+data/rome_test/P06/IMG_9029_t012.01s.jpg,P06,P06,1,7.2432,5.104,P06:7.24|P08:2.14|P11:0.28,"Pizza, fritti | 8 | 0I | a:t; | Crge Fuav | 0 | fottuccine Fatti a mano | CASA"
+data/rome_test/P06/IMG_9029_t012.51s.jpg,P06,P06,1,9.3681,7.1837,P06:9.37|P08:2.18|P11:0.40,"Pizza, | 9 | 0L | 7lznt | llene | Doustariou | ttuccine fatti a mano | 1sM> | 2300) | fritti | CASA"
+data/rome_test/P06/IMG_9029_t013.01s.jpg,P06,P06,1,8.7184,6.7898,P06:8.72|P08:1.93|P11:0.57,"Pizza, fritti | 8 | Casa @! | Wna WPiozo | 7len ' Pasta | Ikene | roestaciette | cine fatti a mano | My | 142/10) | 22396)"
+data/rome_test/P06/IMG_9029_t013.51s.jpg,P06,P06,1,8.6549,7.014,P06:8.65|P08:1.64|P11:0.32,"Pizza , fritti | A CaSA | Wen ' Pozt | 7lcne < Poste | Hlenue | ne fatti a mano | NtiikD | 19,00 | 210) | @424 | 'Ouskncirv"
+data/rome_test/P06/IMG_9029_t014.01s.jpg,P06,P06,1,8.8455,7.1824,P06:8.85|P08:1.66|P11:0.07,"Pizza, fritti | Acasa 0L 5 1e | fatti a mano"
+data/rome_test/P06/IMG_9029_t014.51s.jpg,P06,P06,1,7.6301,6.0312,P06:7.63|P08:1.60|P11:0.17,"Pizza, fritti | Acasa DLGe | Wlcn ' Picrn | 7llen < Pozto | HUlcnt | Uapuskorimu | 'atti a | mano | 16; 0n> | 291 | 2;,w"
+data/rome_test/P06/IMG_9029_t015.01s.jpg,P06,P06,1,10.23,8.0747,P06:10.23|P08:2.16|P11:0.27,"Pizza, fritti | CaSA.OL5 E | Wllon ' Picra | Wlten < Voosto | Ukert | fatti a | mano | Vi 79 | 12119 [ | 2,1)"
+data/rome_test/P06/IMG_9029_t015.51s.jpg,P06,P06,1,8.5456,6.9559,P06:8.55|P08:1.59|P02:0.00,"Pizza , fritti | ~AsAo_ _e | Vt | : | 7Wve"" | atti a mano | 1"""
+data/rome_test/P06/IMG_9029_t016.01s.jpg,P06,P06,1,7.7646,5.6147,P06:7.76|P08:2.15|P02:0.00,"fritti | 'SADf | Vk | Wlkae | tti | 0 | mano | Xwtefnnvt | Pizza,"
+data/rome_test/P06/IMG_9029_t016.51s.jpg,P06,P06,1,8.4338,6.2718,P06:8.43|P08:2.16|P02:0.00,"fritt | '1 | Pe | atti a | mano | Pizza,"
+data/rome_test/P06/IMG_9029_t017.01s.jpg,P06,P06,1,5.428,3.2779,P06:5.43|P08:2.15|P02:0.00,"fri | 2uuE | Ikm Vas | 'atti | al mano | 29'"""" | Pizza,"
+data/rome_test/P07/IMG_9032_t000.00s.jpg,P07,P07,1,2.8242,1.6325,P07:2.82|P02:1.19|P05:1.19,BAR | 1 | D'EU | SIAM | LhcOTTINO | ~uhcomo | PIZZERIA | mcomo  | yuKtail ' | cay
+data/rome_test/P07/IMG_9032_t000.50s.jpg,P07,P07,1,3.5717,2.0899,P07:3.57|P02:1.48|P05:1.48,BAR | 1 | cal | D'EL | SIAN | IhcOTTINO | 'LRcomo | PIZZERIA | Vfcomo | osKTlL '
+data/rome_test/P07/IMG_9032_t001.00s.jpg,P07,P07,1,2.8287,2.5298,P07:2.83|P02:0.30|P05:0.30,1 | ( | D' | SI | LRcOTTIN | ~uhcomo - | PIZZERIA | como  | 'BAR _ | s5uXThll ~
+data/rome_test/P07/IMG_9032_t001.50s.jpg,P07,P07,1,4.063,2.4845,P07:4.06|P02:1.58|P05:1.58,1hca | ~LRcomo | PIZZERIA | ~hcomo= | BAR | Fugxtail ^
+data/rome_test/P07/IMG_9032_t002.00s.jpg,P07,P07,1,3.8609,2.6549,P07:3.86|P02:1.21|P05:1.21,IL | WURcofno . | PIZZERIA | keomo | BAR | Gukthil ~
+data/rome_test/P07/IMG_9032_t002.50s.jpg,P07,P07,1,2.7085,1.1563,P07:2.71|P02:1.55|P05:1.55,"PIzZERIA | ""uhcomo | como | BAR | Goextail ~"
+data/rome_test/P07/IMG_9032_t003.00s.jpg,P07,P07,1,4.9623,3.3886,P07:4.96|P02:1.57|P05:1.57,PIZZERIA | 1w | 'Lhcomno | BAR | Aucomo | CocKtail ~
+data/rome_test/P07/IMG_9032_t003.50s.jpg,P07,P07,1,4.4453,2.8805,P07:4.45|P02:1.56|P05:1.56,PIZZER | Lhcoino | BAR | euhcomo | CocKTAIL ~
+data/rome_test/P07/IMG_9032_t004.00s.jpg,P07,P02,0,1.5952,0.0,P02:1.60|P05:1.60|P07:1.60,"PIZ | 'Lhconno- | BAR | ""tivz | WAfo | SSEKTAil | ~ucomo"
+data/rome_test/P07/IMG_9032_t004.50s.jpg,P07,P02,0,1.5641,0.0,P02:1.56|P05:1.56|P07:1.56,"""uficomo- | BAR | GJEKTAIL | ~ucoino | sapr;"
+data/rome_test/P07/IMG_9032_t005.00s.jpg,P07,P07,1,1.615,1.5141,P07:1.62|P12:0.10|P19:0.10,"""1fcOl"" | Tro | Ba | GaS | PK(o | GocKTAIL | 7 SALATO | PLhCono ~ | ""Gags | GStroHOMA | bafes"
+data/rome_test/P07/IMG_9032_t005.50s.jpg,P07,P07,1,4.1215,2.3203,P07:4.12|P12:1.80|P19:1.80,LhCO~ | { | Hw | Mutde | H | Jw (auo | PKCHU | GASTRONCN | coEKTAIl | PRU7S) | ' SALATO | s1lcoiino _ | GASTRONOMIA | 24r | cono  | 7717 | Cafr; | 0157777
+data/rome_test/P07/IMG_9032_t006.00s.jpg,P07,P07,1,3.196,2.3615,P07:3.20|P12:0.83|P19:0.83,"Iacer | Hpal | Murale | 12"" | Falio | GASTRONo | Pru/o | coEKtai | SALATO | ""LhcOTiNo - | ""aaa | GASTRONOMIA | Safes |"
+data/rome_test/P07/IMG_9032_t006.51s.jpg,P07,P07,1,4.6693,2.8289,P07:4.67|P12:1.84|P19:1.84,"H0M' | aiel | HIN? | IN Falio | SALATO | zhcOtTNG | Gastaonom | PKINZ ) | CoEKte | SALATO | ""LhcWnTNo - | GASTRONOMIA | EAR | 'Ucono | 77717 | CafesT | 0157777"
+data/rome_test/P07/IMG_9032_t007.01s.jpg,P07,P07,1,3.8735,2.8292,P07:3.87|P12:1.04|P19:1.04,"Ce0 | ""6 | dr | In Pelio | 11/1 | Ql R1al 1 | zhcOTTNO | GoEKta | ""R0) | SALATO | ""Lhc8niNo | GASTEONOMIA | 2 | 'uRcono | CaF""st777 7 | A157  17 | 88 | Mrale"
+data/rome_test/P07/IMG_9032_t007.51s.jpg,P07,P07,1,4.9914,2.8274,P07:4.99|P12:2.16|P19:1.83,"o | CE | h a ' | dk | Marrdle | Palo | 1 | Caljiu | SAL | LhcTTTNG | Astaono | GoEK | 0/) | SALATO | ""LhcÍnTN? | GASTRONOMIA | Bar | siksomo | Cafest--717 | AIST*77 | VCfirurc"
+data/rome_test/P07/IMG_9032_t008.01s.jpg,P07,P07,1,5.9571,4.2048,P07:5.96|P12:1.75|P19:1.26,IL | Chl | hpa | 43 RlIA | di | Mafdle | 2 | IN PALIo | Ato | Sal | fc8tTN8 | DoLCE | GastaonoMi | Vu7s ) | 6y | SALATO | 'zhcÍNTN8 | GASTRONOMIA | BaR | 'ubcono | Caffs77731) | AIST777 | Venisure | IFE
+data/rome_test/P07/IMG_9032_t008.51s.jpg,P07,P07,1,6.2779,2.832,P07:6.28|P12:3.45|P19:1.85,"CE 0 | 'DOL' | 1L | ap' | 43 RIFIA | 5as | 06 | Nafale | 5s1lQ | In PAl ^ | hcOTTINO | 25 | G Steon | PRu ) | SALATO | hcp_TNO | GASTRONOMIA | BAR | ""ufcomo | Caffs77771,> | Vegisufe | 8I37777 | AE"
+data/rome_test/P07/IMG_9032_t009.01s.jpg,P07,P05,0,0.3322,0.3322,P05:0.33|P02:0.00|P03:0.00,"pI,1 | '` ~ | LfiCOTtNo | Uorno | Caff:/"
+data/rome_test/P07/IMG_9032_t009.51s.jpg,P07,P07,1,5.3245,1.88,P07:5.32|P12:3.44|P19:1.84,L | IL | 1 ^ | nqn | moons | Ri | Manralles | H4 | IN Pl LIo | Ucun | TTo | 1v7 ) | SALATO | LhcTifN8 | GASTRONOMIA | BAR | 0inu | 'LfcoTo | affg77sR1:) | 9r5ui | BIS7707 | A2 | 0u1ro
+data/rome_test/P07/IMG_9032_t010.01s.jpg,P07,P07,1,2.8319,2.6352,P07:2.83|P12:0.20|P19:0.20,Ri | Nare | SALATO | zhcTCZNG | GAStronovia | Bap | CafFs7 =-1~ | 'LFcomo | 8I377)7
+data/rome_test/P07/IMG_9032_t010.51s.jpg,P07,P07,1,4.6125,1.1635,P07:4.61|P12:3.45|P19:1.84,"fc | SALA ! ~ | 1hgTiTnG | GASTRONOMIA | BAR | Caffz77531a) | ""/s1n | LRCOTNo  | 8I57307 | Mioone"
+data/rome_test/P07/IMG_9032_t011.01s.jpg,P07,P07,1,5.0257,1.5814,P07:5.03|P12:3.44|P19:1.84,"SALA! | 1fT8iTNG | GASTRONOMIA | BAR | Caffst571) | n718e | LCOTTNO  | RISTRO7 | ""Pc `"
+data/rome_test/P07/IMG_9032_t011.51s.jpg,P07,P07,1,3.4521,0.0,P07:3.45|P12:3.45|P19:1.85,SAL | O | Fs - | 1f8TiTNO | GASTRONOMIA | BAR | CaffsT777} | 1is11)1 | S | LhcOTTNO | 11R' | 0911 / | 8137207 | Glovoo | rr | moone
+data/rome_test/P07/IMG_9032_t012.01s.jpg,P07,P07,1,5.3996,2.7394,P07:5.40|P12:2.66|P05:2.04,"0 | CE0 | 3777 | Ecc-vo | e | SALATO | ìhnTTiìNN8 | GASTRONOMIA | BAR | 11S [ I,i | Slato | zhcOTINO | Cyffiiki | Caff7 | 3I37307 | Glovoa | moone"
+data/rome_test/P07/IMG_9032_t012.51s.jpg,P07,P07,1,5.7011,2.7911,P07:5.70|P12:2.91|P02:1.52,0 | 0c0 | zficOno | Fcc  ~ | 63uc | SALATO | 1hRGTiìN8 | GASTRONOMIIA | Biin | BAR | Caf | 31377)7 | 2841 | roo
+data/rome_test/P07/IMG_9032_t013.01s.jpg,P07,P07,1,3.8199,3.1732,P07:3.82|P02:0.65|P05:0.65,0 | SALATO | OLCE @ SAATC | 1s1186v | ufRzGCTì8 | GASTESISM | 4an1 1 11 Ia | LfGTTTNC | BaR | 3137707 | caft | /L | fc ~ v | 252 | s | Glovor | (noone
+data/rome_test/P07/IMG_9032_t013.51s.jpg,P07,P07,1,6.3175,3.6447,P07:6.32|P12:2.67|P19:1.56,SALATO | LfAcOTTINO | OLCE Q5a1 | 115 1 16)1 | nfRGTirì8 | A/  (AA | Co | BAR | GASTRONOMIA | hcor  | 31377217 | caFt | JL_ | 2184 | Glovo | na | Moon
 data/rome_test/P07/IMG_9032_t014.01s.jpg,P07,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,25 | ~vre330i | fconvo _ | 3nf | ncoTó - | E_ _ | 21. `
-data/rome_test/P07/IMG_9032_t014.51s.jpg,P07,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,<VfeT TER{ | hcoio - | Sno | DOLCE p2a0 | iIncoio - | 2a5 | Ga | Fe=  | 7151 ` ` | 27
+data/rome_test/P07/IMG_9032_t014.51s.jpg,P07,P07,1,0.229,0.229,P07:0.23|P02:0.00|P03:0.00,<VfeT TER{ | hcoio - | Sno | DOLCE p2a0 | iIncoio - | 2a5 | Ga | Fe=  | 7151 ` ` | 27
 data/rome_test/P07/IMG_9032_t015.01s.jpg,P07,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"V1 1 | ""feo | 24 | 1  | incoio- | OICE Q | 211n,i | Enconos | 2"
-data/rome_test/P07/IMG_9032_t015.51s.jpg,P07,P07,1,0.4298,0.4298,P07:0.43|P02:0.00|P03:0.00,CE | 3a9 | 2E7 | Fn/11 | Un | AFAGOITINO | 0151ine) | Fnconio ~ | nfcorno | 0S< | Cuiskiopr
+data/rome_test/P07/IMG_9032_t015.51s.jpg,P07,P07,1,0.4213,0.4213,P07:0.42|P02:0.00|P03:0.00,CE | 3a9 | 2E7 | Fn/11 | Un | AFAGOITINO | 0151ine) | Fnconio ~ | nfcorno | 0S< | Cuiskiopr
 data/rome_test/P07/IMG_9032_t016.01s.jpg,P07,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"CNFFETTEK | fncomo | ""FRc - | {csus; | 257"
 data/rome_test/P07/IMG_9032_t016.51s.jpg,P07,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"cosMopoi | TET | LC | {como | 3siveni | ""fAcc"" ~ | 2EZ | {nconos | MC"
 data/rome_test/P07/IMG_9032_t017.01s.jpg,P07,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,ì | cosMoPoi | Ie | En | IfnCoTo - | Bisime) | #Inccrs | Fconos
@@ -169,10 +169,10 @@ data/rome_test/P08/IMG_9037_t004.50s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00
 data/rome_test/P08/IMG_9037_t005.00s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Ivona @ak | [MM | 2 | C | Siutc | 290 | 17 | 8 | MM | Afl
 data/rome_test/P08/IMG_9037_t005.50s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Jqv @i7n | IqnO | Mom | Mu | Mq | U] | ARE | Suttl | 290 | Mna | 7E | 8 | MIc
 data/rome_test/P08/IMG_9037_t006.00s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,nqg @iD | MqRSO | [D[Ro | WIRIS] | Mqo | AREA | Suel | 299 | 7/> | e | TE2 | Vuotn s | 8 | M | JEin]
-data/rome_test/P08/IMG_9037_t006.51s.jpg,P08,P08,1,0.6222,0.6222,P08:0.62|P02:0.00|P03:0.00, | nq co | QMCIRSO | [DDErI | MESQ] | SE | Sukkl | Bacrala | 7EA | ^ n | 8 | SSMM | CNr | MM | AREA
-data/rome_test/P08/IMG_9037_t007.01s.jpg,P08,P08,1,1.1351,1.1351,P08:1.14|P02:0.00|P03:0.00,di | nqu] @IL | RHCORSC | [WEORIO | [SERSQ] | uqun | uana | Seouon | 272 | Saccalà | 742 | ^ | 8 | MI | M =
-data/rome_test/P08/IMG_9037_t007.51s.jpg,P08,P08,1,1.9042,1.9042,P08:1.90|P02:0.00|P03:0.00,P | Sal | di | o | pOODOhC | Ya | [SIGIE | PSMS | SS | Baccalà | P4Z | Zuetti | Kok | C
-data/rome_test/P08/IMG_9037_t008.01s.jpg,P08,P08,1,1.4959,1.4959,P08:1.50|P02:0.00|P03:0.00,di | MTC | RO | [S | Q | r | Baccalà | PLZA | Zuetti | 8 | tn
+data/rome_test/P08/IMG_9037_t006.51s.jpg,P08,P08,1,0.6099,0.6099,P08:0.61|P02:0.00|P03:0.00, | nq co | QMCIRSO | [DDErI | MESQ] | SE | Sukkl | Bacrala | 7EA | ^ n | 8 | SSMM | CNr | MM | AREA
+data/rome_test/P08/IMG_9037_t007.01s.jpg,P08,P08,1,1.1127,1.1127,P08:1.11|P02:0.00|P03:0.00,di | nqu] @IL | RHCORSC | [WEORIO | [SERSQ] | uqun | uana | Seouon | 272 | Saccalà | 742 | ^ | 8 | MI | M =
+data/rome_test/P08/IMG_9037_t007.51s.jpg,P08,P08,1,1.8666,1.8666,P08:1.87|P02:0.00|P03:0.00,P | Sal | di | o | pOODOhC | Ya | [SIGIE | PSMS | SS | Baccalà | P4Z | Zuetti | Kok | C
+data/rome_test/P08/IMG_9037_t008.01s.jpg,P08,P08,1,1.4664,1.4664,P08:1.47|P02:0.00|P03:0.00,di | MTC | RO | [S | Q | r | Baccalà | PLZA | Zuetti | 8 | tn
 data/rome_test/P08/IMG_9037_t008.51s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,dc | 29 | T | nz | 0kI | Pud | Sacealn | 71ZL4 | 7uetti | Mdks | 
 data/rome_test/P08/IMG_9037_t009.01s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,di | 292 | PvA | 5Z_4 | Bacea] | 7dletti | Coks
 data/rome_test/P08/IMG_9037_t009.51s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"di | gacec | 292 | PI | Kexcohy | ""2 | 7ZL | Zdletti | Koks"
@@ -184,25 +184,25 @@ data/rome_test/P08/IMG_9037_t012.01s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00
 data/rome_test/P08/IMG_9037_t012.51s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Le | 252 | PT | PlZQm | ~o | vaU | KokS
 data/rome_test/P08/IMG_9037_t013.01s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Eluel | Adendi | [292 | P  | Jmnpo | Vae | P12ZA | Satpli | Guala | abaU' | %oks
 data/rome_test/P08/IMG_9037_t013.51s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,gee | Eux | 292 | PL_ ' | Jam2op | U | Wao | hena | Vane | Puo | Vilat:hnn | 212QI | Sutkli | al4 | Gucala | Kok
-data/rome_test/P08/IMG_9037_t014.01s.jpg,P08,P08,1,2.4285,2.4285,P08:2.43|P02:0.00|P03:0.00,E4es | Suml | Aiedindi | 292 | Pr~ | m2%2 | Aacao | Ur | At | Rouowoo | We | Gium0la | PCCC | 8 | 852whats4gg | BiZA | Baccala | Yok
-data/rome_test/P08/IMG_9037_t014.51s.jpg,P08,P08,1,0.041,0.041,P08:0.04|P02:0.00|P03:0.00,2122ALEe9  | Ztei Saccala | Sutblì | 292 | Blz | 1o | 4e | Wi3aso | 249 | Koke
-data/rome_test/P08/IMG_9037_t015.01s.jpg,P08,P08,1,0.4843,0.4843,P08:0.48|P02:0.00|P03:0.00,2iZZALEsa | Zuetti di Baccala | Sehle | 1292 | PEZ | Uro | Auulo | Cau | 940 | HuUCd | Pzc7 | 7 Whatsepp | 26774424 0 | Koks
-data/rome_test/P08/IMG_9037_t015.51s.jpg,P08,P08,1,0.729,0.729,P08:0.73|P02:0.00|P03:0.00,lecti di Baccalà | Sehle | 222a124/ | 292 | RIZA | Ul | QuIatao | OonoA | non | 66 |  | Koks
+data/rome_test/P08/IMG_9037_t014.01s.jpg,P08,P08,1,2.3804,2.3804,P08:2.38|P02:0.00|P03:0.00,E4es | Suml | Aiedindi | 292 | Pr~ | m2%2 | Aacao | Ur | At | Rouowoo | We | Gium0la | PCCC | 8 | 852whats4gg | BiZA | Baccala | Yok
+data/rome_test/P08/IMG_9037_t014.51s.jpg,P08,P08,1,0.0402,0.0402,P08:0.04|P02:0.00|P03:0.00,2122ALEe9  | Ztei Saccala | Sutblì | 292 | Blz | 1o | 4e | Wi3aso | 249 | Koke
+data/rome_test/P08/IMG_9037_t015.01s.jpg,P08,P08,1,0.4747,0.4747,P08:0.47|P02:0.00|P03:0.00,2iZZALEsa | Zuetti di Baccala | Sehle | 1292 | PEZ | Uro | Auulo | Cau | 940 | HuUCd | Pzc7 | 7 Whatsepp | 26774424 0 | Koks
+data/rome_test/P08/IMG_9037_t015.51s.jpg,P08,P08,1,0.7146,0.7146,P08:0.71|P02:0.00|P03:0.00,lecti di Baccalà | Sehle | 222a124/ | 292 | RIZA | Ul | QuIatao | OonoA | non | 66 |  | Koks
 data/rome_test/P08/IMG_9037_t016.01s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,4 Sacealà | Sehhe | 2422a754} | ~s | PZZ | 7l | Bo | 5t | 68u?0 | EOCO | DuC5 | et:edp | E22224240 | Boks
-data/rome_test/P08/IMG_9037_t016.51s.jpg,P08,P08,1,1.1667,1.1667,P08:1.17|P02:0.00|P03:0.00,e | 222 | 292 | [72 | Woli | GMaugo | GTnd | Bono8ncosio | Guumo] | mia o | 5 e WhatsApp | B522448459 | Baccala | 45en | Suhnle | Kíoks
-data/rome_test/P08/IMG_9037_t017.01s.jpg,P08,P08,1,0.7798,0.7798,P08:0.78|P02:0.00|P03:0.00,2 | [2oz | D1ZZA | Wll | Omauao | Gmtsnd | 2094cee99 | 5u251SS? | MdGo | WhatsAppl | Baccala | E2 | Suhhe | he | Kidks | 3522448459
+data/rome_test/P08/IMG_9037_t016.51s.jpg,P08,P08,1,1.1436,1.1436,P08:1.14|P02:0.00|P03:0.00,e | 222 | 292 | [72 | Woli | GMaugo | GTnd | Bono8ncosio | Guumo] | mia o | 5 e WhatsApp | B522448459 | Baccala | 45en | Suhnle | Kíoks
+data/rome_test/P08/IMG_9037_t017.01s.jpg,P08,P08,1,0.7643,0.7643,P08:0.76|P02:0.00|P03:0.00,2 | [2oz | D1ZZA | Wll | Omauao | Gmtsnd | 2094cee99 | 5u251SS? | MdGo | WhatsAppl | Baccala | E2 | Suhhe | he | Kidks | 3522448459
 data/rome_test/P08/IMG_9037_t017.51s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,12oz | 122A | 021 | Zauoo | Ztond | SaRoso | VRADILESCO | JCMOC5 | WhatsApP | 8ccaea | FS | Suphli | Yae | 8iows | 522448459
-data/rome_test/P08/IMG_9037_t018.01s.jpg,P08,P06,0,0.4158,0.0,P06:0.42|P08:0.42|P02:0.00,[2oz | PEZZA | Qoli | GzauCO | ItEGlIn | GZATONDA | 202098nnooo | WuuoDuucsa | Saceala | Suhn | {5 | an | Sioks | G350 | CUB | VnB | WhatsApp | 3522448459
+data/rome_test/P08/IMG_9037_t018.01s.jpg,P08,P06,0,0.4059,0.0,P06:0.41|P08:0.41|P02:0.00,[2oz | PEZZA | Qoli | GzauCO | ItEGlIn | GZATONDA | 202098nnooo | WuuoDuucsa | Saceala | Suhn | {5 | an | Sioks | G350 | CUB | VnB | WhatsApp | 3522448459
 data/rome_test/P08/IMG_9037_t018.51s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,PDZA | Qhi | arzaudio | erzuoD | 60195ee59 | Gvcaooa? | oala | SW | 0ws) | BCoCSO | ~=::222 | 2522222 29
-data/rome_test/P08/IMG_9037_t019.02s.jpg,P08,P08,1,0.6812,0.1695,P08:0.68|P06:0.51|P02:0.00,[ | P1ZZA | Tl | GzAtgo | 80ATOnD | Po1oannogo | 00 | Saccala | Suh | Ko | 3 | CEsCe | GQJUURA | 45o | GGUB | PATUB | WhatsApp | 3522448459
+data/rome_test/P08/IMG_9037_t019.02s.jpg,P08,P08,1,0.6656,0.1661,P08:0.67|P06:0.50|P02:0.00,[ | P1ZZA | Tl | GzAtgo | 80ATOnD | Po1oannogo | 00 | Saccala | Suh | Ko | 3 | CEsCe | GQJUURA | 45o | GGUB | PATUB | WhatsApp | 3522448459
 data/rome_test/P08/IMG_9037_t019.52s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"Fe | PlzA | Toli | Eiao | Iuzouae | 0a53o | Bacola, | Sux | 3 | Boloi | 0ICE3 | FUC | C | Eu | ioa z2cd | 2522442462"
-data/rome_test/P08/IMG_9037_t020.02s.jpg,P08,P08,1,0.8648,0.6672,P08:0.86|P06:0.20|P02:0.00,"2 | CU_ouCUO | cuztD | GOLLOARR95TO | @C | Apn | uce | di | Baccala , | Suph | P1ZZA | Usl; | CESCr | GRUUURA | Cso | Cc | BATATNC | Whu  | s5  | 85224"
+data/rome_test/P08/IMG_9037_t020.02s.jpg,P08,P08,1,0.8469,0.654,P08:0.85|P06:0.19|P02:0.00,"2 | CU_ouCUO | cuztD | GOLLOARR95TO | @C | Apn | uce | di | Baccala , | Suph | P1ZZA | Usl; | CESCr | GRUUURA | Cso | Cc | BATATNC | Whu  | s5  | 85224"
 data/rome_test/P08/IMG_9037_t020.52s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Ec | 5 | Gezouauo | Gud | BGuoannogo | Gnanjynga | Go | 9 | Cetti | 'Gavdo | 2h | P17ZA | Ur | GRMBC | BATATNBL | WhatsApp | B522448459
 data/rome_test/P08/IMG_9037_t021.02s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,8 | 5 | [ | { | GaaToo | Gznto | contouo p | @uumpna | 0e | Qeetti | 'Gouala | PVZA | Ugl | 3 | Csl | G | BATATNBC | WhatsAppl | 8522448459
-data/rome_test/P08/IMG_9037_t021.52s.jpg,P08,P08,1,0.9413,0.9413,P08:0.94|P02:0.00|P03:0.00,"8 | 5 | Guaatoo | CT | POIOLOCo9O | Gunumqca | RATATDLMhatsa | (e | Ciletti | 'Govaa | IsC | P""7zzN | Ur | {065855 | 3 | Gcl | WhatsApp | 8522448459"
+data/rome_test/P08/IMG_9037_t021.52s.jpg,P08,P08,1,0.9227,0.9227,P08:0.92|P02:0.00|P03:0.00,"8 | 5 | Guaatoo | CT | POIOLOCo9O | Gunumqca | RATATDLMhatsa | (e | Ciletti | 'Govaa | IsC | P""7zzN | Ur | {065855 | 3 | Gcl | WhatsApp | 8522448459"
 data/rome_test/P08/IMG_9037_t022.02s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,86 | Ugl | auao | Gtcko | Ponoumoso | Guumoca | Axngos?? | 0e | WhatsAppl | Cietu | 'Yaa | RSe | P17ZA | Jas6s | 82a | 8 | 3522448459
-data/rome_test/P08/IMG_9037_t022.52s.jpg,P08,P08,1,0.3329,0.0324,P08:0.33|P06:0.30|P02:0.00,86  | 8so | U5l | [u85233 | Auao | Qzton | BouOtnnoso | GRJuumoca | Iangomca | Oe | Fietti | 'e | PWMN | 8122a | 8 | WhatsAppl | 3522448459
-data/rome_test/P08/IMG_9037_t023.02s.jpg,P08,P08,1,1.1295,1.1295,P08:1.13|P02:0.00|P03:0.00,8 | 0je | 0 | aztond | ~POlOtaroso | FRiJUMOC?} | Jxungcngr | Je | Ciletti | Yae | P17ZA | Uh | C65835  | 8u22a | ucuo | 3 | WhatsAppl | 3522448459
+data/rome_test/P08/IMG_9037_t022.52s.jpg,P08,P08,1,0.3263,0.0317,P08:0.33|P06:0.29|P02:0.00,86  | 8so | U5l | [u85233 | Auao | Qzton | BouOtnnoso | GRJuumoca | Iangomca | Oe | Fietti | 'e | PWMN | 8122a | 8 | WhatsAppl | 3522448459
+data/rome_test/P08/IMG_9037_t023.02s.jpg,P08,P08,1,1.1072,1.1072,P08:1.11|P02:0.00|P03:0.00,8 | 0je | 0 | aztond | ~POlOtaroso | FRiJUMOC?} | Jxungcngr | Je | Ciletti | Yae | P17ZA | Uh | C65835  | 8u22a | ucuo | 3 | WhatsAppl | 3522448459
 data/rome_test/P13/IMG_9047_t000.00s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
 data/rome_test/P13/IMG_9047_t000.50s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
 data/rome_test/P13/IMG_9047_t001.00s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
@@ -223,106 +223,106 @@ data/rome_test/P13/IMG_9047_t008.01s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00
 data/rome_test/P13/IMG_9047_t008.51s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,4a | 25553827 | UBERTINI | 7OEGL
 data/rome_test/P13/IMG_9047_t009.01s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Ku | 250E5ye | UBERTINI | CEGLI
 data/rome_test/P13/IMG_9047_t009.51s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,~5 | 2555500 | UBERTID | 'GLI
-data/rome_test/P13/IMG_9047_t010.01s.jpg,P13,P10,0,0.3482,0.3482,P10:0.35|P02:0.00|P03:0.00,Mer | Pan | Gam | Cowlarr | Prizu  Secordi | Nra | 5552822 | UBER | OEGLI
+data/rome_test/P13/IMG_9047_t010.01s.jpg,P13,P10,0,0.3413,0.3413,P10:0.34|P02:0.00|P03:0.00,Mer | Pan | Gam | Cowlarr | Prizu  Secordi | Nra | 5552822 | UBER | OEGLI
 data/rome_test/P13/IMG_9047_t010.51s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1 | Innn | Hiwu | Secouno | Contorwo | Pw | Primi eSecondi | [l3ro | Portar via | Iio | Ss52h | UBI | PEGLI | OCTITPIA
-data/rome_test/P13/IMG_9047_t011.01s.jpg,P13,P13,1,2.6566,2.6566,P13:2.66|P02:0.00|P03:0.00,Vo Panzo | Priro | Secondo | Contorno | 1u | Primi eSecondi | 6iso | portar via | 1niiyis} | 98592 | DEGLI | OSTERIA
-data/rome_test/P13/IMG_9047_t011.51s.jpg,P13,P13,1,2.884,2.884,P13:2.88|P02:0.00|P03:0.00,"Pruo | Primo | Secondo | Contorno | aain | ;125o | Krimi e Secondi | 6150o | portar via | 351,172615} | 3862 | DEGL | OSTERIA | Wawu"
-data/rome_test/P13/IMG_9047_t012.01s.jpg,P13,P13,1,2.6561,2.6561,P13:2.66|P02:0.00|P03:0.00,"Menu Pranzo} | Primo | rontorno | 9,) | Secondi | uixorin | 7a | 319.132615} | 93 | DEI | OSTERIA | Secondo"
-data/rome_test/P13/IMG_9047_t012.51s.jpg,P13,P13,1,2.8902,2.3023,P13:2.89|P10:0.59|P02:0.00,9 | Menù Pranzo} | Primo | Contorno | FLln / | ino | Alfueraale | Praro {nso | 6121 | iuo @kvILVIT | 61500 | OSTERIA | Secondo
-data/rome_test/P13/IMG_9047_t013.01s.jpg,P13,P13,1,2.8902,2.8902,P13:2.89|P02:0.00|P03:0.00,Primo | Contorno | Iiualhat | [2cunu | 012W | Juuo @oiFtF | € | 1500 | OSTERIA | Pranzo | (Menù | Secondo
-data/rome_test/P13/IMG_9047_t013.51s.jpg,P13,P13,1,2.6374,2.6374,P13:2.64|P02:0.00|P03:0.00,"Menù Pranzo | Secondo | Contorno | Kueso | 'mrrurle | 7ufiso | ""120 | MO-VIIfT RTAsin7 | 1500 | OSTERIA | Burno"
-data/rome_test/P13/IMG_9047_t014.01s.jpg,P13,P13,1,1.7146,1.2264,P13:1.71|P10:0.49|P02:0.00,Pen | Menù Pranzo | Primo | Contorno | Vinao Biancor Kosso | 1 2 Acquot Mlinerale | Fasu | 61210 | 'rimi e Sec | SabATO DoMETCAE IFSII7 | portar | Mo6845032 | 1500 | OSTERII | Doo? | Secondo
-data/rome_test/P13/IMG_9047_t014.51s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"D00 | Don) | Menù Pranzo | Primo | Secondo | Contorno | Btanco | 1 2 Acqua Minevale | 4u | Fnw | 612, | Puuni e S | Sapato DOMEVICAr #EsTMT | Pori | Tel @ | 1500 | OSTEH"
-data/rome_test/P13/IMG_9047_t015.01s.jpg,P13,P13,1,2.4083,2.4083,P13:2.41|P02:0.00|P03:0.00,589< | OSTER | Menù Pranzo | Primo | Secondo | Contorno | 12acqud | 612 | GO-DONEVIC ! | 1500
-data/rome_test/P13/IMG_9047_t015.51s.jpg,P13,P13,1,1.9623,1.4022,P13:1.96|P10:0.56|P02:0.00,3a Shr | 1 | seas | OSTERIA | Menù Pranzo | Primo | Secondo | Contorno | 14 Vino Binnco Rons | 1 2 Icqua | MaBiTo-DOlFSi ^ : 7ESIM | 150o | DOD
-data/rome_test/P13/IMG_9047_t016.01s.jpg,P13,P13,1,0.8558,0.8558,P13:0.86|P02:0.00|P03:0.00,Menù Pranzo | Prinio | Secoao | Contorno | Acou | 1500 | 00 | Chr | 9o | Ss | OSTERI' | SGir 2uaes
-data/rome_test/P13/IMG_9047_t016.51s.jpg,P13,P13,1,0.5625,0.5625,P13:0.56|P02:0.00|P03:0.00,enù Pranzo | Primo | Seco.o | Contorno | 1l+ Viuo Bianco Rosso | 1/2 Acqua Mlinerane | Prezzo [isso | IX | 6 | 1500 | OSTERIS | SBATO-DovevICae Fesinva
-data/rome_test/P13/IMG_9047_t017.01s.jpg,P13,P10,0,0.4129,0.4129,P10:0.41|P02:0.00|P03:0.00,"'Primo | Lecondo | Contorno | 11/+ Vino Bicucos Kass | 1/2 Acqua Minerake | Prorzo | Fiso) | Krinlesavn | 12,,0 | 1500 | OSpAR | Pranzos | SBATO-DoUEVCIIESIW  | 4"
-data/rome_test/P13/IMG_9047_t017.51s.jpg,P13,P10,0,0.9919,0.5251,P10:0.99|P13:0.47|P02:0.00,"Primo | econdo | Contorno | Vino Biauco Ilocso | 1/2 Acqna Minerale | Prezzo | 12u | 11500 | SS"" | OSTeRIA  | Pranzo | SUUO-DOMEMAehFt/I | NCCO"
-data/rome_test/P13/IMG_9047_t018.01s.jpg,P13,P13,1,2.001,2.001,P13:2.00|P02:0.00|P03:0.00,"'rimo | econdo | 'Contorno | Vuo Ritnco | 112 Acqua Minerele | PnzoFiso | 1,o | @iRito-DowevCAn Fisin [ | 7500 | 8"" | OSTERIA | Pranzo | UCCO"
-data/rome_test/P13/IMG_9047_t018.51s.jpg,P13,P13,1,0.8513,0.8513,P13:0.85|P02:0.00|P03:0.00,"rimo | condo | 'ontorno | Hiauuco Rossn | Acqua Mínerale | erezoflsu | 4l2,Wu | RAO-DoMeTCAZfESinI | 00 | OSTERTA , | ranzo"
-data/rome_test/P13/IMG_9047_t019.01s.jpg,P13,P13,1,0.1369,0.1369,P13:0.14|P02:0.00|P03:0.00,"1z0 | imo | ondo | ontorno | iqVal iomeruie | ohuo | 2Wu | 7u-oieviCte FestMt | OSteRTA ,"
-data/rome_test/P13/IMG_9048_t000.00s.jpg,P13,P13,1,2.8772,2.8772,P13:2.88|P02:0.00|P03:0.00,Oh | @eGIT | Secondo | Contorno | Wuto Biaumn Poso | 12 Acqua Mixernle | 1240 | 'Govesicinksi | 1500 | DOD | CHR | 'LAB | iea5 | 2SE | OSTERIA | Pranzos | Primo
-data/rome_test/P13/IMG_9048_t000.50s.jpg,P13,P13,1,2.8817,2.8817,P13:2.88|P02:0.00|P03:0.00,@h | puom | Secondo | Contorno | UfaucoRuus | Acqua Alinenine | 120 | fnr' Sundl | MMEUCIHFMMT | 1500 | D00 | ChR | LAE | 6245 | XSA | OSTERIA | Pranzol | Primo | 4o | 4
-data/rome_test/P13/IMG_9048_t001.00s.jpg,P13,P13,1,2.8595,2.8595,P13:2.86|P02:0.00|P03:0.00,Oh | puhom | Pranzo | Secondo | Contorno | oanangohs | Acuui | 12w | 'MneCItioTn | 1500 | D00 | CHR | 'LAE | ne9 | 4955 | OSTERIA | Primo | 4
-data/rome_test/P13/IMG_9048_t001.50s.jpg,P13,P13,1,2.8823,2.8823,P13:2.88|P02:0.00|P03:0.00,oh5 | pEdL ) | Pranzo | Primo | Secondo | Contorno | Lino Rhcuco Rotu | 2Acanu ainctai | 12W | DovEnIEHsTnT | 1500 | DOD | ChR | 'LAE | 12a9 | {S | OSTERIA | 4
-data/rome_test/P13/IMG_9048_t002.00s.jpg,P13,P13,1,2.8527,2.3033,P13:2.85|P10:0.55|P02:0.00,5 | Oh | Primo | Secondo | Contorno | Vino Blancu' Rauo | 12 Acqua Mineraie | 12W0 | noueueae | 1500 | @OD | CHR | LAE | 12a5 | Ssiy | OSTERIA | @ECI  | Pranzo | Kxaco
-data/rome_test/P13/IMG_9048_t002.50s.jpg,P13,P13,1,2.8796,1.183,P13:2.88|P10:1.70|P02:0.00,5 | @Egu | 'nu | Primo | Secondo | (Contorno | Vino Bianco Ravo | 12 Acqjua Jffnerile | 12W | 1500 | O2 | CHRLAE | On | 62a | 6S5s | OSTERIA | Pranzo | 0-DoviM IEI7
-data/rome_test/P13/IMG_9048_t003.00s.jpg,P13,P13,1,2.8838,2.2063,P13:2.88|P10:0.68|P02:0.00,5 | enù | Primo | Secondo | Contorno | 1/4 Vino Blanco} Rosso | 1/72 Acqua Minerale | Vr7o Fissu | Pnmi Secosd | e 12W | &e 1500 | ChR | LA | 62as | Sss | OSTERIA | @ECI | Pranzol | [OUEVCIFINT | SBIU
-data/rome_test/P13/IMG_9048_t003.50s.jpg,P13,P13,1,2.8806,0.0939,P13:2.88|P10:2.79|P02:0.00,@egu | Menù Pranzo | Primo | Secondo | Contorno | 144 | Vino Biancol Rosso | 1l2 Acqua Minerale | Prezzo Fisso | Pomi Sauks | 612W0 | 1500 | Ssieo | OSTERIA | mrttu | EVCIE FESINV | SABAIO-Do
-data/rome_test/P13/IMG_9048_t004.00s.jpg,P13,P13,1,2.8846,0.2032,P13:2.88|P10:2.68|P02:0.00,"Menù Pranzo | Primo | Secondo | Contorno | 1/ | Vino Bianco Rosso | + 1/2 Acqua Minerale | Prezzo Fisso | Primicocora | Uu | steu"" | OSTERIA | @EGUI | 612 | portarth | 1E FESTIVT ! | SABAIO-DOME"
-data/rome_test/P13/IMG_9048_t004.50s.jpg,P13,P13,1,2.8871,0.1785,P13:2.89|P10:2.71|P02:0.00,Menù Pranzo | Primo | Secondo | Contorno | 1/4 | Vino Biancol Rosso | + 1/2 Acqua Minerale | Prezzo Fisso | Primi | 713 | Sy | OSTERIA | @EGI | ieSabnd | aparti | Ivv
-data/rome_test/P13/IMG_9048_t005.00s.jpg,P13,P13,1,2.8895,0.7537,P13:2.89|P10:2.14|P02:0.00,Menù Pranzo | Primo | Secondo | Contorno | Ilé | Vino Biancol Rosso | + 1/2 Acqua Minerale | Prezzo Fisso | Pumi | LSE | OSTERIA | DEGI | cSecondi | portarin
-data/rome_test/P13/IMG_9048_t005.50s.jpg,P13,P13,1,2.8791,1.4721,P13:2.88|P10:1.41|P02:0.00,Menù Pranzo | Primo | Secondo | Contorno | 1/4   Vino Biancol Rosso | + 1/2 Acqua Minerale | Prezzo Fisso | Prmie | SE | OSTERIA | DEGI | eSécondi | Mrtariv
-data/rome_test/P14/IMG_9052_t000.00s.jpg,P14,P14,1,0.7449,0.7449,P14:0.74|P02:0.00|P03:0.00,"un | rRi | EF 2921V | 5801816 | (Aulro | (rNa 6 | (guokhuy"" | UqCERS > |  BuRRITOS | Mkesks"
-data/rome_test/P14/IMG_9052_t000.50s.jpg,P14,P14,1,0.7881,0.7881,P14:0.79|P02:0.00|P03:0.00,"PURRJ} | P | EF 292HV | Calirorue  | ((gookhiu"" | #QGERS | BuRRITGS | okessms"
-data/rome_test/P14/IMG_9052_t001.00s.jpg,P14,P14,1,1.9982,1.9982,P14:2.00|P02:0.00|P03:0.00,EF29VE | (CAYJzorNe;  | (gookaii | BQGERS7 | BURRITOS | 1BURRE | Sokebnhys | 2
-data/rome_test/P14/IMG_9052_t001.50s.jpg,P14,P14,1,3.992,3.992,P14:3.99|P02:0.00|P03:0.00,C0 | Nse | 2? | EF 29VK | (CALyJzor; | BIQGERS 5 | BURRITOS | BURA | Pokee
-data/rome_test/P14/IMG_9052_t002.00s.jpg,P14,P14,1,4.3527,4.3527,P14:4.35|P02:0.00|P03:0.00,05 | PokÉ | P | (CALJzoRN; | Jraouys | BIRGERS  | BURRITOS | BURI | EBoyhs
-data/rome_test/P14/IMG_9052_t002.50s.jpg,P14,P14,1,4.2983,4.2983,P14:4.30|P02:0.00|P03:0.00,[sBur | 10s | PoKÈBOWLs | P? | CALI R | (@Ookhouse | BIRGERS  | BURRITOS
-data/rome_test/P14/IMG_9052_t003.00s.jpg,P14,P14,1,5.0501,5.0501,P14:5.05|P02:0.00|P03:0.00,"NlAs | ""RS |bun | Os | 1s | POKÈ | P | CALJEI | (ookhouse | BIRGERS | BURF] | EBowLs '"
-data/rome_test/P14/IMG_9052_t003.50s.jpg,P14,P14,1,7.0934,7.0934,P14:7.09|P02:0.00|P03:0.00,Voehi | 7761 | 5 | 722 | POKÈ BOWLS | P? | CAL | ORNA | (ookhousf | BuRgr | BURRITOS | ERS
-data/rome_test/P14/IMG_9052_t004.00s.jpg,P14,P14,1,8.3172,8.3172,P14:8.32|P02:0.00|P03:0.00,(Raslochi | FRS | POKÈ | 2 | Ml | DALI-@RNI: | (ookh@usF | BRGERS | BURRITOS | BOWLS | Oao
-data/rome_test/P14/IMG_9052_t004.50s.jpg,P14,P14,1,8.4036,8.4036,P14:8.40|P02:0.00|P03:0.00,POKÈE | ONLII | Traslocki | CALII-@IRIIA | (okh@usF | BRGERS | BURRITOS | ACERs | ~BOWLS | ORo
-data/rome_test/P14/IMG_9052_t005.00s.jpg,P14,P14,1,8.4422,8.4422,P14:8.44|P02:0.00|P03:0.00,'RGERS | POKÈE | TAcos | 4 | 1 | 4 | Blocyi | CALIIECIRIIA | (CCKH@USF | BJRGERS | BURRITOS | BOWLS | Oroina | Ol
-data/rome_test/P14/IMG_9052_t005.50s.jpg,P14,P14,1,10.6766,10.6766,P14:10.68|P02:0.00|P03:0.00,POKÈE | TAcos' | 5 | Ordina | ONLIN | CALIIECIRIIAA | CCCK#@UF | BuRGERS | BURRITOS | RGER | BOWLS | 1
-data/rome_test/P14/IMG_9052_t006.00s.jpg,P14,P14,1,10.4542,10.4542,P14:10.45|P02:0.00|P03:0.00,POKÈ | TACoS | 1 | Ordina | ONLNE | CALIIECIRII: | CC@KI@UsE | BuRGERS | BURRITOS | URGEF | BOWLS 
-data/rome_test/P14/IMG_9052_t006.50s.jpg,P14,P14,1,7.5973,7.5973,P14:7.60|P02:0.00|P03:0.00,POKÈE | 4 | 3 | 4 | [IIz@IRNMIA | CC@KI@UsF | FERS | BURRITOS | BOWLS | TACOS ' | 1
-data/rome_test/P14/IMG_9052_t007.00s.jpg,P14,P14,1,9.1753,9.1753,P14:9.18|P02:0.00|P03:0.00,POKÈ | Sk | Oroina | OnUNE | ECÌRNNA | CC@KI@UsF | URRITOS | BOWLS | TACOS ` | Mhuan
-data/rome_test/P14/IMG_9052_t007.50s.jpg,P14,P14,1,7.3628,7.3628,P14:7.36|P02:0.00|P03:0.00,5 | POKÈ | xÀ]À | CCCII@:S | BOWLS | TACOS | Mhiuii 
-data/rome_test/P14/IMG_9052_t008.00s.jpg,P14,P14,1,6.5461,6.5461,P14:6.55|P02:0.00|P03:0.00,{À | POKÈ | TACOS ' | sky | CCCKH@ | BOWLS | vwum
-data/rome_test/P14/IMG_9052_t008.50s.jpg,P14,P14,1,8.5623,8.5623,P14:8.56|P02:0.00|P03:0.00,lge| | Coee | CCCIHCU | POKÈ | BOWLS | TACOS | 9awtall 
-data/rome_test/P14/IMG_9052_t009.00s.jpg,P14,P14,1,8.0957,8.0957,P14:8.10|P02:0.00|P03:0.00,Bolone | | Ge | ÉCkxhou | OKÈ | BOWLS | TACOS | Miui 
-data/rome_test/P14/IMG_9052_t009.50s.jpg,P14,P14,1,4.4533,4.4533,P14:4.45|P02:0.00|P03:0.00,Mxioc | [BOWLS | TACOS | wanti 
-data/rome_test/P14/IMG_9052_t010.00s.jpg,P14,P14,1,3.4639,3.4639,P14:3.46|P02:0.00|P03:0.00,1<to | LOWLS | TACOS | Wwitll
-data/rome_test/P14/IMG_9052_t010.50s.jpg,P14,P14,1,5.6401,5.6401,P14:5.64|P02:0.00|P03:0.00,<È | pisgell | KxKAE | Kil | (lll | NIUz | Cl<gc | BOWLS | TACOS | 9uita
-data/rome_test/P14/IMG_9052_t011.00s.jpg,P14,P14,1,8.5658,8.4584,P14:8.57|P06:0.11|P02:0.00,POKÈ | TACOS | Man>; | '{nel | Hershhe | Veot | Fcat | SK | WEST | ccCkiyc | BOWLS
-data/rome_test/P14/IMG_9052_t011.50s.jpg,P14,P14,1,8.6282,8.6282,P14:8.63|P02:0.00|P03:0.00,'RALA | Scekh | TOS | POKÈ BOWLS | TACOS | 5 | 5 | Ordina | ONUINE | WEST
-data/rome_test/P14/IMG_9052_t012.00s.jpg,P14,P14,1,11.439,11.439,P14:11.44|P02:0.00|P03:0.00,'ÀKIECEAA | CCCKA | JRGERS | BURRITOS | POKÈ BOWLS | TACOS | L | 1: | 5 | Oaoina | Online | WEST
-data/rome_test/P14/IMG_9052_t012.50s.jpg,P14,P14,1,13.8162,13.8162,P14:13.82|P02:0.00|P03:0.00,CAKIFOZAA | CCCKG | BURGERS | BURRITOS | POKÈ BOWLS | TACOS' | 1f | Oro | WES | 1
-data/rome_test/P14/IMG_9053_t000.00s.jpg,P14,P14,1,5.1786,5.1786,P14:5.18|P02:0.00|P03:0.00,CAVIFOZALIA | CcSE | SURGERS BURRITOS | POKÈ BOWZ | ui | iaua | 2 | E | 5 | Oho | soae
-data/rome_test/P14/IMG_9053_t000.50s.jpg,P14,P14,1,8.1855,8.1855,P14:8.19|P02:0.00|P03:0.00,CAVIFOZAIIA | Cce | SuRGERS | BURRITOS | POKÈ BOWL | JlQUDD | 1 | 5 | 5 | 1 | 469
-data/rome_test/P14/IMG_9053_t001.00s.jpg,P14,P14,1,2.917,2.917,P14:2.92|P02:0.00|P03:0.00,CAvIZOZAIIA | Cce | SURGERS BURRITOS | POKÈ BOWE | Iouad | 1 | 5 | ; | OroIN | 48
-data/rome_test/P14/IMG_9053_t001.50s.jpg,P14,P14,1,3.5154,3.5154,P14:3.52|P02:0.00|P03:0.00,CALIFOZAIIA | POKÈ BOW | JuRCERS BURRITOS
-data/rome_test/P14/IMG_9053_t002.00s.jpg,P14,P14,1,5.5887,5.5887,P14:5.59|P02:0.00|P03:0.00,CALIFORALIA | POKÈ BOI | JURGERS BURRITOS
-data/rome_test/P14/IMG_9053_t002.50s.jpg,P14,P14,1,7.7646,7.7646,P14:7.76|P02:0.00|P03:0.00,@ | CALIFORAIA | Cce | POKÈ BOv | JURGERS BURRITOS | 865 | Iine ] | [aferim
-data/rome_test/P14/IMG_9053_t003.00s.jpg,P14,P14,1,5.3213,5.3213,P14:5.32|P02:0.00|P03:0.00,juizGef | CALIFORAIIA | Cce | POKÈ BOW | SURCERS BURRITOS | Beec | ig1er | ACelUAn
-data/rome_test/P14/IMG_9053_t003.50s.jpg,P14,P14,1,7.6056,7.6056,P14:7.61|P02:0.00|P03:0.00,uizCuufle | CALIFORAIIA | POKÈ BOW | SURGERS BURRITOS | Dolee | Ugerl
-data/rome_test/P14/IMG_9053_t004.00s.jpg,P14,P14,1,5.7289,5.7289,P14:5.73|P02:0.00|P03:0.00,"CALIFORAIIA | CSy | ""dCqtire  | POKÈ BO | JURCERS BURRITOS | Doleezze d | DeEE | UEhels"
-data/rome_test/P14/IMG_9053_t004.50s.jpg,P14,P14,1,7.1566,7.1566,P14:7.16|P02:0.00|P03:0.00,CALIFOEAIA | Csg | eni Cqúie | POKÈ BOY | SURGERS | BURRITOS | Doleezze dal 196 | AlEFIn
-data/rome_test/P14/IMG_9053_t005.00s.jpg,P14,P14,1,6.6009,6.6009,P14:6.60|P02:0.00|P03:0.00,CALIFOEAIA | CSS | giCete | SORGERS | BURRITOS | POKÈ BOv | Doleezze dal 1 o6
-data/rome_test/P14/IMG_9053_t005.50s.jpg,P14,P14,1,6.037,6.037,P14:6.04|P02:0.00|P03:0.00,CALIFORAIIA | qniegiid | 'URGERS | BURRITOS | POKÈ BOS | Doleezze dal 1963 | 1
-data/rome_test/P15/IMG_9058_t000.00s.jpg,P15,P15,1,10.256,10.256,P15:10.26|P02:0.00|P03:0.00,ANTASIA | Grs4 | #nel | 84yAivasi | FRIGGITORIA | Rin | TAVOLA | CALDA
-data/rome_test/P15/IMG_9058_t000.50s.jpg,P15,P15,1,9.9045,9.9045,P15:9.90|P02:0.00|P03:0.00,"FRIGGITORIA | ANTASIA | TAVOLA CALDA | OChi | G,00 | Hne] | e444ivi1414 | Senf"
-data/rome_test/P15/IMG_9058_t001.00s.jpg,P15,P15,1,11.022,10.7914,P15:11.02|P06:0.23|P02:0.00,"FRIGGITORIA | FANTASIA | CALDA | DELL | F/ / | nnnd | 1 5,( | 1 ; 7 2 9.1 9f9( 20,01 | f !' 91 | 20,0n | Friti | Hnee] | 844Aivasi | TAVOLA"
-data/rome_test/P15/IMG_9058_t001.50s.jpg,P15,P15,1,9.4547,8.2657,P15:9.45|P06:1.19|P02:0.00,"FRIGGITORIA  | ANTASIA | CALDA | Duo  | GL | 1n | dnnn | 15,14) | n | 2u,()6) | 19 ~ ~ ( | 20,0n | ritti | HneAl | 8Yzaiviasi | TAVOLA | <4119*1"
-data/rome_test/P15/IMG_9058_t002.00s.jpg,P15,P15,1,7.2955,5.9915,P15:7.30|P06:1.30|P02:0.00,"Her | 0 | RIA | FRIGGITORIA | 8tuc | TASIA | TAVOLA CALDA | Panus | 1 | is1 | IGLIA | e | 8nnd | 15,06 | 64  411 ( | 2u,n | 4 | Zo,06 | 7/) | nt | Friti | 4z4441/4s4  | 2 01v*1"
-data/rome_test/P15/IMG_9058_t002.50s.jpg,P15,P15,1,7.4331,7.4331,P15:7.43|P02:0.00|P03:0.00,Jez | FRIGGITORIA | SI | IAVOLA CALDA | &4-4/m4 4s4
-data/rome_test/P15/IMG_9058_t003.00s.jpg,P15,P15,1,7.9757,7.9757,P15:7.98|P02:0.00|P03:0.00,24er | 0 | FRIGGITORIA | TAVOLA CALDA | u Fis40 | 4Am4s4
-data/rome_test/P15/IMG_9058_t003.50s.jpg,P15,P15,1,7.0627,7.0627,P15:7.06|P02:0.00|P03:0.00,8 | FRIGGITORIA | TAVOLA CALDA | T | Pe4 | EAIMIaSiF
-data/rome_test/P15/IMG_9058_t004.00s.jpg,P15,P15,1,6.2897,6.2897,P15:6.29|P02:0.00|P03:0.00,6N | FRIGGITORIA | IAVOLA CALDA | 4u Fis9o | zuAA | 154444 454
-data/rome_test/P15/IMG_9058_t004.50s.jpg,P15,P15,1,5.7665,5.7665,P15:5.77|P02:0.00|P03:0.00,8 | ~lM | 14 Asi | GITORIA | TAVOLA | CALDA | SEnu
-data/rome_test/P15/IMG_9058_t005.00s.jpg,P15,P15,1,5.773,5.773,P15:5.77|P02:0.00|P03:0.00,~Aele | 14444 as  | o | TAVOLA | CALDA
-data/rome_test/P15/IMG_9058_t005.50s.jpg,P15,P15,1,5.7746,5.7746,P15:5.77|P02:0.00|P03:0.00,U ^  | 8 | L=m4 as4 | TAVOLA | CALDA
-data/rome_test/P15/IMG_9058_t006.00s.jpg,P15,P15,1,5.7726,5.7726,P15:5.77|P02:0.00|P03:0.00,"4 | =mNtAsin | Rn | TAVOLA | CALDA | 2""0"
-data/rome_test/P15/IMG_9058_t006.50s.jpg,P15,P15,1,5.7651,5.7651,P15:5.77|P02:0.00|P03:0.00,4> | Stuc | MLLA54 | RI | TAVOLA | CALDA | Yr | Ses
-data/rome_test/P15/IMG_9058_t007.01s.jpg,P15,P15,1,5.0054,5.0054,P15:5.01|P02:0.00|P03:0.00,9482 | RI | TAVOLA CALDA | Vef | 24AAfA
-data/rome_test/P15/IMG_9058_t007.51s.jpg,P15,P15,1,5.5868,5.5868,P15:5.59|P02:0.00|P03:0.00,SAAf | TAVOLA | CALDA
-data/rome_test/P15/IMG_9058_t008.01s.jpg,P15,P15,1,4.104,4.104,P15:4.10|P02:0.00|P03:0.00,ALr | EAALAAECA | TAVOLA | CALDA
-data/rome_test/P15/IMG_9058_t008.51s.jpg,P15,P15,1,5.5294,5.5294,P15:5.53|P02:0.00|P03:0.00,par | FAnEs  | TAVOLA CALDA
-data/rome_test/P15/IMG_9058_t009.01s.jpg,P15,P15,1,5.7953,5.7953,P15:5.80|P02:0.00|P03:0.00,8 | PAAkATA | PIna} | CALDA | TAVOLA | VTORIA
-data/rome_test/P15/IMG_9058_t009.51s.jpg,P15,P15,1,7.3271,7.3271,P15:7.33|P02:0.00|P03:0.00,TA | Paaia^ | AWnual&r | CALDA | VOLA | FRIGGITORIA
-data/rome_test/P15/IMG_9058_t010.01s.jpg,P15,P15,1,5.5591,5.5591,P15:5.56|P02:0.00|P03:0.00,TA | HLFAkaf | CALDA | VOLA | FRIGGITORUG
-data/rome_test/P15/IMG_9058_t010.51s.jpg,P15,P15,1,5.1414,5.1414,P15:5.14|P02:0.00|P03:0.00,TA | lHaaas | CALDA | VOLA | fRIGGIORUA
-data/rome_test/P15/IMG_9058_t011.01s.jpg,P15,P15,1,5.0944,5.0944,P15:5.09|P02:0.00|P03:0.00,771/ | TA | FAJ; | Hulahry | CALDA | VOLA | FrCGs}
-data/rome_test/P15/IMG_9058_t011.51s.jpg,P15,P15,1,2.8235,2.8235,P15:2.82|P02:0.00|P03:0.00,TA | Zahad; | uua | CALDA | WVOLA | o
-data/rome_test/P15/IMG_9058_t012.01s.jpg,P15,P15,1,2.7497,2.7497,P15:2.75|P02:0.00|P03:0.00,fA | Jaia | CALDA | Hhu | WVOLA | 22
-data/rome_test/P15/IMG_9058_t012.51s.jpg,P15,P15,1,3.2186,3.2186,P15:3.22|P02:0.00|P03:0.00,Faaia| | CALDA | Mhul | JAVOLA
-data/rome_test/P15/IMG_9058_t013.01s.jpg,P15,P15,1,3.6879,3.6879,P15:3.69|P02:0.00|P03:0.00,Faaia | CALDA | Yu | JAVOLA
-data/rome_test/P15/IMG_9058_t013.51s.jpg,P15,P15,1,3.4251,3.4251,P15:3.43|P02:0.00|P03:0.00,Fausla | CALDA | Hl | TAvOLA
-data/rome_test/P15/IMG_9058_t014.01s.jpg,P15,P15,1,2.2125,2.2125,P15:2.21|P02:0.00|P03:0.00,ME] | Fataia] | Hie | GALDA | TAvOLA
-data/rome_test/P15/IMG_9058_t014.51s.jpg,P15,P15,1,1.3625,1.3625,P15:1.36|P02:0.00|P03:0.00,MEI | usla | Hini | CALDA | TAvOLA _
-data/rome_test/P15/IMG_9058_t015.01s.jpg,P15,P15,1,3.1032,3.1032,P15:3.10|P02:0.00|P03:0.00,MED | Jela | Win) | CALDA | IavoLA
+data/rome_test/P13/IMG_9047_t011.01s.jpg,P13,P13,1,2.6041,2.6041,P13:2.60|P02:0.00|P03:0.00,Vo Panzo | Priro | Secondo | Contorno | 1u | Primi eSecondi | 6iso | portar via | 1niiyis} | 98592 | DEGLI | OSTERIA
+data/rome_test/P13/IMG_9047_t011.51s.jpg,P13,P13,1,2.827,2.827,P13:2.83|P02:0.00|P03:0.00,"Pruo | Primo | Secondo | Contorno | aain | ;125o | Krimi e Secondi | 6150o | portar via | 351,172615} | 3862 | DEGL | OSTERIA | Wawu"
+data/rome_test/P13/IMG_9047_t012.01s.jpg,P13,P13,1,2.6036,2.6036,P13:2.60|P02:0.00|P03:0.00,"Menu Pranzo} | Primo | rontorno | 9,) | Secondi | uixorin | 7a | 319.132615} | 93 | DEI | OSTERIA | Secondo"
+data/rome_test/P13/IMG_9047_t012.51s.jpg,P13,P13,1,2.833,2.2567,P13:2.83|P10:0.58|P02:0.00,9 | Menù Pranzo} | Primo | Contorno | FLln / | ino | Alfueraale | Praro {nso | 6121 | iuo @kvILVIT | 61500 | OSTERIA | Secondo
+data/rome_test/P13/IMG_9047_t013.01s.jpg,P13,P13,1,2.833,2.833,P13:2.83|P02:0.00|P03:0.00,Primo | Contorno | Iiualhat | [2cunu | 012W | Juuo @oiFtF | € | 1500 | OSTERIA | Pranzo | (Menù | Secondo
+data/rome_test/P13/IMG_9047_t013.51s.jpg,P13,P13,1,2.5853,2.5853,P13:2.59|P02:0.00|P03:0.00,"Menù Pranzo | Secondo | Contorno | Kueso | 'mrrurle | 7ufiso | ""120 | MO-VIIfT RTAsin7 | 1500 | OSTERIA | Burno"
+data/rome_test/P13/IMG_9047_t014.01s.jpg,P13,P13,1,1.6807,1.2022,P13:1.68|P10:0.48|P07:0.06,Pen | Menù Pranzo | Primo | Contorno | Vinao Biancor Kosso | 1 2 Acquot Mlinerale | Fasu | 61210 | 'rimi e Sec | SabATO DoMETCAE IFSII7 | portar | Mo6845032 | 1500 | OSTERII | Doo? | Secondo
+data/rome_test/P13/IMG_9047_t014.51s.jpg,P13,P07,0,0.0559,0.0559,P07:0.06|P02:0.00|P03:0.00,"D00 | Don) | Menù Pranzo | Primo | Secondo | Contorno | Btanco | 1 2 Acqua Minevale | 4u | Fnw | 612, | Puuni e S | Sapato DOMEVICAr #EsTMT | Pori | Tel @ | 1500 | OSTEH"
+data/rome_test/P13/IMG_9047_t015.01s.jpg,P13,P13,1,2.3607,2.3607,P13:2.36|P02:0.00|P03:0.00,589< | OSTER | Menù Pranzo | Primo | Secondo | Contorno | 12acqud | 612 | GO-DONEVIC ! | 1500
+data/rome_test/P13/IMG_9047_t015.51s.jpg,P13,P13,1,1.9235,1.3745,P13:1.92|P10:0.55|P02:0.00,3a Shr | 1 | seas | OSTERIA | Menù Pranzo | Primo | Secondo | Contorno | 14 Vino Binnco Rons | 1 2 Icqua | MaBiTo-DOlFSi ^ : 7ESIM | 150o | DOD
+data/rome_test/P13/IMG_9047_t016.01s.jpg,P13,P13,1,0.8389,0.8389,P13:0.84|P02:0.00|P03:0.00,Menù Pranzo | Prinio | Secoao | Contorno | Acou | 1500 | 00 | Chr | 9o | Ss | OSTERI' | SGir 2uaes
+data/rome_test/P13/IMG_9047_t016.51s.jpg,P13,P13,1,0.5513,0.5513,P13:0.55|P02:0.00|P03:0.00,enù Pranzo | Primo | Seco.o | Contorno | 1l+ Viuo Bianco Rosso | 1/2 Acqua Mlinerane | Prezzo [isso | IX | 6 | 1500 | OSTERIS | SBATO-DovevICae Fesinva
+data/rome_test/P13/IMG_9047_t017.01s.jpg,P13,P10,0,0.4047,0.4047,P10:0.40|P02:0.00|P03:0.00,"'Primo | Lecondo | Contorno | 11/+ Vino Bicucos Kass | 1/2 Acqua Minerake | Prorzo | Fiso) | Krinlesavn | 12,,0 | 1500 | OSpAR | Pranzos | SBATO-DoUEVCIIESIW  | 4"
+data/rome_test/P13/IMG_9047_t017.51s.jpg,P13,P10,0,0.9723,0.5147,P10:0.97|P13:0.46|P02:0.00,"Primo | econdo | Contorno | Vino Biauco Ilocso | 1/2 Acqna Minerale | Prezzo | 12u | 11500 | SS"" | OSTeRIA  | Pranzo | SUUO-DOMEMAehFt/I | NCCO"
+data/rome_test/P13/IMG_9047_t018.01s.jpg,P13,P13,1,1.9614,1.9614,P13:1.96|P02:0.00|P03:0.00,"'rimo | econdo | 'Contorno | Vuo Ritnco | 112 Acqua Minerele | PnzoFiso | 1,o | @iRito-DowevCAn Fisin [ | 7500 | 8"" | OSTERIA | Pranzo | UCCO"
+data/rome_test/P13/IMG_9047_t018.51s.jpg,P13,P13,1,0.8344,0.8344,P13:0.83|P02:0.00|P03:0.00,"rimo | condo | 'ontorno | Hiauuco Rossn | Acqua Mínerale | erezoflsu | 4l2,Wu | RAO-DoMeTCAZfESinI | 00 | OSTERTA , | ranzo"
+data/rome_test/P13/IMG_9047_t019.01s.jpg,P13,P13,1,0.1342,0.1342,P13:0.13|P02:0.00|P03:0.00,"1z0 | imo | ondo | ontorno | iqVal iomeruie | ohuo | 2Wu | 7u-oieviCte FestMt | OSteRTA ,"
+data/rome_test/P13/IMG_9048_t000.00s.jpg,P13,P13,1,2.8203,2.8203,P13:2.82|P02:0.00|P03:0.00,Oh | @eGIT | Secondo | Contorno | Wuto Biaumn Poso | 12 Acqua Mixernle | 1240 | 'Govesicinksi | 1500 | DOD | CHR | 'LAB | iea5 | 2SE | OSTERIA | Pranzos | Primo
+data/rome_test/P13/IMG_9048_t000.50s.jpg,P13,P13,1,2.8247,2.8247,P13:2.82|P02:0.00|P03:0.00,@h | puom | Secondo | Contorno | UfaucoRuus | Acqua Alinenine | 120 | fnr' Sundl | MMEUCIHFMMT | 1500 | D00 | ChR | LAE | 6245 | XSA | OSTERIA | Pranzol | Primo | 4o | 4
+data/rome_test/P13/IMG_9048_t001.00s.jpg,P13,P13,1,2.803,2.803,P13:2.80|P02:0.00|P03:0.00,Oh | puhom | Pranzo | Secondo | Contorno | oanangohs | Acuui | 12w | 'MneCItioTn | 1500 | D00 | CHR | 'LAE | ne9 | 4955 | OSTERIA | Primo | 4
+data/rome_test/P13/IMG_9048_t001.50s.jpg,P13,P13,1,2.8253,2.8253,P13:2.83|P02:0.00|P03:0.00,oh5 | pEdL ) | Pranzo | Primo | Secondo | Contorno | Lino Rhcuco Rotu | 2Acanu ainctai | 12W | DovEnIEHsTnT | 1500 | DOD | ChR | 'LAE | 12a9 | {S | OSTERIA | 4
+data/rome_test/P13/IMG_9048_t002.00s.jpg,P13,P13,1,2.7963,2.2577,P13:2.80|P10:0.54|P02:0.00,5 | Oh | Primo | Secondo | Contorno | Vino Blancu' Rauo | 12 Acqua Mineraie | 12W0 | noueueae | 1500 | @OD | CHR | LAE | 12a5 | Ssiy | OSTERIA | @ECI  | Pranzo | Kxaco
+data/rome_test/P13/IMG_9048_t002.50s.jpg,P13,P13,1,2.8227,1.1596,P13:2.82|P10:1.66|P02:0.00,5 | @Egu | 'nu | Primo | Secondo | (Contorno | Vino Bianco Ravo | 12 Acqjua Jffnerile | 12W | 1500 | O2 | CHRLAE | On | 62a | 6S5s | OSTERIA | Pranzo | 0-DoviM IEI7
+data/rome_test/P13/IMG_9048_t003.00s.jpg,P13,P13,1,2.8268,2.1627,P13:2.83|P10:0.66|P02:0.00,5 | enù | Primo | Secondo | Contorno | 1/4 Vino Blanco} Rosso | 1/72 Acqua Minerale | Vr7o Fissu | Pnmi Secosd | e 12W | &e 1500 | ChR | LA | 62as | Sss | OSTERIA | @ECI | Pranzol | [OUEVCIFINT | SBIU
+data/rome_test/P13/IMG_9048_t003.50s.jpg,P13,P13,1,2.8237,0.0921,P13:2.82|P10:2.73|P02:0.00,@egu | Menù Pranzo | Primo | Secondo | Contorno | 144 | Vino Biancol Rosso | 1l2 Acqua Minerale | Prezzo Fisso | Pomi Sauks | 612W0 | 1500 | Ssieo | OSTERIA | mrttu | EVCIE FESINV | SABAIO-Do
+data/rome_test/P13/IMG_9048_t004.00s.jpg,P13,P13,1,2.8276,0.1992,P13:2.83|P10:2.63|P02:0.00,"Menù Pranzo | Primo | Secondo | Contorno | 1/ | Vino Bianco Rosso | + 1/2 Acqua Minerale | Prezzo Fisso | Primicocora | Uu | steu"" | OSTERIA | @EGUI | 612 | portarth | 1E FESTIVT ! | SABAIO-DOME"
+data/rome_test/P13/IMG_9048_t004.50s.jpg,P13,P13,1,2.83,0.175,P13:2.83|P10:2.65|P02:0.00,Menù Pranzo | Primo | Secondo | Contorno | 1/4 | Vino Biancol Rosso | + 1/2 Acqua Minerale | Prezzo Fisso | Primi | 713 | Sy | OSTERIA | @EGI | ieSabnd | aparti | Ivv
+data/rome_test/P13/IMG_9048_t005.00s.jpg,P13,P13,1,2.8323,0.7388,P13:2.83|P10:2.09|P02:0.00,Menù Pranzo | Primo | Secondo | Contorno | Ilé | Vino Biancol Rosso | + 1/2 Acqua Minerale | Prezzo Fisso | Pumi | LSE | OSTERIA | DEGI | cSecondi | portarin
+data/rome_test/P13/IMG_9048_t005.50s.jpg,P13,P13,1,2.8221,1.443,P13:2.82|P10:1.38|P02:0.00,Menù Pranzo | Primo | Secondo | Contorno | 1/4   Vino Biancol Rosso | + 1/2 Acqua Minerale | Prezzo Fisso | Prmie | SE | OSTERIA | DEGI | eSécondi | Mrtariv
+data/rome_test/P14/IMG_9052_t000.00s.jpg,P14,P14,1,0.7302,0.7302,P14:0.73|P02:0.00|P03:0.00,"un | rRi | EF 2921V | 5801816 | (Aulro | (rNa 6 | (guokhuy"" | UqCERS > |  BuRRITOS | Mkesks"
+data/rome_test/P14/IMG_9052_t000.50s.jpg,P14,P14,1,0.7725,0.7725,P14:0.77|P02:0.00|P03:0.00,"PURRJ} | P | EF 292HV | Calirorue  | ((gookhiu"" | #QGERS | BuRRITGS | okessms"
+data/rome_test/P14/IMG_9052_t001.00s.jpg,P14,P14,1,1.9587,1.9587,P14:1.96|P02:0.00|P03:0.00,EF29VE | (CAYJzorNe;  | (gookaii | BQGERS7 | BURRITOS | 1BURRE | Sokebnhys | 2
+data/rome_test/P14/IMG_9052_t001.50s.jpg,P14,P14,1,3.913,3.913,P14:3.91|P02:0.00|P03:0.00,C0 | Nse | 2? | EF 29VK | (CALyJzor; | BIQGERS 5 | BURRITOS | BURA | Pokee
+data/rome_test/P14/IMG_9052_t002.00s.jpg,P14,P14,1,4.2666,4.2666,P14:4.27|P02:0.00|P03:0.00,05 | PokÉ | P | (CALJzoRN; | Jraouys | BIRGERS  | BURRITOS | BURI | EBoyhs
+data/rome_test/P14/IMG_9052_t002.50s.jpg,P14,P14,1,4.2133,4.2133,P14:4.21|P02:0.00|P03:0.00,[sBur | 10s | PoKÈBOWLs | P? | CALI R | (@Ookhouse | BIRGERS  | BURRITOS
+data/rome_test/P14/IMG_9052_t003.00s.jpg,P14,P14,1,4.9503,4.9503,P14:4.95|P02:0.00|P03:0.00,"NlAs | ""RS |bun | Os | 1s | POKÈ | P | CALJEI | (ookhouse | BIRGERS | BURF] | EBowLs '"
+data/rome_test/P14/IMG_9052_t003.50s.jpg,P14,P14,1,6.9531,6.9531,P14:6.95|P02:0.00|P03:0.00,Voehi | 7761 | 5 | 722 | POKÈ BOWLS | P? | CAL | ORNA | (ookhousf | BuRgr | BURRITOS | ERS
+data/rome_test/P14/IMG_9052_t004.00s.jpg,P14,P14,1,8.1527,8.1527,P14:8.15|P02:0.00|P03:0.00,(Raslochi | FRS | POKÈ | 2 | Ml | DALI-@RNI: | (ookh@usF | BRGERS | BURRITOS | BOWLS | Oao
+data/rome_test/P14/IMG_9052_t004.50s.jpg,P14,P14,1,8.2374,8.2374,P14:8.24|P02:0.00|P03:0.00,POKÈE | ONLII | Traslocki | CALII-@IRIIA | (okh@usF | BRGERS | BURRITOS | ACERs | ~BOWLS | ORo
+data/rome_test/P14/IMG_9052_t005.00s.jpg,P14,P14,1,8.2753,8.2753,P14:8.28|P02:0.00|P03:0.00,'RGERS | POKÈE | TAcos | 4 | 1 | 4 | Blocyi | CALIIECIRIIA | (CCKH@USF | BJRGERS | BURRITOS | BOWLS | Oroina | Ol
+data/rome_test/P14/IMG_9052_t005.50s.jpg,P14,P14,1,10.4655,10.4655,P14:10.47|P02:0.00|P03:0.00,POKÈE | TAcos' | 5 | Ordina | ONLIN | CALIIECIRIIAA | CCCK#@UF | BuRGERS | BURRITOS | RGER | BOWLS | 1
+data/rome_test/P14/IMG_9052_t006.00s.jpg,P14,P14,1,10.2475,10.2475,P14:10.25|P02:0.00|P03:0.00,POKÈ | TACoS | 1 | Ordina | ONLNE | CALIIECIRII: | CC@KI@UsE | BuRGERS | BURRITOS | URGEF | BOWLS 
+data/rome_test/P14/IMG_9052_t006.50s.jpg,P14,P14,1,7.4471,7.4471,P14:7.45|P02:0.00|P03:0.00,POKÈE | 4 | 3 | 4 | [IIz@IRNMIA | CC@KI@UsF | FERS | BURRITOS | BOWLS | TACOS ' | 1
+data/rome_test/P14/IMG_9052_t007.00s.jpg,P14,P14,1,8.9939,8.9939,P14:8.99|P02:0.00|P03:0.00,POKÈ | Sk | Oroina | OnUNE | ECÌRNNA | CC@KI@UsF | URRITOS | BOWLS | TACOS ` | Mhuan
+data/rome_test/P14/IMG_9052_t007.50s.jpg,P14,P14,1,7.2172,7.2172,P14:7.22|P02:0.00|P03:0.00,5 | POKÈ | xÀ]À | CCCII@:S | BOWLS | TACOS | Mhiuii 
+data/rome_test/P14/IMG_9052_t008.00s.jpg,P14,P14,1,6.4167,6.4167,P14:6.42|P02:0.00|P03:0.00,{À | POKÈ | TACOS ' | sky | CCCKH@ | BOWLS | vwum
+data/rome_test/P14/IMG_9052_t008.50s.jpg,P14,P14,1,8.3929,8.3929,P14:8.39|P02:0.00|P03:0.00,lge| | Coee | CCCIHCU | POKÈ | BOWLS | TACOS | 9awtall 
+data/rome_test/P14/IMG_9052_t009.00s.jpg,P14,P14,1,7.9356,7.9356,P14:7.94|P02:0.00|P03:0.00,Bolone | | Ge | ÉCkxhou | OKÈ | BOWLS | TACOS | Miui 
+data/rome_test/P14/IMG_9052_t009.50s.jpg,P14,P14,1,4.3652,4.3652,P14:4.37|P02:0.00|P03:0.00,Mxioc | [BOWLS | TACOS | wanti 
+data/rome_test/P14/IMG_9052_t010.00s.jpg,P14,P14,1,3.3954,3.3954,P14:3.40|P02:0.00|P03:0.00,1<to | LOWLS | TACOS | Wwitll
+data/rome_test/P14/IMG_9052_t010.50s.jpg,P14,P14,1,5.5285,5.5285,P14:5.53|P02:0.00|P03:0.00,<È | pisgell | KxKAE | Kil | (lll | NIUz | Cl<gc | BOWLS | TACOS | 9uita
+data/rome_test/P14/IMG_9052_t011.00s.jpg,P14,P14,1,8.3964,8.2911,P14:8.40|P06:0.11|P02:0.00,POKÈ | TACOS | Man>; | '{nel | Hershhe | Veot | Fcat | SK | WEST | ccCkiyc | BOWLS
+data/rome_test/P14/IMG_9052_t011.50s.jpg,P14,P14,1,8.4575,8.4575,P14:8.46|P02:0.00|P03:0.00,'RALA | Scekh | TOS | POKÈ BOWLS | TACOS | 5 | 5 | Ordina | ONUINE | WEST
+data/rome_test/P14/IMG_9052_t012.00s.jpg,P14,P14,1,11.2128,11.2128,P14:11.21|P02:0.00|P03:0.00,'ÀKIECEAA | CCCKA | JRGERS | BURRITOS | POKÈ BOWLS | TACOS | L | 1: | 5 | Oaoina | Online | WEST
+data/rome_test/P14/IMG_9052_t012.50s.jpg,P14,P14,1,13.543,13.543,P14:13.54|P02:0.00|P03:0.00,CAKIFOZAA | CCCKG | BURGERS | BURRITOS | POKÈ BOWLS | TACOS' | 1f | Oro | WES | 1
+data/rome_test/P14/IMG_9053_t000.00s.jpg,P14,P14,1,5.0762,5.0762,P14:5.08|P02:0.00|P03:0.00,CAVIFOZALIA | CcSE | SURGERS BURRITOS | POKÈ BOWZ | ui | iaua | 2 | E | 5 | Oho | soae
+data/rome_test/P14/IMG_9053_t000.50s.jpg,P14,P14,1,8.0236,8.0236,P14:8.02|P02:0.00|P03:0.00,CAVIFOZAIIA | Cce | SuRGERS | BURRITOS | POKÈ BOWL | JlQUDD | 1 | 5 | 5 | 1 | 469
+data/rome_test/P14/IMG_9053_t001.00s.jpg,P14,P14,1,2.8594,2.8594,P14:2.86|P02:0.00|P03:0.00,CAvIZOZAIIA | Cce | SURGERS BURRITOS | POKÈ BOWE | Iouad | 1 | 5 | ; | OroIN | 48
+data/rome_test/P14/IMG_9053_t001.50s.jpg,P14,P14,1,3.4459,3.4459,P14:3.45|P02:0.00|P03:0.00,CALIFOZAIIA | POKÈ BOW | JuRCERS BURRITOS
+data/rome_test/P14/IMG_9053_t002.00s.jpg,P14,P14,1,5.4782,5.4782,P14:5.48|P02:0.00|P03:0.00,CALIFORALIA | POKÈ BOI | JURGERS BURRITOS
+data/rome_test/P14/IMG_9053_t002.50s.jpg,P14,P14,1,7.6111,7.6111,P14:7.61|P02:0.00|P03:0.00,@ | CALIFORAIA | Cce | POKÈ BOv | JURGERS BURRITOS | 865 | Iine ] | [aferim
+data/rome_test/P14/IMG_9053_t003.00s.jpg,P14,P14,1,5.216,5.216,P14:5.22|P02:0.00|P03:0.00,juizGef | CALIFORAIIA | Cce | POKÈ BOW | SURCERS BURRITOS | Beec | ig1er | ACelUAn
+data/rome_test/P14/IMG_9053_t003.50s.jpg,P14,P14,1,7.4552,5.8101,P14:7.46|P07:1.65|P02:0.00,uizCuufle | CALIFORAIIA | POKÈ BOW | SURGERS BURRITOS | Dolee | Ugerl
+data/rome_test/P14/IMG_9053_t004.00s.jpg,P14,P14,1,5.6156,5.6156,P14:5.62|P02:0.00|P03:0.00,"CALIFORAIIA | CSy | ""dCqtire  | POKÈ BO | JURCERS BURRITOS | Doleezze d | DeEE | UEhels"
+data/rome_test/P14/IMG_9053_t004.50s.jpg,P14,P14,1,7.0151,7.0151,P14:7.02|P02:0.00|P03:0.00,CALIFOEAIA | Csg | eni Cqúie | POKÈ BOY | SURGERS | BURRITOS | Doleezze dal 196 | AlEFIn
+data/rome_test/P14/IMG_9053_t005.00s.jpg,P14,P14,1,6.4703,6.4703,P14:6.47|P02:0.00|P03:0.00,CALIFOEAIA | CSS | giCete | SORGERS | BURRITOS | POKÈ BOv | Doleezze dal 1 o6
+data/rome_test/P14/IMG_9053_t005.50s.jpg,P14,P14,1,5.9177,5.9177,P14:5.92|P02:0.00|P03:0.00,CALIFORAIIA | qniegiid | 'URGERS | BURRITOS | POKÈ BOS | Doleezze dal 1963 | 1
+data/rome_test/P15/IMG_9058_t000.00s.jpg,P15,P15,1,10.0532,10.0532,P15:10.05|P02:0.00|P03:0.00,ANTASIA | Grs4 | #nel | 84yAivasi | FRIGGITORIA | Rin | TAVOLA | CALDA
+data/rome_test/P15/IMG_9058_t000.50s.jpg,P15,P15,1,9.7087,9.7087,P15:9.71|P02:0.00|P03:0.00,"FRIGGITORIA | ANTASIA | TAVOLA CALDA | OChi | G,00 | Hne] | e444ivi1414 | Senf"
+data/rome_test/P15/IMG_9058_t001.00s.jpg,P15,P15,1,10.804,10.578,P15:10.80|P06:0.23|P02:0.00,"FRIGGITORIA | FANTASIA | CALDA | DELL | F/ / | nnnd | 1 5,( | 1 ; 7 2 9.1 9f9( 20,01 | f !' 91 | 20,0n | Friti | Hnee] | 844Aivasi | TAVOLA"
+data/rome_test/P15/IMG_9058_t001.50s.jpg,P15,P15,1,9.2678,8.1022,P15:9.27|P06:1.17|P02:0.00,"FRIGGITORIA  | ANTASIA | CALDA | Duo  | GL | 1n | dnnn | 15,14) | n | 2u,()6) | 19 ~ ~ ( | 20,0n | ritti | HneAl | 8Yzaiviasi | TAVOLA | <4119*1"
+data/rome_test/P15/IMG_9058_t002.00s.jpg,P15,P15,1,7.1512,5.873,P15:7.15|P06:1.28|P02:0.00,"Her | 0 | RIA | FRIGGITORIA | 8tuc | TASIA | TAVOLA CALDA | Panus | 1 | is1 | IGLIA | e | 8nnd | 15,06 | 64  411 ( | 2u,n | 4 | Zo,06 | 7/) | nt | Friti | 4z4441/4s4  | 2 01v*1"
+data/rome_test/P15/IMG_9058_t002.50s.jpg,P15,P15,1,7.2861,7.2861,P15:7.29|P02:0.00|P03:0.00,Jez | FRIGGITORIA | SI | IAVOLA CALDA | &4-4/m4 4s4
+data/rome_test/P15/IMG_9058_t003.00s.jpg,P15,P15,1,7.818,7.818,P15:7.82|P02:0.00|P03:0.00,24er | 0 | FRIGGITORIA | TAVOLA CALDA | u Fis40 | 4Am4s4
+data/rome_test/P15/IMG_9058_t003.50s.jpg,P15,P15,1,6.9231,6.9231,P15:6.92|P02:0.00|P03:0.00,8 | FRIGGITORIA | TAVOLA CALDA | T | Pe4 | EAIMIaSiF
+data/rome_test/P15/IMG_9058_t004.00s.jpg,P15,P15,1,6.1653,6.1653,P15:6.17|P02:0.00|P03:0.00,6N | FRIGGITORIA | IAVOLA CALDA | 4u Fis9o | zuAA | 154444 454
+data/rome_test/P15/IMG_9058_t004.50s.jpg,P15,P15,1,5.6524,5.6524,P15:5.65|P02:0.00|P03:0.00,8 | ~lM | 14 Asi | GITORIA | TAVOLA | CALDA | SEnu
+data/rome_test/P15/IMG_9058_t005.00s.jpg,P15,P15,1,5.6588,5.6588,P15:5.66|P02:0.00|P03:0.00,~Aele | 14444 as  | o | TAVOLA | CALDA
+data/rome_test/P15/IMG_9058_t005.50s.jpg,P15,P15,1,5.6604,5.6604,P15:5.66|P02:0.00|P03:0.00,U ^  | 8 | L=m4 as4 | TAVOLA | CALDA
+data/rome_test/P15/IMG_9058_t006.00s.jpg,P15,P15,1,5.6585,5.6585,P15:5.66|P02:0.00|P03:0.00,"4 | =mNtAsin | Rn | TAVOLA | CALDA | 2""0"
+data/rome_test/P15/IMG_9058_t006.50s.jpg,P15,P15,1,5.6511,5.6511,P15:5.65|P02:0.00|P03:0.00,4> | Stuc | MLLA54 | RI | TAVOLA | CALDA | Yr | Ses
+data/rome_test/P15/IMG_9058_t007.01s.jpg,P15,P15,1,4.9064,4.9064,P15:4.91|P02:0.00|P03:0.00,9482 | RI | TAVOLA CALDA | Vef | 24AAfA
+data/rome_test/P15/IMG_9058_t007.51s.jpg,P15,P15,1,5.4763,5.4763,P15:5.48|P02:0.00|P03:0.00,SAAf | TAVOLA | CALDA
+data/rome_test/P15/IMG_9058_t008.01s.jpg,P15,P15,1,4.0228,4.0228,P15:4.02|P02:0.00|P03:0.00,ALr | EAALAAECA | TAVOLA | CALDA
+data/rome_test/P15/IMG_9058_t008.51s.jpg,P15,P15,1,5.42,5.42,P15:5.42|P02:0.00|P03:0.00,par | FAnEs  | TAVOLA CALDA
+data/rome_test/P15/IMG_9058_t009.01s.jpg,P15,P15,1,5.6807,5.6807,P15:5.68|P02:0.00|P03:0.00,8 | PAAkATA | PIna} | CALDA | TAVOLA | VTORIA
+data/rome_test/P15/IMG_9058_t009.51s.jpg,P15,P15,1,7.1822,7.1822,P15:7.18|P02:0.00|P03:0.00,TA | Paaia^ | AWnual&r | CALDA | VOLA | FRIGGITORIA
+data/rome_test/P15/IMG_9058_t010.01s.jpg,P15,P15,1,5.4492,5.4492,P15:5.45|P02:0.00|P03:0.00,TA | HLFAkaf | CALDA | VOLA | FRIGGITORUG
+data/rome_test/P15/IMG_9058_t010.51s.jpg,P15,P15,1,5.0397,5.0397,P15:5.04|P02:0.00|P03:0.00,TA | lHaaas | CALDA | VOLA | fRIGGIORUA
+data/rome_test/P15/IMG_9058_t011.01s.jpg,P15,P15,1,4.9937,4.9937,P15:4.99|P02:0.00|P03:0.00,771/ | TA | FAJ; | Hulahry | CALDA | VOLA | FrCGs}
+data/rome_test/P15/IMG_9058_t011.51s.jpg,P15,P15,1,2.7676,2.7676,P15:2.77|P02:0.00|P03:0.00,TA | Zahad; | uua | CALDA | WVOLA | o
+data/rome_test/P15/IMG_9058_t012.01s.jpg,P15,P15,1,2.6953,2.6953,P15:2.70|P02:0.00|P03:0.00,fA | Jaia | CALDA | Hhu | WVOLA | 22
+data/rome_test/P15/IMG_9058_t012.51s.jpg,P15,P15,1,3.155,3.155,P15:3.15|P02:0.00|P03:0.00,Faaia| | CALDA | Mhul | JAVOLA
+data/rome_test/P15/IMG_9058_t013.01s.jpg,P15,P15,1,3.615,3.615,P15:3.62|P02:0.00|P03:0.00,Faaia | CALDA | Yu | JAVOLA
+data/rome_test/P15/IMG_9058_t013.51s.jpg,P15,P15,1,3.3574,3.3574,P15:3.36|P02:0.00|P03:0.00,Fausla | CALDA | Hl | TAvOLA
+data/rome_test/P15/IMG_9058_t014.01s.jpg,P15,P15,1,2.1688,2.1688,P15:2.17|P02:0.00|P03:0.00,ME] | Fataia] | Hie | GALDA | TAvOLA
+data/rome_test/P15/IMG_9058_t014.51s.jpg,P15,P15,1,1.3355,1.3355,P15:1.34|P02:0.00|P03:0.00,MEI | usla | Hini | CALDA | TAvOLA _
+data/rome_test/P15/IMG_9058_t015.01s.jpg,P15,P15,1,3.0418,3.0418,P15:3.04|P02:0.00|P03:0.00,MED | Jela | Win) | CALDA | IavoLA
 data/rome_test/P17/IMG_9066_t000.00s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,2 | CJT7?VH | Mielj
 data/rome_test/P17/IMG_9066_t000.50s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,312 | MMNelhU} | Mai | Py | 172V
 data/rome_test/P17/IMG_9066_t001.00s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,H | MMhelhU} | 23
@@ -355,9 +355,9 @@ data/rome_test/P17/IMG_9066_t014.01s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00
 data/rome_test/P17/IMG_9066_t014.51s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,wnelu}
 data/rome_test/P17/IMG_9066_t015.01s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,8141 | pNeliiu}
 data/rome_test/P17/IMG_9066_t015.51s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Poniliiu}
-data/rome_test/P17/IMG_9066_t016.01s.jpg,P17,P02,0,0.0941,0.0,P02:0.09|P05:0.09|P07:0.09,WMNeli_u} | Bar | 0wn)
-data/rome_test/P17/IMG_9066_t016.51s.jpg,P17,P02,0,0.0936,0.0,P02:0.09|P05:0.09|P07:0.09,0 ) | 7e-n | PuNeiu | BaR)
-data/rome_test/P17/IMG_9066_t017.01s.jpg,P17,P02,0,0.2254,0.0,P02:0.23|P05:0.23|P07:0.23,Gpfi | HNe_iuu) | Bar) | Pow)
+data/rome_test/P17/IMG_9066_t016.01s.jpg,P17,P02,0,0.0914,0.0,P02:0.09|P05:0.09|P07:0.09,WMNeli_u} | Bar | 0wn)
+data/rome_test/P17/IMG_9066_t016.51s.jpg,P17,P02,0,0.0908,0.0,P02:0.09|P05:0.09|P07:0.09,0 ) | 7e-n | PuNeiu | BaR)
+data/rome_test/P17/IMG_9066_t017.01s.jpg,P17,P02,0,0.2188,0.0,P02:0.22|P05:0.22|P07:0.22,Gpfi | HNe_iuu) | Bar) | Pow)
 data/rome_test/P18/IMG_9072_t000.00s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,2 | [Fs | 4128 | (a4NÉNAinniusi  | 522
 data/rome_test/P18/IMG_9072_t000.50s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,6 | Destra | 412 | (igneilhinuss | S
 data/rome_test/P18/IMG_9072_t001.00s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,2 | Al | (SacNÉAUNANNENS  | 252 | 512
@@ -374,28 +374,28 @@ data/rome_test/P18/IMG_9072_t006.00s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00
 data/rome_test/P18/IMG_9072_t006.51s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,0 | ErA | passThiccani | Coee | (AMlane
 data/rome_test/P18/IMG_9072_t007.01s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,0 | unn | ARia | Apessiiecan | 52s | (dane | e2 | 9a
 data/rome_test/P18/IMG_9072_t007.51s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,KVa | 80 | w'ì | asiiccar | CLas | (aadane | @2
-data/rome_test/P18/IMG_9072_t008.01s.jpg,P18,P10,0,0.7878,0.7878,P10:0.79|P02:0.00|P03:0.00,a | aidia | (asiicear  | @Eses | (Ahiai | 92 | pne
+data/rome_test/P18/IMG_9072_t008.01s.jpg,P18,P10,0,0.7722,0.7722,P10:0.77|P02:0.00|P03:0.00,a | aidia | (asiicear  | @Eses | (Ahiai | 92 | pne
 data/rome_test/P18/IMG_9072_t008.51s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,rone | KIA | FAsl1gear= | @29ssae | (jtn | EE
 data/rome_test/P18/IMG_9072_t009.01s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Erie | (FASIICOzNf E | @Eec__ | (afa | Ser | rrone
 data/rome_test/P18/IMG_9072_t009.51s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,@1 | 4[ERVA | FAsIICOzaf  | @eLae | CA+ | orrone
 data/rome_test/P18/IMG_9072_t010.01s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Blkc | SelAIERRUA | PASIICOERe | 5ieee | ClF
-data/rome_test/P18/IMG_9072_t010.51s.jpg,P18,P18,1,0.3637,0.3637,P18:0.36|P02:0.00|P03:0.00,@ | SEEATERIA | FASIICCERIA | @CaA2 | CAlFP | Jorronci
+data/rome_test/P18/IMG_9072_t010.51s.jpg,P18,P18,1,0.3565,0.3565,P18:0.36|P02:0.00|P03:0.00,@ | SEEATERIA | FASIICCERIA | @CaA2 | CAlFP | Jorronci
 data/rome_test/P19/IMG_9076_t000.00s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,6ob | sGASTRON    | Jeu |  | CoS
-data/rome_test/P19/IMG_9076_t000.50s.jpg,P19,P12,0,1.6847,0.0,P12:1.68|P19:1.68|P02:0.00,Uob | Jor | GASTRONOMIA | S | Cs9i
-data/rome_test/P19/IMG_9076_t001.00s.jpg,P19,P12,0,0.9924,0.0,P12:0.99|P19:0.99|P02:0.00,Uab | GASTRONDMIA | Tl | e | CCESS
-data/rome_test/P19/IMG_9076_t001.50s.jpg,P19,P12,0,0.4678,0.0,P12:0.47|P19:0.47|P02:0.00,"(ob  | Jor | ""v | Gu | SETJRG | STea | GASTRONUMIA  | 2 ` | cCESII | Eo | {07GReR("
-data/rome_test/P19/IMG_9076_t002.00s.jpg,P19,P12,0,1.1723,0.0,P12:1.17|P19:1.17|P02:0.00,Uob | Aorer | GASTRONDMI  | o | e7 | CCRSEI | 6es? | 30 | Pe Cerlet | Isricce
-data/rome_test/P19/IMG_9076_t002.50s.jpg,P19,P12,0,1.2048,0.0,P12:1.20|P19:1.20|P06:0.03,"U | OeK "" | RFILSC7 Comere? | (Lab E | GASTRONOMIA  | L | 77e | CORSSI | Cas | WDGRer | HaSTCCEI"
-data/rome_test/P19/IMG_9076_t003.00s.jpg,P19,P12,0,0.8844,0.0,P12:0.88|P19:0.88|P02:0.00,0a1 | (Lab 5 | GASTRONDMÍ | 7 | /e | CORSgI | 04fs? | 2 | (Cowpled | eec | WJGRAR? | PASTCCERTT
-data/rome_test/P19/IMG_9076_t003.50s.jpg,P19,P12,0,1.7417,0.0,P12:1.74|P19:1.74|P10:0.30,""" . | des | (Lab | GASTRONDMIA | Ial | 7151016 | CoRS | ' | Vin | CoPner] | Mngrer | PHUTJCCEM"
-data/rome_test/P19/IMG_9076_t004.00s.jpg,P19,P12,0,0.9632,0.0,P12:0.96|P19:0.96|P18:0.79,Le | CERI | COCRT | RJRITESCQ | (Lab c | GASTRONDHIA | 47 | on | CORSg | Pa | | PASTICCER
-data/rome_test/P19/IMG_9076_t004.50s.jpg,P19,P12,0,1.142,0.0,P12:1.14|P19:1.14|P02:0.00,Porn | Le @FFA | SERV | EKTAJLS | C6 | AEIJ | A%c | Pas | (Lab | GASTRONDMIA | T | 915076 | CORSE | Ani? | w | Wer | ZFRESCII | MAOZOR | TICCERJT 
-data/rome_test/P19/IMG_9076_t005.00s.jpg,P19,P19,1,3.279,1.5689,P19:3.28|P12:1.71|P02:0.00,"onsed | JuLy | OFFRE | 'RVJZI | nG | TaJLS | @iPI | (Lab | GASTRONDMIA | Ia | oo | CORSETT | Bimir4sea | "" | Wi | YKED | ESCRF | JGROR | TPASTJCCERT"
-data/rome_test/P19/IMG_9077_t000.00s.jpg,P19,P12,0,1.1252,0.0,P12:1.13|P19:1.13|P02:0.00,Vab | Povel | @FTREd | pela | (RVIKJO | RIERT | (RC | REDDI | (uLe | RESCI | CEI | 'GASTRDNDMIA | I | o | CORSE
-data/rome_test/P19/IMG_9077_t000.50s.jpg,P19,P19,1,3.5725,2.0413,P19:3.57|P12:1.53|P02:0.00,"7 "" | @FIEd | Delc | RVIJO | RTB | URS | EDDT | (Lg | tscrA | 0a6e | Au%s | Vab | 'GASTRDNDMIA | 7s | CORSET | Pi | | Qorsett | 2 | JHe"
-data/rome_test/P19/IMG_9077_t001.00s.jpg,P19,P19,1,2.7666,1.6011,P19:2.77|P12:1.17|P02:0.00,Vab | 1 | Borsetl | @FFRE | calu | VIRJO | RIZT | Re | FREDDI | 'te | YLTLS | Escui | ROR | Asc | 7 | 'GASTRDNDMIA | M | 7s | CORSET | Jhe
-data/rome_test/P19/IMG_9077_t001.50s.jpg,P19,P19,1,1.9782,0.9677,P19:1.98|P12:1.01|P02:0.00,(ab | T | 1 | @HTRE | Wh | Dalc | ERvIZJC < | 12E | FirG | {EPD | LTe | 'LLS | cccu | Aye | 7 | 'GASTRDNDMIA | 7s | CORSEI | (orsetl | ? | JHe
-data/rome_test/P19/IMG_9077_t002.00s.jpg,P19,P19,1,1.0611,1.0611,P19:1.06|P02:0.00|P03:0.00,""" | Gisel | 0577R3 | Ph | ERVJEJ6 | te] | LLS | ESCI' | CCERT | ae | (b | GGASTRDNDMIA | 3s | CORsEI"
-data/rome_test/P19/IMG_9077_t002.50s.jpg,P19,P19,1,1.5609,0.8884,P19:1.56|P12:0.67|P02:0.00,ab | @ovsec | @FTRE | ERVIY | Can | Aya | {GASTRDNDMIA |  | s_ | CORSEI | Ya |
-data/rome_test/P19/IMG_9077_t003.00s.jpg,P19,P19,1,0.5229,0.5229,P19:0.52|P02:0.00|P03:0.00,(orse | Le @FTRAN | SERVI | Gum | KESG | HCCE | (Lal | GASIRDNDMIA | Ion | _ | CORSEI | WIe
-data/rome_test/P19/IMG_9077_t003.50s.jpg,P19,P19,1,1.8464,1.4326,P19:1.85|P12:0.41|P02:0.00,Le | SERV | 4u | TCCE | Aue | (Lab GGASTRONOMIA | Ll | os | CORSEI | Rescyi | Caogy | 37r | Gor | OFFL
+data/rome_test/P19/IMG_9076_t000.50s.jpg,P19,P07,0,1.3813,0.0,P07:1.38|P12:1.38|P19:1.38,Uob | Jor | GASTRONOMIA | S | Cs9i
+data/rome_test/P19/IMG_9076_t001.00s.jpg,P19,P07,0,0.8137,0.0,P07:0.81|P12:0.81|P19:0.81,Uab | GASTRONDMIA | Tl | e | CCESS
+data/rome_test/P19/IMG_9076_t001.50s.jpg,P19,P07,0,0.3836,0.0,P07:0.38|P12:0.38|P19:0.38,"(ob  | Jor | ""v | Gu | SETJRG | STea | GASTRONUMIA  | 2 ` | cCESII | Eo | {07GReR("
+data/rome_test/P19/IMG_9076_t002.00s.jpg,P19,P07,0,0.9612,0.0,P07:0.96|P12:0.96|P19:0.96,Uob | Aorer | GASTRONDMI  | o | e7 | CCRSEI | 6es? | 30 | Pe Cerlet | Isricce
+data/rome_test/P19/IMG_9076_t002.50s.jpg,P19,P07,0,0.9878,0.0,P07:0.99|P12:0.99|P19:0.99,"U | OeK "" | RFILSC7 Comere? | (Lab E | GASTRONOMIA  | L | 77e | CORSSI | Cas | WDGRer | HaSTCCEI"
+data/rome_test/P19/IMG_9076_t003.00s.jpg,P19,P07,0,0.7251,0.0,P07:0.73|P12:0.73|P19:0.73,0a1 | (Lab 5 | GASTRONDMÍ | 7 | /e | CORSgI | 04fs? | 2 | (Cowpled | eec | WJGRAR? | PASTCCERTT
+data/rome_test/P19/IMG_9076_t003.50s.jpg,P19,P07,0,1.428,0.0,P07:1.43|P12:1.43|P19:1.43,""" . | des | (Lab | GASTRONDMIA | Ial | 7151016 | CoRS | ' | Vin | CoPner] | Mngrer | PHUTJCCEM"
+data/rome_test/P19/IMG_9076_t004.00s.jpg,P19,P07,0,0.7897,0.0,P07:0.79|P12:0.79|P19:0.79,Le | CERI | COCRT | RJRITESCQ | (Lab c | GASTRONDHIA | 47 | on | CORSg | Pa | | PASTICCER
+data/rome_test/P19/IMG_9076_t004.50s.jpg,P19,P07,0,0.9363,0.0,P07:0.94|P12:0.94|P19:0.94,Porn | Le @FFA | SERV | EKTAJLS | C6 | AEIJ | A%c | Pas | (Lab | GASTRONDMIA | T | 915076 | CORSE | Ani? | w | Wer | ZFRESCII | MAOZOR | TICCERJT 
+data/rome_test/P19/IMG_9076_t005.00s.jpg,P19,P19,1,2.94,1.5379,P19:2.94|P07:1.40|P12:1.40,"onsed | JuLy | OFFRE | 'RVJZI | nG | TaJLS | @iPI | (Lab | GASTRONDMIA | Ia | oo | CORSETT | Bimir4sea | "" | Wi | YKED | ESCRF | JGROR | TPASTJCCERT"
+data/rome_test/P19/IMG_9077_t000.00s.jpg,P19,P07,0,0.9226,0.0,P07:0.92|P12:0.92|P19:0.92,Vab | Povel | @FTREd | pela | (RVIKJO | RIERT | (RC | REDDI | (uLe | RESCI | CEI | 'GASTRDNDMIA | I | o | CORSE
+data/rome_test/P19/IMG_9077_t000.50s.jpg,P19,P19,1,3.2563,2.001,P19:3.26|P07:1.26|P12:1.26,"7 "" | @FIEd | Delc | RVIJO | RTB | URS | EDDT | (Lg | tscrA | 0a6e | Au%s | Vab | 'GASTRDNDMIA | 7s | CORSET | Pi | | Qorsett | 2 | JHe"
+data/rome_test/P19/IMG_9077_t001.00s.jpg,P19,P19,1,2.525,1.5695,P19:2.53|P07:0.96|P12:0.96,Vab | 1 | Borsetl | @FFRE | calu | VIRJO | RIZT | Re | FREDDI | 'te | YLTLS | Escui | ROR | Asc | 7 | 'GASTRDNDMIA | M | 7s | CORSET | Jhe
+data/rome_test/P19/IMG_9077_t001.50s.jpg,P19,P19,1,1.7771,0.9486,P19:1.78|P07:0.83|P12:0.83,(ab | T | 1 | @HTRE | Wh | Dalc | ERvIZJC < | 12E | FirG | {EPD | LTe | 'LLS | cccu | Aye | 7 | 'GASTRDNDMIA | 7s | CORSEI | (orsetl | ? | JHe
+data/rome_test/P19/IMG_9077_t002.00s.jpg,P19,P19,1,1.0401,1.0401,P19:1.04|P02:0.00|P03:0.00,""" | Gisel | 0577R3 | Ph | ERVJEJ6 | te] | LLS | ESCI' | CCERT | ae | (b | GGASTRDNDMIA | 3s | CORsEI"
+data/rome_test/P19/IMG_9077_t002.50s.jpg,P19,P19,1,1.4222,0.8709,P19:1.42|P07:0.55|P12:0.55,ab | @ovsec | @FTRE | ERVIY | Can | Aya | {GASTRDNDMIA |  | s_ | CORSEI | Ya |
+data/rome_test/P19/IMG_9077_t003.00s.jpg,P19,P19,1,0.5126,0.5126,P19:0.51|P02:0.00|P03:0.00,(orse | Le @FTRAN | SERVI | Gum | KESG | HCCE | (Lal | GASIRDNDMIA | Ion | _ | CORSEI | WIe
+data/rome_test/P19/IMG_9077_t003.50s.jpg,P19,P19,1,1.7436,1.4043,P19:1.74|P07:0.34|P12:0.34,Le | SERV | 4u | TCCE | Aue | (Lab GGASTRONOMIA | Ll | os | CORSEI | Rescyi | Caogy | 37r | Gor | OFFL

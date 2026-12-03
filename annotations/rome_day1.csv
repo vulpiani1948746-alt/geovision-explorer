@@ -7,8 +7,8 @@ IMG_9023.HEIC,photo,P03,Kebabone,day1,
 IMG_9024.HEIC,photo,P04,Pezzotti Gelateria,day1,
 IMG_9025.HEIC,photo,P04,Pezzotti Gelateria,day1,occlusione: auto in primo piano
 IMG_9026.MOV,video,P04,Pezzotti Gelateria,day1,insegna coperta da piante e semaforo
-IMG_9027.HEIC,photo,P05,Bar (moca?),day1,nome da verificare; nessun video
-IMG_9028.HEIC,photo,P05,Bar (moca?),day1,controluce
+IMG_9027.HEIC,photo,P05,Bar (insegna Caffè Moca),day1,"nome da verificare; nessun video; Moca è il marchio del caffè, non il nome del bar"
+IMG_9028.HEIC,photo,P05,Bar (insegna Caffè Moca),day1,"controluce; Moca è il marchio del caffè, non il nome del bar"
 IMG_9029.MOV,video,P06,A Casa di Lele?,day1,nome da verificare
 IMG_9030.HEIC,photo,P06,A Casa di Lele?,day1,
 IMG_9031.HEIC,photo,P06,A Casa di Lele?,day1,
@@ -20,7 +20,7 @@ IMG_9036.HEIC,photo,P07,Il Fagottino,day1,insegna parzialmente coperta da albero
 IMG_9037.MOV,video,P08,Pizza Light,day1,
 IMG_9038.HEIC,photo,P08,Pizza Light,day1,
 IMG_9039.HEIC,photo,P08,Pizza Light,day1,
-IMG_9040.HEIC,photo,P09,Fabozzi / Macelleria,day1,più negozi nella stessa foto; da verificare
+IMG_9040.HEIC,photo,MULTI,P09+Macelleria Halal+Lavanderia,day1,tre negozi affiancati: Onoranze Funebri Fabozzi; Macelleria Halal; Lavanderia
 IMG_9041.MOV,video,MULTI,P10+P11+P12,day1,panoramica su più negozi: Pane & Vino; Professione Casa; Garden Bar
 IMG_9042.HEIC,photo,P10,Pane & Vino Alimentari,day1,a destra anche calzolaio
 IMG_9043.HEIC,photo,P10,Pane & Vino Alimentari,day1,
@@ -52,10 +52,10 @@ IMG_9068.HEIC,photo,P17,Bonfellino?,day1,
 IMG_9069.HEIC,photo,P17,Bonfellino?,day1,occlusione: foglie e cassonetti
 IMG_9070.HEIC,photo,P17,Bonfellino?,day1,occlusione: foglie e cassonetti
 IMG_9071.HEIC,photo,P17,Bonfellino?,day1,da lontano; auto in primo piano
-IMG_9072.MOV,video,P18,Il Cannolo (Gelateria Pasticceria),day1,
-IMG_9073.HEIC,photo,P18,Il Cannolo (Gelateria Pasticceria),day1,
-IMG_9074.HEIC,photo,P18,Il Cannolo (Gelateria Pasticceria),day1,
-IMG_9075.HEIC,photo,P18,Il Cannolo (Gelateria Pasticceria),day1,
+IMG_9072.MOV,video,P18,Il Cannolo Siciliano,day1,
+IMG_9073.HEIC,photo,P18,Il Cannolo Siciliano,day1,
+IMG_9074.HEIC,photo,P18,Il Cannolo Siciliano,day1,
+IMG_9075.HEIC,photo,P18,Il Cannolo Siciliano,day1,
 IMG_9076.MOV,video,P19,Corsetti Gastronomia,day1,
 IMG_9077.MOV,video,P19,Corsetti Gastronomia,day1,occlusione: albero
 IMG_9078.HEIC,photo,P19,Corsetti Gastronomia,day1,occlusione: albero
