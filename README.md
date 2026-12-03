@@ -71,6 +71,35 @@ quasi identici, quindi lo split raggruppa per video di origine (o per data, per 
   Per l'OCR servono video propri a risoluzione piena.
 
 Con 4 classi e 30–37 immagini, i numeri del campione servono solo a verificare la pipeline.
+
+### Locali di Roma — uscita 1 (2 dicembre, giorno)
+
+```bash
+python prepare_rome.py      # foto -> data/rome_reference, fotogrammi dei video (1 ogni 0,5 s) -> data/rome_test
+python baseline_visual.py --reference data/rome_reference --test data/rome_test --k 3 --out results/rome_visual.csv
+python baseline_ocr.py      # EasyOCR + confronto con annotations/poi_names.csv
+```
+
+Annotazioni: `annotations/rome_day1.csv` (file -> locale) e `annotations/poi_names.csv` (nomi e parole
+chiave delle insegne). Database: 17 locali con foto di riferimento (40 foto). Test: 400 fotogrammi da
+15 video di 12 locali. Calzedonia (P01) ha solo il video ed è usato come locale "sconosciuto".
+
+| Metodo | Top-1 | Note |
+|---|---|---|
+| Visual-only (OpenCLIP) | **0.820** (328/400) | Recall@3 0.920; voto di maggioranza per video: 15/15 |
+| OCR-only (EasyOCR + fuzzy matching) | 0.542 (217/400) | risponde sul 63,5% dei fotogrammi; quando risponde è giusto all'85,4% |
+| Oracolo (giusto se almeno uno dei due è giusto) | 0.898 (359/400) | limite superiore per una fusione |
+
+Osservazioni:
+- I due metodi sbagliano in casi diversi: in 31 fotogrammi l'OCR è giusto e il visivo sbagliato.
+  Una fusione ben fatta può quindi superare entrambi.
+- Errori visivi: molti fotogrammi finiscono su Il Fagottino (P07), che ha 4 foto di riferimento.
+- Errori OCR: insegne con caratteri stilizzati o inclinate non vengono lette (Bonfellino P17, Il Cannolo
+  P18); parole comuni a più locali ("gastronomia") causano confusione (P07, P19 -> P12).
+- Per Calzedonia (sconosciuto) il punteggio visivo è più basso (mediana 0.638 contro 0.733 dei locali
+  noti): una soglia può servire a rifiutare i locali sconosciuti.
+- Foto e video sono della stessa uscita: risultati ottimistici. La valutazione finale va fatta con
+  le riprese notturne o di un altro giorno come test.
 Su 4 errori dello split condition, 3 hanno un margine top1–top2 di circa 0.01: un primo indizio
 che il margine possa servire come segnale di incertezza per la fusione adattiva.
 Dettaglio per immagine in `results/`.
@@ -94,9 +123,9 @@ geovision-explorer/
 | Fase | Descrizione | Stato |
 |---|---|---|
 | 1 | Baseline visual-only (OpenCLIP) su MMS-VPR | fatto |
-| 2 | Dataset ristoranti (10–20 POI, split per sessione) | da fare |
+| 2 | Dataset ristoranti (10–20 POI, split per sessione) | uscita 1 fatta, manca la notte |
 | 3 | Miglioramento baseline visiva | da fare |
-| 4 | Baseline OCR-only | da fare |
+| 4 | Baseline OCR-only | prima versione fatta |
 | 5 | Fusione a pesi fissi | da fare |
 | 6 | Adaptive fusion (contributo) | da fare |
 | 7+ | Video, multi-POI, demo | estensioni |

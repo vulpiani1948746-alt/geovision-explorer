@@ -4,3 +4,6 @@ open_clip_torch
 pillow
 huggingface_hub
 opencv-python
+easyocr
+rapidfuzz
+gdown
