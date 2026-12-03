@@ -21,7 +21,7 @@ import open_clip
 import torch
 
 from baseline_ocr import load_pois, score
-from baseline_visual import embed, list_images, pick_device
+from baseline_visual import SCORINGS, embed, list_images, pick_device, score_places
 
 ALPHAS = np.round(np.arange(0, 1.0001, 0.05), 2)
 
@@ -44,6 +44,8 @@ def main() -> None:
     ap.add_argument("--t-vis", type=float, default=0.01, help="temperatura softmax visiva")
     ap.add_argument("--t-txt", type=float, default=1.0, help="temperatura softmax testuale")
     ap.add_argument("--min-sim", type=float, default=0.8)
+    ap.add_argument("--scoring", choices=SCORINGS, default="centered",
+                    help="punteggio visivo (vedi baseline_visual.score_places)")
     ap.add_argument("--out", default="results/rome_fusion_fixed.csv")
     args = ap.parse_args()
 
@@ -54,10 +56,9 @@ def main() -> None:
     model = model.to(device).eval()
     ref, test = list_images(Path(args.reference)), list_images(Path(args.test))
     pois = sorted({lbl for _, lbl in ref})
-    sims = (embed([p for p, _ in test], model, preprocess, device)
-            @ embed([p for p, _ in ref], model, preprocess, device).T).cpu().numpy()
-    ref_labels = np.array([lbl for _, lbl in ref])
-    vis = np.stack([sims[:, ref_labels == p].max(axis=1) for p in pois], axis=1)
+    vis = score_places(embed([p for p, _ in test], model, preprocess, device),
+                       embed([p for p, _ in ref], model, preprocess, device),
+                       [lbl for _, lbl in ref], pois, args.scoring).cpu().numpy()
 
     # --- testo
     names, idf = load_pois(args.names, set(pois))

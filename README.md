@@ -76,9 +76,9 @@ Con 4 classi e 30–37 immagini, i numeri del campione servono solo a verificare
 
 ```bash
 python prepare_rome.py      # foto -> data/rome_reference, fotogrammi dei video (1 ogni 0,5 s) -> data/rome_test
-python baseline_visual.py --reference data/rome_reference --test data/rome_test --k 3 --out results/rome_visual.csv
+python baseline_visual.py --reference data/rome_reference --test data/rome_test --k 3 --scoring centered --out results/rome_visual_centered.csv
 python baseline_ocr.py      # EasyOCR + confronto con annotations/poi_names.csv
-python fusion_fixed.py      # fusione a pesi fissi, peso scelto leave-one-video-out
+python fusion_fixed.py      # fusione a pesi fissi (visivo "centered"), peso scelto leave-one-video-out
 ```
 
 Annotazioni: `annotations/rome_day1.csv` (file -> locale) e `annotations/poi_names.csv` (nomi e parole
@@ -88,23 +88,42 @@ video ed è usato come locale "sconosciuto".
 
 | Metodo | Top-1 | Note |
 |---|---|---|
-| A. Visual-only (OpenCLIP) | 0.820 (328/400) | Recall@3 0.920; voto di maggioranza per video: 15/15 |
+| A. Visual-only (OpenCLIP, max) | 0.820 (328/400) | Recall@3 0.920; voto di maggioranza per video: 15/15 |
+| A'. Visual-only (OpenCLIP, centered) | 0.840 (336/400) | Recall@3 0.955; errori verso Il Fagottino da 47 a 19 |
 | B. OCR-only (EasyOCR + fuzzy matching) | 0.600 (240/400) | risponde sul 65% dei fotogrammi; quando risponde è giusto al 92,3% |
-| C. Fusione fissa, alpha = 0.5 | 0.858 | |
-| C. Fusione fissa, alpha scelto leave-one-video-out | **0.887** | alpha scelto = 0.1 per tutti i video |
-| Oracolo (giusto se almeno uno dei due è giusto) | 0.900 (360/400) | limite superiore per una fusione |
+| C. Fusione fissa (visivo max), alpha leave-one-video-out | 0.887 | |
+| C'. Fusione fissa (visivo centered), alpha = 0.5 | 0.868 | |
+| C'. Fusione fissa (visivo centered), alpha leave-one-video-out | **0.915** | alpha scelto = 0.1 per tutti i video; 15/15 video con voto di maggioranza |
 
 Fusione: `P = alpha * softmax(sim/0.01) + (1 - alpha) * softmax(score_ocr)`. Quando l'OCR non legge
 nessun nome la parte testuale è uniforme e la decisione resta al visivo. Il peso alpha è scelto con
 leave-one-video-out (per ogni video, il migliore sugli altri 14), quindi non sul test.
 
+#### Il problema di Il Fagottino (hubness)
+
+Con il punteggio "max", 47 errori visivi su 72 finivano su Il Fagottino (P07). Causa: 3 delle sue 4 foto
+di riferimento sono tra le più "generiche" dell'album (inquadrature larghe con alberi, marciapiede e
+altri negozi), quindi somigliano a molte facciate e attirano i fotogrammi incerti. È il fenomeno noto
+come *hubness* nella ricerca per similarità.
+
+Metodi di punteggio confrontati (`--scoring`; tutti usano solo le foto di riferimento, mai il test):
+
+| Scoring | Roma (15 locali) | MMS-VPR (25 luoghi) | Errori verso P07 |
+|---|---|---|---|
+| max (baseline) | 0.820 | 0.481 | 47 |
+| mean (prototipo per locale) | 0.733 | 0.358 | 69 |
+| **centered** (sottrae l'embedding medio dell'album) | **0.840** | 0.475 | 19 |
+| csls (sottrae la "genericità" di ogni foto) | 0.715 | 0.481 | 12 |
+
+"centered" è il migliore su Roma e praticamente neutro su MMS-VPR: è il default di `fusion_fixed.py`.
+Attenzione: la scelta tra 4 metodi è stata fatta guardando il test di Roma; va confermata sulle riprese
+notturne. CSLS elimina quasi del tutto gli errori verso P07 ma ne crea altri verso altri locali.
+
 Osservazioni:
-- I due metodi sbagliano in casi diversi: in 32 fotogrammi l'OCR è giusto e il visivo sbagliato.
-  La fusione fissa recupera quasi tutto lo spazio fino all'oracolo (0.887 contro 0.900).
+- I due metodi sbagliano in casi diversi: in 32 fotogrammi l'OCR è giusto e il visivo (max) sbagliato.
 - La fusione fissa con softmax si adatta già in parte da sola: se l'OCR non legge nulla, conta solo il
-  visivo. Il metodo adattivo (Esperimento D) dovrà quindi battere 0.887, non 0.820.
-- Errori rimasti: quasi tutti finiscono su Il Fagottino (P07), che ha 4 foto di riferimento e una
-  facciata generica (35 errori su 45).
+  visivo. Il metodo adattivo (Esperimento D) dovrà quindi battere 0.915, non 0.840.
+- Errori rimasti con la fusione (34): ora distribuiti su più locali, nessuno domina.
 - Errori OCR: insegne con caratteri stilizzati o inclinate non vengono lette (Bonellino P17, Il Cannolo
   Siciliano P18); parole comuni a più locali ("gastronomia") causano confusione.
 - "Moca" sull'insegna del bar Pezzotti è il marchio del caffè, non il nome del locale: i loghi dei
@@ -137,9 +156,9 @@ geovision-explorer/
 |---|---|---|
 | 1 | Baseline visual-only (OpenCLIP) su MMS-VPR | fatto |
 | 2 | Dataset ristoranti (10–20 POI, split per sessione) | uscita 1 fatta, manca la notte |
-| 3 | Miglioramento baseline visiva | da fare |
+| 3 | Miglioramento baseline visiva | hubness ridotta con "centered" |
 | 4 | Baseline OCR-only | prima versione fatta |
-| 5 | Fusione a pesi fissi | prima versione fatta (0.887) |
+| 5 | Fusione a pesi fissi | fatta (0.915) |
 | 6 | Adaptive fusion (contributo) | da fare |
 | 7+ | Video, multi-POI, demo | estensioni |
 

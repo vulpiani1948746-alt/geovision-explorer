@@ -12,6 +12,7 @@ import argparse
 import csv
 from pathlib import Path
 
+import numpy as np
 import open_clip
 import torch
 from PIL import Image
@@ -49,6 +50,46 @@ def embed(paths, model, preprocess, device, batch_size=16):
     return torch.cat(feats)
 
 
+SCORINGS = ["max", "mean", "centered", "csls"]
+
+
+def score_places(test_feats, ref_feats, ref_labels, places, method="max", k=5):
+    """Punteggio di ogni luogo per ogni immagine di test. Tutti i metodi usano solo le foto
+    di riferimento (mai le etichette o le immagini di test) per correggere i punteggi.
+
+    max       similarità massima con le foto del luogo (baseline)
+    mean      similarità con la media delle foto del luogo (prototipo)
+    centered  come max, dopo aver sottratto agli embedding la media delle foto di riferimento
+              (toglie la componente "strada generica" comune a tutte le foto)
+    csls      come max, ma a ogni foto di riferimento si sottrae la sua "genericità":
+              similarità media con le k foto più simili di ALTRI luoghi (riduce l'hubness)
+    """
+    labels = np.array(ref_labels)
+    if method == "centered":
+        mu = ref_feats.mean(dim=0, keepdim=True)
+        ref_feats = ref_feats - mu
+        test_feats = test_feats - mu
+        ref_feats = ref_feats / ref_feats.norm(dim=-1, keepdim=True)
+        test_feats = test_feats / test_feats.norm(dim=-1, keepdim=True)
+    sims = test_feats @ ref_feats.T
+    if method == "csls":
+        rr = ref_feats @ ref_feats.T
+        hub = torch.zeros(len(labels), device=rr.device)
+        for j in range(len(labels)):
+            other = rr[j, torch.from_numpy(labels != labels[j]).to(rr.device)]
+            hub[j] = other.topk(min(k, len(other))).values.mean()
+        sims = sims - hub.unsqueeze(0)
+    cols = []
+    for pl in places:
+        idx = torch.from_numpy(np.where(labels == pl)[0]).to(sims.device)
+        if method == "mean":
+            proto = ref_feats[idx].mean(dim=0)
+            cols.append(test_feats @ (proto / proto.norm()))
+        else:
+            cols.append(sims[:, idx].max(dim=1).values)
+    return torch.stack(cols, dim=1)
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--reference", default="data/mms_reference")
@@ -57,6 +98,7 @@ def main() -> None:
     ap.add_argument("--pretrained", default="laion2b_s34b_b79k")
     ap.add_argument("--k", type=int, default=3, help="K per Recall@K")
     ap.add_argument("--out", default="results/baseline_visual.csv")
+    ap.add_argument("--scoring", choices=SCORINGS, default="max")
     args = ap.parse_args()
 
     device = pick_device()
@@ -75,14 +117,9 @@ def main() -> None:
 
     ref_feats = embed([p for p, _ in ref], model, preprocess, device)
     test_feats = embed([p for p, _ in test], model, preprocess, device)
-    sims = test_feats @ ref_feats.T  # coseno, embedding normalizzati
-
-    # Punteggio per luogo = massimo sulle immagini di riferimento di quel luogo
     ref_labels = [lbl for _, lbl in ref]
-    place_scores = torch.stack(
-        [sims[:, [j for j, l in enumerate(ref_labels) if l == pl]].max(dim=1).values for pl in places],
-        dim=1,
-    )
+    place_scores = score_places(test_feats, ref_feats, ref_labels, places, args.scoring)
+    print(f"Scoring: {args.scoring}")
 
     k = min(args.k, len(places))
     top1_ok = topk_ok = 0
