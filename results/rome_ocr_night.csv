@@ -1,0 +1,300 @@
+image,true,pred,correct,top1_score,margin_top1_top2,top3,ocr_text
+data/rome_night_test/P02/IMG_9109_t000.00s.jpg,P02,P02,1,0.542,0.0,P02:0.54|P04:0.54|P07:0.54,BaR | EA | Rapid | CELLULA | MO | 60 | 1
+data/rome_night_test/P02/IMG_9109_t000.50s.jpg,P02,P02,1,0.8723,0.0,P02:0.87|P04:0.87|P07:0.87,BaR | E | Rapic | CELLUL | MQ | 1
+data/rome_night_test/P02/IMG_9109_t001.00s.jpg,P02,P02,1,0.6204,0.0,P02:0.62|P04:0.62|P07:0.62,BaR | ZEA | Ranic | CELLUL
+data/rome_night_test/P02/IMG_9109_t001.50s.jpg,P02,P02,1,0.7715,0.0,P02:0.77|P04:0.77|P07:0.77,BaR | El | Rapi | CELLUL
+data/rome_night_test/P02/IMG_9109_t002.00s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,BR | E | Rapi | CELLUL
+data/rome_night_test/P02/IMG_9109_t002.50s.jpg,P02,P02,1,0.7282,0.0,P02:0.73|P04:0.73|P07:0.73,BaR | Eria | Raps | CELLUL | Sas
+data/rome_night_test/P02/IMG_9109_t003.00s.jpg,P02,P02,1,0.5582,0.0,P02:0.56|P04:0.56|P07:0.56,Bar | El | Rapi | CELLU
+data/rome_night_test/P02/IMG_9109_t003.50s.jpg,P02,P02,1,0.8843,0.0,P02:0.88|P04:0.88|P07:0.88,BaR | Ea | Rapi | CellU
+data/rome_night_test/P02/IMG_9109_t004.00s.jpg,P02,P02,1,0.6636,0.0,P02:0.66|P04:0.66|P07:0.66,BaR | Za | Rapid | CELLULA
+data/rome_night_test/P02/IMG_9109_t004.50s.jpg,P02,P02,1,0.4886,0.0,P02:0.49|P04:0.49|P07:0.49,BaR | L | Rapid | CELLULAF | EnS
+data/rome_night_test/P02/IMG_9109_t005.00s.jpg,P02,P02,1,0.4689,0.0,P02:0.47|P04:0.47|P07:0.47,1 | BaR | Rapid | CELLULAR
+data/rome_night_test/P02/IMG_9109_t005.50s.jpg,P02,P02,1,0.3446,0.0,P02:0.34|P04:0.34|P07:0.34,BaR | Rzpid | CELLULAE
+data/rome_night_test/P02/IMG_9109_t006.00s.jpg,P02,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Rapid | CELLULAF
+data/rome_night_test/P02/IMG_9110.jpg,P02,P02,1,0.4315,0.0,P02:0.43|P04:0.43|P07:0.43,"Ra | verisurc | Ao | 70658,33,33,.88| | 470n | PPI4 | nib 05 | 5 | (HUSO , | Icrios | Dofeyic | Fesay | Fvsu  | ALq | ATTIBASS | GElLE | 274 | CEL | BARI | Jarridass: | Fussuci Dispowibile | | kra | [erk"
+data/rome_night_test/P03/IMG_9111_t000.00s.jpg,P03,P03,1,0.6556,0.6556,P03:0.66|P02:0.00|P04:0.00,"0858,33 | MS'BK | Piamo | 4,"" | KebAboN"""
+data/rome_night_test/P03/IMG_9111_t000.50s.jpg,P03,P03,1,2.2698,2.2698,P03:2.27|P02:0.00|P04:0.00,O | 1cIe | 685833324 | PME | cJaro | Kebaboh
+data/rome_night_test/P03/IMG_9111_t001.00s.jpg,P03,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,'IBOFF | kebaboJk | X263
+data/rome_night_test/P03/IMG_9111_t001.50s.jpg,P03,P03,1,0.5985,0.5985,P03:0.60|P02:0.00|P04:0.00,Mo?*I8OK | 6525253 | Kebabohe
+data/rome_night_test/P03/IMG_9111_t002.00s.jpg,P03,P03,1,1.9388,1.9388,P03:1.94|P02:0.00|P04:0.00,"ABOKF | 1E52555 | Kebabo"""""
+data/rome_night_test/P03/IMG_9111_t002.50s.jpg,P03,P03,1,0.3032,0.3032,P03:0.30|P02:0.00|P04:0.00,"E888212 | 'ARONe | 55 | 4afE | A0iR | KebaBc"" "" | RALA | Glan"
+data/rome_night_test/P03/IMG_9111_t003.00s.jpg,P03,P03,1,1.4602,1.4602,P03:1.46|P02:0.00|P04:0.00,"665833 | ABDKE | S5 | 41462 | EN | KeBABO"" | FALA | Gan"
+data/rome_night_test/P03/IMG_9111_t003.50s.jpg,P03,P03,1,1.5843,1.5843,P03:1.58|P02:0.00|P04:0.00,"M68*3ABOIE: | CET | 415 | AWERCE | KEBABO"" | FALA | S4an"
+data/rome_night_test/P03/IMG_9111_t004.01s.jpg,P03,P03,1,1.2889,1.2889,P03:1.29|P02:0.00|P04:0.00,oe | VE | 21 | 'BABONE | ALAFEF | LARERE | KEBAP^' | FALG | SHAT
+data/rome_night_test/P03/IMG_9111_t004.51s.jpg,P03,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,ROME | 'BAPOIE | B | ALARE ! | JAWERVAE | KEBAPC' | PAL
+data/rome_night_test/P03/IMG_9111_t005.01s.jpg,P03,P03,1,2.1417,2.1417,P03:2.14|P02:0.00|P04:0.00,ISOnE | KBIE | A | 'BABOIFE^ | BALAFED | Hawerva  | KEBAD | PAV
+data/rome_night_test/P03/IMG_9111_t005.51s.jpg,P03,P03,1,0.574,0.574,P03:0.57|P02:0.00|P04:0.00,"UBonE | 9muag | KBB& | '""BABOIE | FALAFED | HAYNERVA | KeBAD'"
+data/rome_night_test/P03/IMG_9111_t006.01s.jpg,P03,P03,1,3.4237,3.4237,P03:3.42|P02:0.00|P04:0.00,Dal | SsonE | Mian | KEL | EBABONE | BALAREL | Mafnierva; | KEBAr
+data/rome_night_test/P03/IMG_9111_t006.51s.jpg,P03,P03,1,3.8231,3.8231,P03:3.82|P02:0.00|P04:0.00,KES | EBOIE | Ge | EBABONE | PFALARED | MWNIERMa: | KEBA
+data/rome_night_test/P03/IMG_9111_t007.01s.jpg,P03,P03,1,3.3631,3.3631,P03:3.36|P02:0.00|P04:0.00,4 | [sonF | KEASE | EBABONFE | BALAFE | ATIERVAT | KEBA
+data/rome_night_test/P03/IMG_9111_t007.51s.jpg,P03,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Ma | KEBOIF | 2/f1e1 | Ma | KB | 42016 | EBABOIF | iQALAFED
+data/rome_night_test/P03/IMG_9111_t008.01s.jpg,P03,P03,1,1.6478,1.6478,P03:1.65|P02:0.00|P04:0.00,KEHBOTF | KESI | EBABONE | EALAFED
+data/rome_night_test/P03/IMG_9111_t008.51s.jpg,P03,P03,1,1.0208,1.0208,P03:1.02|P02:0.00|P04:0.00,me | KHBOTF | L | KGrLevi | 44 | KBJSCI | EBABOIE
+data/rome_night_test/P03/IMG_9111_t009.01s.jpg,P03,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,LEHQE | Lu | el { | 120 | KE3JS0B | cy
+data/rome_night_test/P03/IMG_9111_t009.51s.jpg,P03,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Amnenl | Jcouo | Aluamo | POjs | 91 | KE3J3CG | Kd
+data/rome_night_test/P03/IMG_9111_t010.01s.jpg,P03,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,0IE | Jbos | 4E3A301e | c | 44
+data/rome_night_test/P03/IMG_9111_t010.51s.jpg,P03,P03,1,0.9192,0.9192,P03:0.92|P02:0.00|P04:0.00,0 | 7Xa1oEA | 5 | 7 | KE3AsME | EBABONE | AFED
+data/rome_night_test/P03/IMG_9111_t011.02s.jpg,P03,P03,1,1.7562,1.7562,P03:1.76|P02:0.00|P04:0.00,E?Hona | 1 | NS | KEAB0E | Yasy | {EBABONE | FALAFEL | PIAWERMA
+data/rome_night_test/P03/IMG_9111_t011.52s.jpg,P03,P03,1,2.6646,2.6646,P03:2.66|P02:0.00|P04:0.00,701Ponl | N | KE3ABOnE | Yas | KEBABONE | FALARED | ATMERMA
+data/rome_night_test/P03/IMG_9111_t012.02s.jpg,P03,P03,1,2.7128,2.7128,P03:2.71|P02:0.00|P04:0.00,Gas | 7EBone | 9 | N | KEABOME | KEBABONE | FALAFEL | MERMA 
+data/rome_night_test/P03/IMG_9111_t012.52s.jpg,P03,P03,1,2.2427,2.2427,P03:2.24|P02:0.00|P04:0.00,e | TZbon | 51 | 7  | WSS | KEABOIE | KEBABONE | FALARED | C@MA
+data/rome_night_test/P03/IMG_9111_t013.02s.jpg,P03,P03,1,2.6676,2.6676,P03:2.67|P02:0.00|P04:0.00,éuaar! | M | 0EII | Laone | WS | 80 | KEABOIE | Kebabohe  | KEBABONE | 89An332  | ALARED
+data/rome_night_test/P03/IMG_9111_t013.52s.jpg,P03,P03,1,1.8928,1.8928,P03:1.89|P02:0.00|P04:0.00,Guturl | uccu | K | (EEoas = | UiIe | WSS | KEBABONE | R | EABOME | armo | Kebabone | [aland | 88airv  | ARED
+data/rome_night_test/P03/IMG_9111_t014.02s.jpg,P03,P03,1,2.5951,2.5951,P03:2.60|P02:0.00|P04:0.00,Guauel | pAloaguelio | 45 | KEBABONE | ~Kebabohe | (=BOn | 4 | BALARE E | Sanrat | IT ARED
+data/rome_night_test/P03/IMG_9111_t014.52s.jpg,P03,P03,1,2.5842,2.5842,P03:2.58|P02:0.00|P04:0.00,=9on | Buc uedl | 1 | 4Boragelio | Vs | KEBABONE | ~Kebabone | PALAREL : | SANERMA | AEED
+data/rome_night_test/P03/IMG_9111_t015.02s.jpg,P03,P03,1,1.9128,1.9128,P03:1.91|P02:0.00|P04:0.00,5505 | Qco uecl | THdadeu | ~KeBABOM ? | 'KEBABONE | BalanEf | SANERMA' | GED
+data/rome_night_test/P03/IMG_9111_t015.52s.jpg,P03,P03,1,2.5107,2.5107,P03:2.51|P02:0.00|P04:0.00,- ^ 0 | 6co uedl | Ols | aio | Eb | BOEL | eoien | EBABONE
+data/rome_night_test/P03/IMG_9112.jpg,P03,P03,1,3.931,1.4739,P03:3.93|P06:2.46|P02:0.00,"0I , | 9J/9 | 51 | Picdi ( | pry | / | KEBAB DlAAGD | an | ,3.33.88 | ONIBILE | 1 | 5uE {so | KEBAP | MANZO | Illaziore | [6oug | MROT | MNUK | [arafii | 88008RM4 | KEBABONE"
+data/rome_night_test/P03/IMG_9113.jpg,P03,P03,1,5.5119,3.051,P03:5.51|P06:2.46|P02:0.00,O1 | Msille | [EBOF | KEBAD DLAGNE | 0 | @Vco | [ouyl | 1 | FALARED | SHAMERMA | @6oo /  | 4i5 | Gbue | KEBAB | MANZO | KebABDIE | YprARANF | FARARED | (89A9MERMA | KEBABONE
+data/rome_night_test/P04/IMG_9114.jpg,P04,P04,1,1.2123,1.0278,P04:1.21|P02:0.18|P18:0.18,""" ' ! | GeLATER| | JOLA | Pezzotti | vivinb | Del Varur | Joscuohe"
+data/rome_night_test/P04/IMG_9115_t000.00s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P04/IMG_9115_t000.50s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P04/IMG_9115_t001.00s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P04/IMG_9115_t001.50s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P04/IMG_9115_t002.00s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00, ' ;
+data/rome_night_test/P04/IMG_9115_t002.50s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1 1
+data/rome_night_test/P04/IMG_9115_t003.00s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,""""
+data/rome_night_test/P04/IMG_9115_t003.50s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1'7 
+data/rome_night_test/P04/IMG_9115_t004.00s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1
+data/rome_night_test/P04/IMG_9115_t004.50s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1
+data/rome_night_test/P04/IMG_9115_t005.00s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1
+data/rome_night_test/P04/IMG_9115_t005.50s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,11
+data/rome_night_test/P04/IMG_9115_t006.00s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1
+data/rome_night_test/P04/IMG_9115_t006.51s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1
+data/rome_night_test/P04/IMG_9115_t007.01s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1
+data/rome_night_test/P04/IMG_9115_t007.51s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1
+data/rome_night_test/P04/IMG_9115_t008.01s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1
+data/rome_night_test/P04/IMG_9115_t008.51s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1
+data/rome_night_test/P04/IMG_9115_t009.01s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1
+data/rome_night_test/P04/IMG_9115_t009.51s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,'2.1%22 | 1
+data/rome_night_test/P04/IMG_9115_t010.01s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1' 0
+data/rome_night_test/P04/IMG_9115_t010.51s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P04/IMG_9115_t011.01s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P04/IMG_9115_t011.51s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P04/IMG_9115_t012.01s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P04/IMG_9115_t012.51s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P04/IMG_9115_t013.01s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P04/IMG_9115_t013.51s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P04/IMG_9115_t014.01s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P04/IMG_9115_t014.51s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P04/IMG_9115_t015.01s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P04/IMG_9115_t015.51s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,mcul | EL
+data/rome_night_test/P04/IMG_9115_t016.01s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,nncval | s
+data/rome_night_test/P04/IMG_9115_t016.51s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,als
+data/rome_night_test/P04/IMG_9115_t017.01s.jpg,P04,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,mu(sl | L
+data/rome_night_test/P04/IMG_9115_t017.51s.jpg,P04,P02,0,0.212,0.0,P02:0.21|P04:0.21|P07:0.21,mucg | BATR | AC
+data/rome_night_test/P04/IMG_9115_t018.01s.jpg,P04,P04,1,1.9437,0.547,P04:1.94|P02:1.40|P07:1.40,mnoca | BAR | (Mhl
+data/rome_night_test/P04/IMG_9115_t018.51s.jpg,P04,P02,0,0.9952,0.0,P02:1.00|P04:1.00|P07:1.00,( | nncca | BAR | (Ml
+data/rome_night_test/P04/IMG_9115_t019.02s.jpg,P04,P02,0,0.6262,0.0,P02:0.63|P04:0.63|P07:0.63,uioea | BAR
+data/rome_night_test/P04/IMG_9115_t019.52s.jpg,P04,P02,0,0.765,0.0,P02:0.76|P04:0.76|P07:0.76,BAR
+data/rome_night_test/P04/IMG_9115_t020.02s.jpg,P04,P02,0,0.4244,0.0,P02:0.42|P04:0.42|P07:0.42,Aooa | BAR
+data/rome_night_test/P04/IMG_9115_t020.52s.jpg,P04,P02,0,1.1869,0.0,P02:1.19|P04:1.19|P07:1.19,(ooo | BAR | noma
+data/rome_night_test/P04/IMG_9116.jpg,P04,P02,0,1.5368,0.0,P02:1.54|P04:1.54|P07:1.54,KPreyyte | C | [5e2r | 727 | BAR | Curs | @noco | Rovs | CRcsvn
+data/rome_night_test/P04/IMG_9117.jpg,P04,P02,0,0.9368,0.0,P02:0.94|P04:0.94|P07:0.94,TE | {E8 | T | Lle | 1 | BARR | CARE | QLOco | RoMa | Prexute | caci
+data/rome_night_test/P06/IMG_9120.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,I4 | A1y
+data/rome_night_test/P06/IMG_9121_t000.00s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"Di | '1.700.7 | ciodd | iero | BASTELICA, | 116"
+data/rome_night_test/P06/IMG_9121_t000.50s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"Di | 16 | 1.700.700 | Dioom | IeRo | Bastelica,"
+data/rome_night_test/P06/IMG_9121_t001.00s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"u | 7o Di | 116 | ' U0.700 | Daoo | Bastelica,"
+data/rome_night_test/P06/IMG_9121_t001.50s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"m | Di | 116 | 21o | basTElica,"
+data/rome_night_test/P06/IMG_9121_t002.00s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,116 | ISTELIC
+data/rome_night_test/P06/IMG_9121_t002.50s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,2o
+data/rome_night_test/P06/IMG_9121_t003.00s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P06/IMG_9121_t003.51s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P06/IMG_9121_t004.01s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P06/IMG_9121_t004.51s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P06/IMG_9121_t005.01s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P06/IMG_9121_t005.51s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P06/IMG_9121_t006.01s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P06/IMG_9121_t006.51s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P06/IMG_9121_t007.01s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P06/IMG_9121_t007.51s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P06/IMG_9121_t008.01s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P06/IMG_9121_t008.51s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P06/IMG_9121_t009.01s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P06/IMG_9121_t009.52s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Gaei
+data/rome_night_test/P06/IMG_9121_t010.02s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,SAOr 8
+data/rome_night_test/P06/IMG_9121_t010.52s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"6 | 1 ' | "" | L | 1"
+data/rome_night_test/P06/IMG_9121_t011.02s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,7p | M | 1
+data/rome_night_test/P06/IMG_9121_t011.52s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,0 | Ge | [L
+data/rome_night_test/P06/IMG_9121_t012.02s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,M | QE | C
+data/rome_night_test/P06/IMG_9121_t012.52s.jpg,P06,P06,1,0.3113,0.3113,P06:0.31|P02:0.00|P03:0.00,@. | Able | Ci
+data/rome_night_test/P06/IMG_9121_t013.02s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,I | 0i | 1 | hwd | [sal
+data/rome_night_test/P06/IMG_9121_t013.52s.jpg,P06,P06,1,1.3521,0.0,P06:1.35|P11:1.35|P02:0.00,0Lg |  | Csa | QuViDi uT7a | Bp | {asa
+data/rome_night_test/P06/IMG_9121_t014.02s.jpg,P06,P06,1,0.2114,0.0,P06:0.21|P11:0.21|P02:0.00,5fasa | A CAsA | QUi VeDI TuTia | Gonou | pLE
+data/rome_night_test/P06/IMG_9121_t014.52s.jpg,P06,P06,1,0.2719,0.0,P06:0.27|P11:0.27|P02:0.00,Arasa | A CAsa | Qui VEDITUTTA | seonpe | DLle
+data/rome_night_test/P06/IMG_9121_t015.02s.jpg,P06,P06,1,0.2494,0.0,P06:0.25|P11:0.25|P02:0.00,ni | ACAsA | ulle | Qui Vedi TUTTA | 2 |  | Copos | ILE | [RacQ
+data/rome_night_test/P06/IMG_9121_t015.53s.jpg,P06,P06,1,0.4772,0.0,P06:0.48|P11:0.48|P02:0.00,ni | ELE | A CAsa | DILE | Qui VEdi TUTTA | Serie | le Coppei | [cece
+data/rome_night_test/P06/IMG_9121_t016.03s.jpg,P06,P06,1,0.6452,0.0,P06:0.65|P11:0.65|P02:0.00,E | 12s | MMaW | A Casa | DILLE | QuI Vedi TuTTA | Serie ^ | ELE Coppel | rasenI
+data/rome_night_test/P06/IMG_9121_t016.53s.jpg,P06,P06,1,0.4846,0.0,P06:0.48|P11:0.48|P02:0.00,0 | CasA | Ole | Qui Vedi TUTTA | Serie | leCoppe | Icain | 72ll
+data/rome_night_test/P06/IMG_9121_t017.03s.jpg,P06,P06,1,0.2218,0.0,P06:0.22|P11:0.22|P02:0.00,CAsSA | OLLE | QuI VEDI TuTTA | Aseaie ^ | Ele Coppei | [a 198i
+data/rome_night_test/P06/IMG_9121_t017.53s.jpg,P06,P06,1,0.388,0.0,P06:0.39|P11:0.39|P02:0.00,0 | Toson | sloyl | 9 | casa | DILE | QuI VeDI TuTTA | 1e Serie ^ | le copoer
+data/rome_night_test/P06/IMG_9121_t018.03s.jpg,P06,P06,1,0.3228,0.0,P06:0.32|P11:0.32|P02:0.00,@ora @i | s644l444 | a casA | OLLE | Qui VeDI TUTI | ASeriea | Ele€o;a
+data/rome_night_test/P06/IMG_9121_t018.53s.jpg,P06,P06,1,0.5088,0.0,P06:0.51|P11:0.51|P02:0.00,1 | prcecona | A cas | 2 | QuLedi | 5 | z=
+data/rome_night_test/P06/IMG_9121_t019.03s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,2 | Airese @i | ig | aululuyxx+
+data/rome_night_test/P06/IMG_9121_t019.53s.jpg,P06,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,acese ni | 7XYYX
+data/rome_night_test/P06/IMG_9121_t020.03s.jpg,P06,P06,1,0.2374,0.0,P06:0.24|P11:0.24|P02:0.00,Calilla urlill | 9 | Casa DI Gle
+data/rome_night_test/P06/IMG_9121_t020.53s.jpg,P06,P06,1,0.1436,0.0,P06:0.14|P11:0.14|P02:0.00,22ioa Fyilli | Acasa OL G46
+data/rome_night_test/P06/IMG_9121_t021.03s.jpg,P06,P06,1,0.3195,0.0,P06:0.32|P08:0.32|P02:0.00,"Fizza, Lci | acasaDII | e | 1"
+data/rome_night_test/P06/IMG_9121_t021.54s.jpg,P06,P06,1,1.1962,0.6871,P06:1.20|P08:0.51|P02:0.00,"Pizzu, fricti | CASAMLE | / Vkema"
+data/rome_night_test/P06/IMG_9121_t022.04s.jpg,P06,P06,1,1.8537,1.8537,P06:1.85|P02:0.00|P03:0.00,"fritti | Csuuf | 21zz0 ,"
+data/rome_night_test/P06/IMG_9121_t022.54s.jpg,P06,P06,1,2.8737,2.4464,P06:2.87|P08:0.43|P02:0.00,"Cso | 1 91 | 2izza, | fritti"
+data/rome_night_test/P06/IMG_9121_t023.04s.jpg,P06,P06,1,4.5442,2.4234,P06:4.54|P08:2.12|P02:0.00,"Ysmd | '1 | Pizza, | fritti"
+data/rome_night_test/P06/IMG_9121_t023.54s.jpg,P06,P06,1,2.613,0.496,P06:2.61|P08:2.12|P02:0.00,"Cga | Pizza, | fnitti"
+data/rome_night_test/P06/IMG_9121_t024.04s.jpg,P06,P06,1,2.5901,0.5076,P06:2.59|P08:2.08|P02:0.00,"[sIOI | C 11 | Pizza, | fricti"
+data/rome_night_test/P06/IMG_9122.jpg,P06,P06,1,4.8637,2.5555,P06:4.86|P07:2.31|P08:2.14,"CHSA @! | He | (enu Picza | (enu Pasto | Degustazione | Supplì | Bruschetta | Fritto Misto | Tris Bruschetbine | (Pomodoro Pachino, Oho Evo | Sule) | (Supph Croccholta , | echune | Caroto Iricte) | (6uaus  | Ovona, Bntru, | Kutsh | Sshunwiu | 1 | Pizza | a scelta | Prumo | scehta | Polpette di bollito con crema al Purmngnno | 7r | Acqua | Acqua | 2 Mezne Povzoni d1 Pasta | Bu|l1 Eru | (6 | Pizzn | Calice di Vino , | Birra piecol alla Spina | Bibita | Aequa | 23,00 | 19,00 | € 16,00 | Festivi | Sabato | Domeniea | Uscluso | Pizza, | fritti | (okenu"
+data/rome_night_test/P08/IMG_9123.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"ISAu | quo | 292 | 9hojh , | (P1zA | MyVy | Unky | Hzaatiguo | 9u9toida; | Rinure | C750 | G | Zac | 1/ | di | 1 | Zeletti | 22Z)) | IABACCHI | JQI | GQuG | [A@N@ | Q | Eoun | RiCARICHE T | TELEFONICHE | RICARICHE | POSTEPA | Self | Service | Suhpd , | Puat ~ | K@ks | Pouoapposjo | Joipesce | |Mwmejniec | {Whatsapp  | 3522442459 "
+data/rome_night_test/P08/IMG_9124.jpg,P08,P08,1,0.8627,0.8627,P08:0.86|P02:0.00|P03:0.00,"41 | BOLC | AuTo | 292 | o d) | Qioco | P | Vy | Vy | 922hatiqio | 21220T08Da | Pollompposjo | Munopec) | fnine | Pilicoho | IG | (10,00 | C1o,00) | Vou | C75,00 | Bao | 4/e, | de | Ziletti | P1ZG) | Isall | IABACCHI | VLGR | BQLAG | aanalbt | PAGAMN@ | En | RICARICHE [ | TELEFONICHE S | RICARICHE | POSTEPAY | Self | Service | Sumul  | 'Gavale~ | K@ks | Jokatce | Cromozioni | nusi"
+data/rome_night_test/P08/IMG_9125_t000.00s.jpg,P08,P15,0,4.1121,2.8786,P15:4.11|P06:1.23|P08:1.23,lic | dl | TAVOLA CALDA | POMODORI CONEISO | LASHGNA ALfOO | PASTA ESPBESSI] sznne | SUPPU SPEGTII: | Area | SW | 2 | Sao | PiZA | Zuott | 8oks | CATZoxu FRIM | Su
+data/rome_night_test/P08/IMG_9125_t000.50s.jpg,P08,P15,0,1.9728,1.7653,P15:1.97|P06:0.21|P08:0.21,lil | di | TAVOLA CALDA | POMODORI Con6So | LASAGNA AÚFOD | PASTA ESPRESSI] snnnz | SUPPL SPECIIIJ | Area | akA | gccalà | PiZAL | Zuottt | Roks | CALZONI FRIM]
+data/rome_night_test/P08/IMG_9125_t001.00s.jpg,P08,P15,0,1.3385,1.0526,P15:1.34|P06:0.29|P08:0.29,b | e | Jio | si | TAVOLA cALDD | POMODORI CO1ESO | LASAGNA ALD | PASTA ESPRiss]) = | S | SUPPU SpiciI@ | AREA | 5 | PiZAL | Zdetti | Roks | CALZONI ERIM
+data/rome_night_test/P08/IMG_9125_t001.50s.jpg,P08,P15,0,1.9149,1.5085,P15:1.91|P06:0.41|P08:0.41,bs |  ; | lic | ii | TAVOLA cALLA | POMODORI COMISO | LASAGNA AL TD | PASIA ESPRSS] | SUPPL SPEcIID | cqvzowrRii | cenid | PizZAL | Zdetti | Boks
+data/rome_night_test/P08/IMG_9125_t002.00s.jpg,P08,P15,0,1.1499,0.8851,P15:1.15|P06:0.26|P08:0.26,bs | (< | TÁVOLACAL | POMODORI COE | LASAGNA-AL EO | BASIA ESPRESS | SuPPul SPEq | CALZOKI FRI | 7 | Zie | PiZa | 7decti | Goks
+data/rome_night_test/P08/IMG_9125_t002.50s.jpg,P08,P15,0,1.9935,1.5767,P15:1.99|P06:0.42|P08:0.42,6as | 1 | TAVOLAG | POMODORICO | LASAGNATAL  | PASTAESPE | SUPPLI SP | CALZONI | 72e ( | lie | PizZA | Zietti | Boks
+data/rome_night_test/P08/IMG_9125_t003.01s.jpg,P08,P15,0,2.7431,2.0076,P15:2.74|P06:0.74|P08:0.74,1 | TAVOLA | POHODOR | LASAGI | PASTA | SUPF | CAL | LZicr | d | Pizza | Za | Roks
+data/rome_night_test/P08/IMG_9125_t003.51s.jpg,P08,P06,0,1.1824,0.0,P06:1.18|P08:1.18|P02:0.00,ig | AB | TAVC | ROM | LAs | 482' | Pizza | 70 | Boks
+data/rome_night_test/P08/IMG_9125_t004.01s.jpg,P08,P06,0,1.1048,0.0,P06:1.10|P08:1.10|P02:0.00,6r | Ligl | Zierti | 8 | PIZZA | r- `2g8s | pizza | Boks | Y
+data/rome_night_test/P08/IMG_9125_t004.51s.jpg,P08,P06,0,1.2579,0.0,P06:1.26|P08:1.26|P02:0.00,Pizza | 7a | PIZZA | Vugku | [cuo | Posto | Zi9ks | oks
+data/rome_night_test/P08/IMG_9125_t005.01s.jpg,P08,P06,0,0.419,0.0,P06:0.42|P08:0.42|P02:0.00,Pi22hl i9af | 7 | AIzZA | Vuglut | {guo | TondA | JuOMOSTO | DPESC? | 105O | Wnats p? | 3522448459 | Boks
+data/rome_night_test/P08/IMG_9125_t005.51s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,2i22a | 2igs | Rl2zA | Mvol | [Voht | IS | AAAGvo | AA Jonda | PAS | quoMosIO | DiPESCI | G50 | WhatsapP | 1522448459 | Koks
+data/rome_night_test/P08/IMG_9125_t006.01s.jpg,P08,P06,0,0.8658,0.0,P06:0.87|P08:0.87|P02:0.00,2122Á | Zigat | 1 | PIzZA | MVOL | 08Qr | Iusz | [SIT | IGo | P4SIL | AJondA | QuonosO | SUPI | DifeSCf | CN | WnatsApp | 352una85488 | Koks
+data/rome_night_test/P08/IMG_9127_t000.00s.jpg,P08,P06,0,0.2302,0.0,P06:0.23|P08:0.23|P02:0.00,"4 | 0 :  - | 1,56 | ( ;1 h2 | Ah8de | quudk | vurel | 'Minara | PizZa"
+data/rome_night_test/P08/IMG_9127_t000.50s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"'Ra | 1,50 | a1l Ke | Ahete; | Bzza | ~u"
+data/rome_night_test/P08/IMG_9127_t001.00s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"7 | 1,5 | pB8d2 | BzZA | Bok"
+data/rome_night_test/P08/IMG_9127_t001.50s.jpg,P08,P06,0,0.6445,0.0,P06:0.64|P08:0.64|P02:0.00,12 | PizZa | 8oks
+data/rome_night_test/P08/IMG_9127_t002.00s.jpg,P08,P06,0,0.8796,0.0,P06:0.88|P08:0.88|P02:0.00,49k | Pizza | Yoks
+data/rome_night_test/P08/IMG_9127_t002.51s.jpg,P08,P06,0,1.2932,0.0,P06:1.29|P08:1.29|P02:0.00,49k1 | PZZA | Boks
+data/rome_night_test/P08/IMG_9127_t003.01s.jpg,P08,P06,0,1.5157,0.0,P06:1.52|P08:1.52|P02:0.00,Au9kc | Pizza | Boks
+data/rome_night_test/P08/IMG_9127_t003.51s.jpg,P08,P06,0,0.8199,0.0,P06:0.82|P08:0.82|P02:0.00,49kl | Pzza | 8@ks
+data/rome_night_test/P08/IMG_9127_t004.01s.jpg,P08,P06,0,0.7419,0.0,P06:0.74|P08:0.74|P15:0.25,TvoLA Cain | pizza | JcTVoP | Wes | Ei | ~lughs | EzZA | Boks | TI
+data/rome_night_test/P08/IMG_9127_t004.51s.jpg,P08,P06,0,1.0276,0.0,P06:1.03|P08:1.03|P15:0.60,IAVOla Calda | PIZZA | Lasagka | foll | Jicalop | Fnsta espaiss | Suppli Specin | Calzoki {rit | EM | ~au9ks | EzZA | Boks | Vaca | 760LY
+data/rome_night_test/P08/IMG_9127_t005.01s.jpg,P08,P15,0,1.1055,0.0178,P15:1.11|P06:1.09|P08:1.09,TAvOLA | [PIZZA | Pomodon | USAGKA | aidop | Fasta eSp | SuPPII SF | ~Calzoki | EN | Augac | EzzA | Koks | Uacg | 76uL5
+data/rome_night_test/P08/IMG_9127_t005.51s.jpg,P08,P06,0,2.1345,0.0,P06:2.13|P08:2.13|P02:0.00,IAvC | PIZZA | 'Gn1o | Naner | Hegac | rizza | 14816 | Koks | 760Ly
+data/rome_night_test/P08/IMG_9127_t006.01s.jpg,P08,P06,0,1.9003,0.0,P06:1.90|P08:1.90|P02:0.00,PIZZA | Jn | 02oo | Zegcs | Pizza | HgSCCA | Boks | Meg
+data/rome_night_test/P08/IMG_9127_t006.51s.jpg,P08,P06,0,1.3581,0.0,P06:1.36|P08:1.36|P02:0.00,PIZZA | JnngR | Zegkc | Eizza | HBACCHI | Roks
+data/rome_night_test/P08/IMG_9127_t007.01s.jpg,P08,P06,0,1.9493,0.0,P06:1.95|P08:1.95|P02:0.00,PIZZA | WoT | Jinlr | GD2 | Vavy | Zeghc | Pizza | TABACCHI | Koks
+data/rome_night_test/P08/IMG_9127_t007.52s.jpg,P08,P06,0,1.8839,0.0,P06:1.88|P08:1.88|P02:0.00,Zza | Zigk | IZZA | Jin | GaD2 | Vavce | TABACCHII | Koks
+data/rome_night_test/P08/IMG_9127_t008.02s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,TABACCHI | 2a Ziga | Svtpt | lotrn | {<o | Dinlt | Gnl | VAce | Koks
+data/rome_night_test/P08/IMG_9127_t008.52s.jpg,P08,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,IBACCHI | Ziga | [OT? | Jinl | oKD%6 | Uanoe | Boks
+data/rome_night_test/P08/IMG_9127_t009.02s.jpg,P08,P06,0,0.7087,0.0,P06:0.71|P08:0.71|P14:0.24,ACCHI | 2iou | Pizzi | Jin | Gan | Vavda | BowsS
+data/rome_night_test/P10/IMG_9132.jpg,P10,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,JPeR | IIbi | € | 1 | ABBIGLIAMENTO | | BORSE  | 'calzature| | JriPaRaZIoNE  | BoRse | Creazione | | 'Calzature - | [ALZOLERIA: | Pb8I4I; | accessorie | Byusstey | PANERYNO | AZHoLAie] | 14i ! | TA | ALIN | Joowme
+data/rome_night_test/P13/IMG_9133_t000.00s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t000.50s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t001.00s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t001.50s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t002.00s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t002.51s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t003.01s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t003.51s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t004.01s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t004.51s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t005.01s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t005.51s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t006.01s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t006.51s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t007.01s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t007.52s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t008.02s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,'TIVI | -n /
+data/rome_night_test/P13/IMG_9133_t008.52s.jpg,P13,P13,1,0.4749,0.4749,P13:0.47|P02:0.00|P03:0.00,UBERTINH !
+data/rome_night_test/P13/IMG_9133_t009.02s.jpg,P13,P13,1,1.6735,1.6735,P13:1.67|P02:0.00|P03:0.00,UBERTINL
+data/rome_night_test/P13/IMG_9133_t009.52s.jpg,P13,P13,1,0.757,0.757,P13:0.76|P02:0.00|P03:0.00," | 239 | UBERTENI ,"
+data/rome_night_test/P13/IMG_9133_t010.02s.jpg,P13,P13,1,1.9625,1.9625,P13:1.96|P02:0.00|P03:0.00,Us | Oua | UBERTINI _ | DFa ;
+data/rome_night_test/P13/IMG_9133_t010.52s.jpg,P13,P13,1,2.7718,2.7718,P13:2.77|P02:0.00|P03:0.00,Cns | a | UBERTINI | TlGLI
+data/rome_night_test/P13/IMG_9133_t011.02s.jpg,P13,P13,1,2.6219,2.6219,P13:2.62|P02:0.00|P03:0.00,0l | 42a | UBERTINI | EGLIA
+data/rome_night_test/P13/IMG_9133_t011.52s.jpg,P13,P13,1,3.3949,3.3949,P13:3.39|P02:0.00|P03:0.00,Auole: | 772d | 8575cH | UBERTINI | DEGLI A
+data/rome_night_test/P13/IMG_9133_t012.02s.jpg,P13,P13,1,4.9137,4.9137,P13:4.91|P02:0.00|P03:0.00,0 | Ceo | 0555204 | UBERTINI | DEGLI
+data/rome_night_test/P13/IMG_9133_t012.53s.jpg,P13,P13,1,2.7779,2.7779,P13:2.78|P02:0.00|P03:0.00,on | DEGLL | UBERTINI | 555390
+data/rome_night_test/P13/IMG_9133_t013.03s.jpg,P13,P13,1,4.8203,4.8203,P13:4.82|P02:0.00|P03:0.00,n | 359954m | UBERTINI | DEGLI
+data/rome_night_test/P13/IMG_9133_t013.53s.jpg,P13,P13,1,2.9535,2.9535,P13:2.95|P02:0.00|P03:0.00,Y | DEGLI | UBERTINT | da | 658221=
+data/rome_night_test/P13/IMG_9133_t014.03s.jpg,P13,P13,1,2.7679,2.7679,P13:2.77|P02:0.00|P03:0.00,C | 95620 | UBEE | | DEGLI
+data/rome_night_test/P13/IMG_9133_t014.53s.jpg,P13,P13,1,1.9489,1.9489,P13:1.95|P02:0.00|P03:0.00,3552  | DEGLI | 7jFRi4
+data/rome_night_test/P13/IMG_9133_t015.03s.jpg,P13,P13,1,1.782,1.782,P13:1.78|P02:0.00|P03:0.00,OSTERIA
+data/rome_night_test/P13/IMG_9133_t015.53s.jpg,P13,P13,1,1.6475,1.6475,P13:1.65|P02:0.00|P03:0.00,OSTERIA
+data/rome_night_test/P13/IMG_9133_t016.03s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1 | 1600 | OSTE
+data/rome_night_test/P13/IMG_9133_t016.53s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P13/IMG_9133_t017.03s.jpg,P13,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,4a
+data/rome_night_test/P13/IMG_9134.jpg,P13,P13,1,3.3229,2.1466,P13:3.32|P07:1.18|P02:0.00,"enù Pranzo | Primo | Secondo | Contorno | 1/4 | 0 Biancol Rosso | + | Acqua Minerale | Prezzo Fisso | MENU | Primi eSecondr | | porlar vvia | é' | 120 | 18 | 'Iuaeal Dinvfy | ZAR | E | S5 | OSTERIA | DEGL | URTRTN | PRANZO  | FESTIVT | SABATO-DOMENICAE | BACOY | 18,00"
+data/rome_night_test/P14/IMG_9135.jpg,P14,P14,1,0.6232,0.6232,P14:0.62|P02:0.00|P03:0.00,COOKHOI | Coffè | Dolcezze ddl 1963 | PSXÈ BQwLS | BEapusne | Co | 62 | APERItI | Binanube | Allu | AEIE | sT | SPauz | Cal | HRSbIF
+data/rome_night_test/P14/IMG_9136.jpg,P14,P14,1,1.7298,1.7298,P14:1.73|P02:0.00|P03:0.00,Polidori Caffe | ALIFORNIA CCUK+ | Dolcezze du 1963 | YURGERS BURPITOS | POKI | ER | Usinel | ^qERITIVI | Oco | ondina | ONLING | N39LJIM
+data/rome_night_test/P15/IMG_9137.jpg,P15,P15,1,7.6201,7.6201,P15:7.62|P02:0.00|P03:0.00,PINSA | & FlINTA> | R | 2 | OCRJ | FRIGGITORIA | TAVOLA | [DA | MEDIAZIONE / | 3A | SALLILASA | 1 | 1 | (lia) |  | 1LTINTICLLA | 7nn | PINsa | 77i 774i74 [ula | 717o n 7i | 71anoinn | 1 | S SUTWIA ( | 1 | 1 | 1 | HAMM | 1 | 1 |  | Fu | Tirure | amionIC | Aoi a | ('um ( (D €o | J(np[ | 1 | 1 | 1 | HX
+data/rome_night_test/P17/IMG_9105.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,E | boKelltnn | Prs | P | $ | LDZ 162RR | FW 085H0 | 0Z.627H5 | ov | A
+data/rome_night_test/P17/IMG_9106.jpg,P17,P17,1,0.1718,0.1718,P17:0.17|P02:0.00|P03:0.00,ANEZM  | BonElinn | Ppe | P | DsZ861S | VDZ | 822s | F1085H2 | F | 1 | 62RR
+data/rome_night_test/P17/IMG_9107_t000.00s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P17/IMG_9107_t000.50s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P17/IMG_9107_t001.00s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P17/IMG_9107_t001.50s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P17/IMG_9107_t002.00s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,""" . , | ill/"
+data/rome_night_test/P17/IMG_9107_t002.51s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,""". '  | Zllhl"
+data/rome_night_test/P17/IMG_9107_t003.01s.jpg,P17,P17,1,0.2973,0.2973,P17:0.30|P02:0.00|P03:0.00,BONELLINo | al
+data/rome_night_test/P17/IMG_9107_t003.51s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,21 | Llluln
+data/rome_night_test/P17/IMG_9107_t004.01s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,BONEL | Qlin_
+data/rome_night_test/P17/IMG_9107_t004.51s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,0 | PrlIn_
+data/rome_night_test/P17/IMG_9107_t005.01s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,halin
+data/rome_night_test/P17/IMG_9107_t005.51s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,WFUNn_
+data/rome_night_test/P17/IMG_9107_t006.01s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Qnnelii 
+data/rome_night_test/P17/IMG_9107_t006.51s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,OnnFILINO
+data/rome_night_test/P17/IMG_9107_t007.01s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,doneilino
+data/rome_night_test/P17/IMG_9107_t007.52s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,INM | Daneil
+data/rome_night_test/P17/IMG_9107_t008.02s.jpg,P17,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,7l | DONeIL
+data/rome_night_test/P18/IMG_9098.jpg,P18,P18,1,3.1285,1.9004,P18:3.13|P02:1.23|P04:1.23,GELATERIA PASTICCERIA CAFrET | JJi | CannoloSiciliáne | Bc | laggl
+data/rome_night_test/P18/IMG_9099.jpg,P18,P18,1,2.3516,1.5879,P18:2.35|P02:0.76|P04:0.76,GELATERIA PASTICCERIA CaFFET | Ji | M Canolo Sicillane | 'laagl
+data/rome_night_test/P18/IMG_9104_t000.00s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P18/IMG_9104_t000.50s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,
+data/rome_night_test/P18/IMG_9104_t001.00s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,'
+data/rome_night_test/P18/IMG_9104_t001.50s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,1 | 9
+data/rome_night_test/P18/IMG_9104_t002.00s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,0 | 1
+data/rome_night_test/P18/IMG_9104_t002.50s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,CaFf | ylA | huui]
+data/rome_night_test/P18/IMG_9104_t003.01s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Caf | 757o | zEZRZAC | 57
+data/rome_night_test/P18/IMG_9104_t003.51s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,car | 7ano | VasIECERA | Za
+data/rome_night_test/P18/IMG_9104_t004.01s.jpg,P18,P18,1,0.432,0.432,P18:0.43|P02:0.00|P03:0.00,CaI | sieiliano | suCCERIA | Zitl
+data/rome_night_test/P18/IMG_9104_t004.51s.jpg,P18,P18,1,2.1629,2.1629,P18:2.16|P02:0.00|P03:0.00,CAFF | Siciliano | PSICCERIA | Szuaa
+data/rome_night_test/P18/IMG_9104_t005.01s.jpg,P18,P18,1,1.6838,1.6838,P18:1.68|P02:0.00|P03:0.00,n | CAFFE | 55 | PASIIGCERIA | sicilisag | ol2 | eA | Cal
+data/rome_night_test/P18/IMG_9104_t005.51s.jpg,P18,P18,1,2.3563,2.3031,P18:2.36|P02:0.05|P04:0.05,CAFF | sicilisnc | PASTICCERIA | ol2 | CEaTEria_ | CaNA
+data/rome_night_test/P18/IMG_9104_t006.01s.jpg,P18,P18,1,2.8372,2.7614,P18:2.84|P02:0.08|P04:0.08,CP | Si2iiisan | PASTICCERIA | Gasle | LATERA | f L8
+data/rome_night_test/P18/IMG_9104_t006.51s.jpg,P18,P18,1,2.7511,2.7511,P18:2.75|P02:0.00|P03:0.00,6 | fl | PASTICCERIA | Sieini <a | nasl9 | ~ZATERIA | 5ai
+data/rome_night_test/P18/IMG_9104_t007.01s.jpg,P18,P13,0,1.5058,0.9073,P13:1.51|P18:0.60|P02:0.00,MA | PASTICCERL | Sfei | Gasie | ~TERIA | Ca
+data/rome_night_test/P18/IMG_9104_t007.51s.jpg,P18,P02,0,0.5031,0.0,P02:0.50|P04:0.50|P18:0.50,9 | 7 | DanZa | PASTIC  | 510 | SELATERIA | 115a
+data/rome_night_test/P18/IMG_9104_t008.02s.jpg,P18,P02,0,1.3661,0.0,P02:1.37|P04:1.37|P18:1.37,0= | PA? | GELATERIA | f1Can
+data/rome_night_test/P18/IMG_9104_t008.52s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"ATERI "" | Cen | GEi"
+data/rome_night_test/P18/IMG_9104_t009.02s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,GL | G
+data/rome_night_test/P18/IMG_9104_t009.52s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Wiizl
+data/rome_night_test/P18/IMG_9104_t010.02s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"ETENE | 'alest"" | Viag"
+data/rome_night_test/P18/IMG_9104_t010.52s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,WICainr ' | 'al | tva | 'cggi | 11o | f1229
+data/rome_night_test/P18/IMG_9104_t011.02s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,MEPN ' | estra | Viagai | Sria | PASSSss | (122s
+data/rome_night_test/P18/IMG_9104_t011.52s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Yuwhn | 2stva | iag | uasna | RassKSSE | Ces | (sae
+data/rome_night_test/P18/IMG_9104_t012.02s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,C | Kuhy | 99 | FaLsA | Nissssuae>
+data/rome_night_test/P18/IMG_9104_t012.52s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,sstvd | V | age` | s5yily | Nissssssase
+data/rome_night_test/P18/IMG_9104_t013.03s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,leste | JGENZIA | ia0o | 1e 00 | Gagyii | NisssYMEs  | Vrg
+data/rome_night_test/P18/IMG_9104_t013.53s.jpg,P18,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,alesha | Gagya | Jens
+data/rome_night_test/P19/IMG_9100.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"b | 6 | Pen | pvsetta | 2 | XM | Ji PJU' | A | pelee | | M | CITERJRIG | {r2go"" | ei | DbE | Khbite| | 8 | JJCOMPPLETT | AM | [3GRon | SThm' | Bukesc | OaNoxxF"
+data/rome_night_test/P19/IMG_9101.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"ab | [Mus] | pen | vsett | JPJÌ | 44 | oolee|} | M | I0 | CRIERHF | IaZTa | 2o | Dbe | 8,u79 | co | jdnuJEn | (MEgp@r | 'o | DA / | 4l | 338  | Haier | STnu | BYREsa | AHsht F | COMPRO | APPARTAME' | PRIVATAM' | RISTF | ANCHEL | RAns: | Pignu | [aIsLoT | Angelo | SGOMBEN; | 5601816"
+data/rome_night_test/P19/IMG_9102_t000.00s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,Ok | 01  | V | 9o | C
+data/rome_night_test/P19/IMG_9102_t000.50s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,C
+data/rome_night_test/P19/IMG_9102_t001.00s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,an > leanv | C
+data/rome_night_test/P19/IMG_9102_t001.50s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,R | Ceniren | rpoo | C
+data/rome_night_test/P19/IMG_9102_t002.00s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,JtRe | e | TronoM' | C | CoWplen
+data/rome_night_test/P19/IMG_9102_t002.51s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,2 | @ro | ~Jiaroa | W: | 'e | 3EP} | 4502 @uPeer | Aun | PRoNDMIA | 5 | C
+data/rome_night_test/P19/IMG_9102_t003.01s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,2e | P | SRONDMIA | o | C
+data/rome_night_test/P19/IMG_9102_t003.51s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"28e |   | SERV,=0 | DERJRG | 33127at3h5i7ay~I3RE per | OfF | Cef | 265=5 | DPDE | G570 | SKONDMIA | oong | C | Óorsell  | tcorsella"
+data/rome_night_test/P19/IMG_9102_t004.01s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,torselli | AeAOEG | il SE Fvze _rEnu | @RG11Z47 3 0 | 2 | UEETIRS | SERE  | Fgeiico | R? | SONOMIA | aong | C_ | 05( ( | EJcKD
+data/rome_night_test/P19/IMG_9102_t004.51s.jpg,P19,P07,0,0.2141,0.0,P07:0.21|P12:0.21|P19:0.21,Le @PnsFan | il | SEivIACaTee | @RGARIEZAAa35 | WEETJRG | ojafi | PFK | STRONDMIA | oono | C | On5e ( | torselli | CERE FREDE | Ceciefs
+data/rome_night_test/P19/IMG_9102_t005.01s.jpg,P19,P19,1,0.2141,0.2141,P19:0.21|P02:0.00|P03:0.00,Orsoll; | JFFRE Qr | R726 CKTERJRS | KiTZZAZonE | TJRC | E | r | Or | C | TRONDMID | 7507s | G | Óorsetí | Pe> | FKEDDE
+data/rome_night_test/P19/IMG_9102_t005.51s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"21 | Zoseud  | 6, | orselli | di PJU | 10 CATERJRG | CuA | SAZJORE | DE | SONOMIA | s | C | }M0 | A | per | ca"
+data/rome_night_test/P19/IMG_9102_t006.01s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,21 | elll | Oselli | 4v' | RG | Kla | 2r | SANOMIA | 77507s | COCEaL | }NA
+data/rome_night_test/P19/IMG_9102_t006.51s.jpg,P19,P19,1,0.6687,0.6687,P19:0.67|P02:0.00|P03:0.00,21 | @rsetti | bK#m | 45{ | TOxly | ew | Kuy | 706 | CoE
+data/rome_night_test/P19/IMG_9102_t007.01s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,21 | 7ovselli | Sah  | sRuRTO | COEE | YAia | DRTE | pRxLEII
+data/rome_night_test/P19/IMG_9102_t007.52s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,pake ` | Srmar6 | @PRTE | [PERSOPA | CoEsa2 | Qorsellti_ | l 2 | UEEIIE
+data/rome_night_test/P19/IMG_9102_t008.02s.jpg,P19,P07,0,1.2473,1.2473,P07:1.25|P02:0.00|P03:0.00,orselli | LaAANE | polce | IsriaTo | T@MTE | TE | PERSORRLIS | So5sel
+data/rome_night_test/P19/IMG_9102_t008.52s.jpg,P19,P19,1,0.8488,0.8488,P19:0.85|P02:0.00|P03:0.00,^rsetti | rUS | porer | n | IsaJiTG | 9CseI
+data/rome_night_test/P19/IMG_9102_t009.02s.jpg,P19,P07,0,0.6057,0.6057,P07:0.61|P02:0.00|P03:0.00,/';otti | DOLCE | PSeI | sRLaTO
+data/rome_night_test/P19/IMG_9102_t009.52s.jpg,P19,P07,0,0.3887,0.3887,P07:0.39|P02:0.00|P03:0.00,~setti |  | Qcselli | 707 | DQLCE | (onuge | RInED | PC | sazKTO
+data/rome_night_test/P19/IMG_9102_t010.02s.jpg,P19,P07,0,0.8184,0.8184,P07:0.82|P02:0.00|P03:0.00,setti | pero | 5 | 21 | 0'w | pOLCE | RINFP | BAa1l | SHJTO
+data/rome_night_test/P19/IMG_9102_t010.52s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"SETIL | per | PNPPE | 5s | 2/"" | oorselli | 62 | T0"
+data/rome_night_test/P19/IMG_9102_t011.02s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"RINEPE | Seti | per@ | 219 | 10/ / / | ""sehl | BAAn | poLCP | SkLaT"
+data/rome_night_test/P19/IMG_9102_t011.52s.jpg,P19,P07,0,0.4797,0.4797,P07:0.48|P02:0.00|P03:0.00,RINFRE < |  | SETIl | CE | 21' | wsellis | IBA | sRa | per | DOLC
+data/rome_night_test/P19/IMG_9102_t012.02s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"RINFRES | 21"" | Wellds | F | Pol | SaL} | Setn | C; | er"
+data/rome_night_test/P19/IMG_9102_t012.53s.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,"RIT ' | Sal2 | CFF , | ESetII | setlz"
+data/rome_night_test/P19/IMG_9102_t013.03s.jpg,P19,P19,1,0.4283,0.4283,P19:0.43|P02:0.00|P03:0.00,0 | tti | @ | per | CORSETTI | ZORAOF
+data/rome_night_test/P19/IMG_9102_t013.53s.jpg,P19,P19,1,0.5509,0.5509,P19:0.55|P02:0.00|P03:0.00,C | '2 1 | /7 |  | TCR; | per | CorseTTI
+data/rome_night_test/P19/IMG_9102_t014.03s.jpg,P19,P19,1,0.3252,0.3252,P19:0.33|P02:0.00|P03:0.00,I<r | @6r | er | CORSETI | 030/ .
+data/rome_night_test/P19/IMG_9103.jpg,P19,nessuna,0,0.0,0.0,P02:0.00|P03:0.00|P04:0.00,[2/9 | 8u | Jn4 | Ml | '2€ | LiboF  TOR | 924) | RINFRESCHU | CERIMONIE | Per | GoeSTTI | éovsettie | 40sRoly | 7e1i) | tonsolll € | {
