@@ -136,6 +136,40 @@ Su 4 errori dello split condition, 3 hanno un margine top1–top2 di circa 0.01:
 che il margine possa servire come segnale di incertezza per la fusione adattiva.
 Dettaglio per immagine in `results/`.
 
+## Demo video con riquadri (`demo_live.py`)
+
+```bash
+python demo_live.py --video data/rome/night1_2026-12-04_raw/IMG_9130.MOV   # sera: Pane & Vino, Garden Bar
+python demo_live.py --video data/rome/day1_2026-12-02_raw/IMG_9041.MOV     # giorno: 3 negozi in panoramica
+python demo_live.py --video ... --render-only    # rifà solo la grafica dall'analisi in cache
+```
+
+Un fotogramma ogni 0,5 s passa per la pipeline del progetto (CLIP centered su foto + frame di giorno,
+OCR, SIFT + RANSAC, fusione alpha = 0,1). Un locale riceve un riquadro solo con una prova
+**localizzata**: insegna letta in modo univoco (confidenza OCR ≥ 0,3) oppure ≥ 20 inlier RANSAC che
+cadono sulla zona dell'insegna nella foto di riferimento. Tracking: il riquadro compare dopo 2
+conferme su 3 campioni, si muove in modo fluido e svanisce quando il locale esce. Le insegne lette
+che non sono nel database vengono mostrate come "Non in database". Analisi offline (~1 minuto per
+20 s di video sul Mac); se il video è di giorno, i suoi frame vengono tolti dal database.
+Output: `results/demo_live_<video>.mp4` (H.264). `demo_video.py` resta la versione precedente.
+
+## Demo avanzata (notebook 03)
+
+`03_geovision_explorer_advanced_demo.ipynb` porta la fusione adattiva del notebook 02 su **video grezzi**:
+CLIP + DINOv2 + EasyOCR + SIFT/RANSAC → fusione adattiva → media temporale (N = 5) → rifiuto dei locali
+sconosciuti → predizione, confidenza, indizi e video annotato. Nessun ground truth durante l'inferenza;
+fusione e soglia open-set addestrate/calibrate solo sul giorno. Dettagli, risultati e stato in
+[ADVANCED_DEMO.md](ADVANCED_DEMO.md).
+
+```bash
+python3 -m pip install -r requirements_advanced.txt
+python3 run_advanced_demo.py --video data/rome/night1_2026-12-04_raw/IMG_9115.MOV
+```
+
+Codice: `geovision_engine.py` (motore), `geovision_experiments.py` (addestramento e valutazione),
+`geovision_render.py` (video), `run_advanced_demo.py`, `webcam_demo.py`. Uscite in `results/advanced_demo/`
+(non versionata: i modelli si ricostruiscono da soli in circa 1 minuto se mancano).
+
 ## Struttura
 
 ```
