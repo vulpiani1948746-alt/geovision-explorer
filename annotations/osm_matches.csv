@@ -1,0 +1,31 @@
+poi_id,our_name,on_osm,osm_name,osm_type,note
+P01,Calzedonia,yes,Calzedonia,clothes,
+P02,Bar Gelateria,no,,,nome generico: impossibile distinguerlo da altri bar
+P03,Kebabone,yes,Kebabbone,restaurant,grafia diversa su OSM
+P04,Pezzotti (Bar Gelateria),no,,,
+P06,A Casa di Ale,no,,,
+P07,Il Fagottino,no,,,
+P08,Pizza Light,no,,,
+P09,Onoranze Funebri Fabozzi,no,,,
+P10,Pane & Vino Alimentari,yes,Pane & Vini Prodotti Sardi,convenience,
+P11,Professione Casa,no,,,
+P12,Garden Bar,yes,Garden Bar,cafe,
+P13,Osteria degli Ubertini,yes,Osteria degli Ubertini,restaurant,
+P14,California Cookhouse,no,,,
+P15,Pinsa & Fantasia,no,,,
+P16,Bar Roxy,yes,Roxy Bar,cafe,parole in ordine diverso
+P17,Bonellino,no,,,
+P18,Il Cannolo Siciliano,yes,Il Cannolo Siciliano,cafe,
+P19,Corsetti Gastronomia,yes,Corsetti,cafe,
+P20,Caffè Noir,yes,Caffè noir,cafe,
+P21,Libreria Universitaria,no,,,
+P22,Tabacchi / Bar / Caffetteria,no,,,insegna generica; ragione sociale On The Road Immobiliare
+P23,Primi della Classe,no,,,
+P26,Pioda Imaging,yes,Pioda Factory,copyshop,c'è anche Centro Copie Maxi Pioda poco più avanti
+P27,Sushi House,yes,Sushi House Roma,restaurant,
+P28,Bar Pasticceria,no,,,nome generico
+P29,Pizza dai Cinque,yes,Pizza dai Cinque,restaurant,
+P30,Solo Pizza,yes,Solo pizza,restaurant,"vicino c'è anche ""Non Solo Pizza"": nomi quasi uguali"
+P31,Fabula Pâtisserie,no,,,
+P32,Todis,yes,Todis,supermarket,
+P33,Mister.C Caffetteria Gelateria,yes,Mister C.,cafe,
