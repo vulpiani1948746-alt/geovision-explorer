@@ -162,8 +162,9 @@ Caso casuale: 1/11 = 0.09. Per confronto, sulla sera della zona 1 CLIP ottiene 0
 Cosa si vede:
 - **Le etichette contavano molto**: la prima bozza dei segmenti includeva marciapiede e negozi vicini.
   Restringendo i segmenti ai fotogrammi in cui il locale si vede davvero il visivo passa da 0.375 a
-  0.545. Il segmento P21 (Libreria Universitaria) è stato escluso: nella stessa inquadratura c'è
-  un'insegna "Caffè" che potrebbe essere Caffè Noir (da verificare).
+  0.545. Il segmento P21 (Libreria Universitaria) è escluso: nella stessa inquadratura c'è l'insegna
+  "Caffè" del bar-tabacchi P22 (ragione sociale On The Road Immobiliare S.r.l.), quindi un locale
+  noto e uno sconosciuto insieme.
 - **Resta un calo di circa 18 punti rispetto alla zona 1**: video di sera molto più bui (luminosità
   media circa 45 su 255), inquadrature di sbieco camminando, saracinesche chiuse (Bar Pasticceria
   P28: 0/8, Solo Pizza P30: 0/7).
