@@ -136,6 +136,44 @@ Su 4 errori dello split condition, 3 hanno un margine top1–top2 di circa 0.01:
 che il margine possa servire come segnale di incertezza per la fusione adattiva.
 Dettaglio per immagine in `results/`.
 
+### Zona 2 (università) — test di generalizzazione su una strada nuova
+
+Metodo **congelato dalla zona 1** (nessun parametro scelto sulla zona 2): OpenCLIP "centered" + OCR,
+fusione fissa con alpha = 0.10. Database = foto + fotogrammi dei video di giorno (9 dic, 11 locali,
+203 immagini); test = fotogrammi dei video di sera (6 dic, 192 immagini di 9 locali) + 32 immagini di
+un locale assente (P21) e di cartelloni pubblicitari. Annotazioni: `annotations/rome_zone2.csv`
+(segmenti con t_start/t_end), nomi: `annotations/poi_names_zone2.csv`.
+
+```bash
+python prepare_zone2.py     # estrae i fotogrammi dai video 4K (circa 6 minuti)
+python evaluate_zone2.py    # risultati in results/zone2_eval.csv
+```
+
+| Metodo | Top-1 sera (zona 2) |
+|---|---|
+| Solo visivo (centered) | 0.375 |
+| Solo OCR | 0.120 (legge un nome nel 17% dei fotogrammi, giusto nel 72% di questi) |
+| Fusione fissa alpha = 0.10 | 0.365 |
+| Oracolo (visivo o OCR giusto) | 0.417 |
+| Voto di maggioranza per segmento | 5/12 |
+
+Caso casuale: 1/11 = 0.09. Per confronto, sulla sera della zona 1 CLIP ottiene 0.726.
+
+Perché il calo (osservato sui fotogrammi, non ancora misurato separatamente):
+- **Video di sera molto più bui** della zona 1 (luminosità media circa 45 su 255) e molte saracinesche
+  chiuse (es. Bar Pasticceria P28: 1/13).
+- **Inquadrature di passaggio**: video lunghi girati camminando, spesso di sbieco lungo il marciapiede;
+  di giorno le stesse vetrine sono riprese più di fronte.
+- **Etichette rumorose**: i segmenti t_start/t_end sono una bozza (campionata ogni 3 s). Alcuni
+  fotogrammi etichettati come un locale mostrano in realtà il marciapiede o la saracinesca accanto
+  (es. fine del segmento P30 in IMG_6879). Vanno ricontrollati prima di trarre conclusioni.
+- L'OCR di sera legge pochissimo, quindi la fusione non aiuta: con l'OCR quasi muto alpha conta poco.
+- Open-set: la confidenza della fusione non separa noti e sconosciuti (AUROC 0.44): una soglia fissa
+  non basterebbe qui.
+
+Analisi (non risultati, perché guardano il test): con il punteggio "max" il visivo scende a 0.255,
+quindi la correzione "centered" della zona 1 aiuta anche qui (+12 punti).
+
 ## Demo video con riquadri (`demo_live.py`)
 
 ```bash
