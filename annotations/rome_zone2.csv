@@ -9,7 +9,7 @@ IMG_6876.MOV,video_segment,60,64,P27,Sushi House,zone2_night,lavagna menu e cava
 IMG_6876.MOV,video_segment,124,130,AD,Cartellone Pizza 5 euro,zone2_night,pubblicità su palo: non è un locale (trappola per l'OCR)
 IMG_6876.MOV,video_segment,137,152,P29,Pizza dai Cinque,zone2_night,insegna al neon rossa e verde; persona in primo piano
 IMG_6879.MOV,video_segment,0,3,P29,Pizza dai Cinque,zone2_night,insegna al neon molto vicina
-IMG_6879.MOV,video_segment,3,6,P33,Gastronomia con albero di Natale (nome?),zone2_night,vetrina illuminata; nome da verificare
+IMG_6879.MOV,video_segment,3,6,P33,Mister.C Caffetteria Gelateria,zone2_night,vetrina illuminata
 IMG_6879.MOV,video_segment,6,12,P30,Solo Pizza,zone2_night,insegna gialla
 IMG_6881.MOV,video_segment,0,3,P29,Pizza dai Cinque,zone2_night,percorso in senso opposto rispetto a IMG_6876
 IMG_6881.MOV,video_segment,94,100,P28,Bar Pasticceria,zone2_night,saracinesca abbassata
@@ -37,8 +37,9 @@ IMG_6954.MOV,video_segment,28,34,P26,Pioda Imaging (copisteria),zone2_day,
 IMG_6954.MOV,video_segment,34,38,P27,Sushi House,zone2_day,lavagna menu; persone davanti
 IMG_6954.MOV,video_segment,40,44,P28,Bar Pasticceria,zone2_day,insegna inclinata
 IMG_6955.MOV,video_segment,0,7,P29,Pizza dai Cinque,zone2_day,
-IMG_6955.MOV,video_segment,11,16,P33,Gastronomia con albero di Natale (nome?),zone2_day,poster Gastronomia; persone davanti
+IMG_6955.MOV,video_segment,11,16,P33,Mister.C Caffetteria Gelateria,zone2_day,poster Gastronomia; persone davanti
 IMG_6955.MOV,video_segment,17,25,P30,Solo Pizza,zone2_day,insegna rossa
 IMG_6956.MOV,video_segment,2,5,AD,Cartellone Kebab (Via Domenico Morichini 38),zone2_day,pubblicità di un locale altrove: trappola per l'OCR
 IMG_6956.MOV,video_segment,4,10,P31,Fabula Pâtisserie,zone2_day,insegna arancione
 IMG_6956.MOV,video_segment,11,19,P32,Todis (supermercato),zone2_day,
+P33_MisterC_frontale.jpg,photo,,,P33,Mister.C Caffetteria Gelateria,extra,"foto frontale fornita dal gruppo, fonte e data diverse dalle uscite; in data/rome/zone2_extra"
