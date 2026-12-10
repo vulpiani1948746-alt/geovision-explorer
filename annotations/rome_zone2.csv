@@ -1,21 +1,22 @@
 file,type,t_start,t_end,poi_id,poi_name,session,notes
 IMG_6874.JPG,photo,,,P21,Libreria Universitaria?,zone2_night,"incrocio di notte, stessa inquadratura di IMG_6876 all'inizio; da verificare"
-IMG_6876.MOV,video_segment,12,21,P21,Libreria Universitaria,zone2_night,insegna sull'angolo dell'edificio illuminato di rosso; accanto un'insegna 'Caffè'
-IMG_6876.MOV,video_segment,23,38,P22,Tabacchi / Bar / Caffetteria,zone2_night,"insegna T BAR lontana, poi tende e scritta Tabacchi"
+IMG_6876.MOV,video_segment,16,19.5,UNCERTAIN,Libreria Universitaria,zone2_night,"angolo con Libreria Universitaria e un'insegna Caffè: forse Caffè Noir (nel database), da verificare; escluso"
+IMG_6876.MOV,video_segment,28.5,36,P22,Tabacchi / Bar / Caffetteria,zone2_night,"insegna T BAR lontana, poi tende e scritta Tabacchi"
 IMG_6876.MOV,video_segment,38,42,P23,Primi della Classe,zone2_night,da verificare
-IMG_6876.MOV,video_segment,42,47,P23,Primi della Classe,zone2_night,cartello Fast food all'italiana / @primidellaclasse
-IMG_6876.MOV,video_segment,50,60,P26,Pioda Imaging (copisteria),zone2_night,insegna blu illuminata e murale Tanti colori
-IMG_6876.MOV,video_segment,60,64,P27,Sushi House,zone2_night,lavagna menu e cavalletto
-IMG_6876.MOV,video_segment,124,130,AD,Cartellone Pizza 5 euro,zone2_night,pubblicità su palo: non è un locale (trappola per l'OCR)
-IMG_6876.MOV,video_segment,137,152,P29,Pizza dai Cinque,zone2_night,insegna al neon rossa e verde; persona in primo piano
-IMG_6879.MOV,video_segment,0,3,P29,Pizza dai Cinque,zone2_night,insegna al neon molto vicina
-IMG_6879.MOV,video_segment,3,6,P33,Mister.C Caffetteria Gelateria,zone2_night,vetrina illuminata
-IMG_6879.MOV,video_segment,6,12,P30,Solo Pizza,zone2_night,insegna gialla
-IMG_6881.MOV,video_segment,0,3,P29,Pizza dai Cinque,zone2_night,percorso in senso opposto rispetto a IMG_6876
-IMG_6881.MOV,video_segment,94,100,P28,Bar Pasticceria,zone2_night,saracinesca abbassata
+IMG_6876.MOV,video_segment,42.5,45.5,P23,Primi della Classe,zone2_night,cartello Fast food all'italiana / @primidellaclasse
+IMG_6876.MOV,video_segment,53.5,59.5,P26,Pioda Imaging (copisteria),zone2_night,insegna blu illuminata e murale Tanti colori
+IMG_6876.MOV,video_segment,61,64,P27,Sushi House,zone2_night,lavagna menu e cavalletto
+IMG_6876.MOV,video_segment,125,130,AD,Cartellone Pizza 5 euro,zone2_night,pubblicità su palo: non è un locale (trappola per l'OCR)
+IMG_6876.MOV,video_segment,140.5,147,P29,Pizza dai Cinque,zone2_night,insegna al neon rossa e verde; persona in primo piano
+IMG_6876.MOV,video_segment,149,152,P33,Mister.C Caffetteria Gelateria,zone2_night,"vetrina con albero di Natale, persona in primo piano"
+IMG_6879.MOV,video_segment,0,1,P29,Pizza dai Cinque,zone2_night,insegna al neon molto vicina
+IMG_6879.MOV,video_segment,2,5.5,P33,Mister.C Caffetteria Gelateria,zone2_night,vetrina illuminata
+IMG_6879.MOV,video_segment,6.5,9.5,P30,Solo Pizza,zone2_night,insegna gialla
+IMG_6881.MOV,video_segment,0,2,P29,Pizza dai Cinque,zone2_night,percorso in senso opposto rispetto a IMG_6876
+IMG_6881.MOV,video_segment,96,99.5,P28,Bar Pasticceria,zone2_night,saracinesca abbassata
 IMG_6881.MOV,video_segment,103,112,MULTI,P26+P27,zone2_night,Pioda Imaging e locale con menu 5.99 nella stessa inquadratura
-IMG_6881.MOV,video_segment,130,141,P22,Tabacchi / Bar / Caffetteria,zone2_night,insegna T BAR e scritta Tabacchi
-IMG_6881.MOV,video_segment,143,149,P20,Caffè Noir,zone2_night,insegna verticale Caffè (confermato Caffè Noir)
+IMG_6881.MOV,video_segment,133,139,P22,Tabacchi / Bar / Caffetteria,zone2_night,insegna T BAR e scritta Tabacchi
+IMG_6881.MOV,video_segment,146.5,148.5,P20,Caffè Noir,zone2_night,insegna verticale Caffè (confermato Caffè Noir)
 IMG_6916.MOV,video,,,P20,Caffè Noir,zone2_day,Live Photo (meno di 1 s); da lontano
 IMG_6917.JPG,photo,,,P20,Caffè Noir,zone2_day,da lontano; auto in primo piano
 IMG_6918.JPG,photo,,,P20,Caffè Noir,zone2_day,
@@ -23,23 +24,21 @@ IMG_6919.JPG,photo,,,NONE,,zone2_day,strada con manifesti; nessun locale chiaro
 IMG_6920.JPG,photo,,,NONE,,zone2_day,saracinesche con graffiti
 IMG_6921.JPG,photo,,,P23,Primi della Classe,zone2_day,tenda blu Primi della Classe
 IMG_6922.JPG,photo,,,P22,Tabacchi / Bar / Caffetteria,zone2_day,dehors; vetrina Caffetteria Happy Hour
-IMG_6923.MOV,video_segment,0,9,P20,Caffè Noir,zone2_day,
-IMG_6923.MOV,video_segment,44,48,P26,Pioda Imaging (copisteria),zone2_day,cartelli Maxi Pioda / stampa tesi
-IMG_6923.MOV,video_segment,52,57,P23,Primi della Classe,zone2_day,vetrina con libri
-IMG_6923.MOV,video_segment,58,62,P23,Primi della Classe,zone2_day,cartello Fast food all'italiana
-IMG_6923.MOV,video_segment,67,75,P22,Tabacchi / Bar / Caffetteria,zone2_day,tende nere; scritte Tabacchi e Caffetteria Happy Hour
+IMG_6923.MOV,video_segment,1.5,8.5,P20,Caffè Noir,zone2_day,
+IMG_6923.MOV,video_segment,44,47,P26,Pioda Imaging (copisteria),zone2_day,cartelli Maxi Pioda / stampa tesi
+IMG_6923.MOV,video_segment,52,60.5,P23,Primi della Classe,zone2_day,vetrina con libri
+IMG_6923.MOV,video_segment,68,73,P22,Tabacchi / Bar / Caffetteria,zone2_day,tende nere; scritte Tabacchi e Caffetteria Happy Hour
 IMG_6927.HEIC,photo,,,EXCLUDE,,zone2_day,foto di un panino: non è una facciata
 IMG_6953.JPG,photo,,,MULTI,P26+P27,zone2_day,Pioda Imaging e cavalletto con menu 5.99
-IMG_6954.MOV,video_segment,0,7,P22,Tabacchi / Bar / Caffetteria,zone2_day,
-IMG_6954.MOV,video_segment,17,20,P23,Primi della Classe,zone2_day,insegna Primi della Classe e vetrina con libri
-IMG_6954.MOV,video_segment,20,23,P23,Primi della Classe,zone2_day,vetrina con libri
-IMG_6954.MOV,video_segment,28,34,P26,Pioda Imaging (copisteria),zone2_day,
-IMG_6954.MOV,video_segment,34,38,P27,Sushi House,zone2_day,lavagna menu; persone davanti
-IMG_6954.MOV,video_segment,40,44,P28,Bar Pasticceria,zone2_day,insegna inclinata
-IMG_6955.MOV,video_segment,0,7,P29,Pizza dai Cinque,zone2_day,
-IMG_6955.MOV,video_segment,11,16,P33,Mister.C Caffetteria Gelateria,zone2_day,poster Gastronomia; persone davanti
-IMG_6955.MOV,video_segment,17,25,P30,Solo Pizza,zone2_day,insegna rossa
+IMG_6954.MOV,video_segment,0,6,P22,Tabacchi / Bar / Caffetteria,zone2_day,
+IMG_6954.MOV,video_segment,17,23,P23,Primi della Classe,zone2_day,insegna Primi della Classe e vetrina con libri
+IMG_6954.MOV,video_segment,28,33,P26,Pioda Imaging (copisteria),zone2_day,
+IMG_6954.MOV,video_segment,34,36,P27,Sushi House,zone2_day,lavagna menu; persone davanti
+IMG_6954.MOV,video_segment,41,44,P28,Bar Pasticceria,zone2_day,insegna inclinata
+IMG_6955.MOV,video_segment,2,7,P29,Pizza dai Cinque,zone2_day,
+IMG_6955.MOV,video_segment,11.5,16,P33,Mister.C Caffetteria Gelateria,zone2_day,poster Gastronomia; persone davanti
+IMG_6955.MOV,video_segment,18,23.5,P30,Solo Pizza,zone2_day,insegna rossa
 IMG_6956.MOV,video_segment,2,5,AD,Cartellone Kebab (Via Domenico Morichini 38),zone2_day,pubblicità di un locale altrove: trappola per l'OCR
 IMG_6956.MOV,video_segment,4,10,P31,Fabula Pâtisserie,zone2_day,insegna arancione
-IMG_6956.MOV,video_segment,11,19,P32,Todis (supermercato),zone2_day,
+IMG_6956.MOV,video_segment,14.5,19,P32,Todis (supermercato),zone2_day,
 P33_MisterC_frontale.jpg,photo,,,P33,Mister.C Caffetteria Gelateria,extra,"foto frontale fornita dal gruppo, fonte e data diverse dalle uscite; in data/rome/zone2_extra"

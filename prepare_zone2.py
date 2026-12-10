@@ -20,7 +20,7 @@ import cv2
 RAW = Path("data/rome/zone2_raw")
 PHOTOS = Path("data/rome/zone2_photos_jpg")
 EXTRA = Path("data/rome/zone2_extra")
-SKIP = {"MULTI", "NONE", "EXCLUDE"}
+SKIP = {"MULTI", "NONE", "EXCLUDE", "UNCERTAIN"}
 
 
 def photo_path(name: str) -> Path:

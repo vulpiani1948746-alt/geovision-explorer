@@ -140,39 +140,43 @@ Dettaglio per immagine in `results/`.
 
 Metodo **congelato dalla zona 1** (nessun parametro scelto sulla zona 2): OpenCLIP "centered" + OCR,
 fusione fissa con alpha = 0.10. Database = foto + fotogrammi dei video di giorno (9 dic, 11 locali,
-203 immagini); test = fotogrammi dei video di sera (6 dic, 192 immagini di 9 locali) + 32 immagini di
-un locale assente (P21) e di cartelloni pubblicitari. Annotazioni: `annotations/rome_zone2.csv`
-(segmenti con t_start/t_end), nomi: `annotations/poi_names_zone2.csv`.
+162 immagini); test = fotogrammi dei video di sera (6 dic, 121 immagini di 9 locali) + 11 immagini di
+un cartellone pubblicitario (non è un locale). Annotazioni: `annotations/rome_zone2.csv` (segmenti con
+t_start/t_end ricontrollati fotogramma per fotogramma, ogni 0,5 s), nomi: `annotations/poi_names_zone2.csv`.
 
 ```bash
 python prepare_zone2.py     # estrae i fotogrammi dai video 4K (circa 6 minuti)
 python evaluate_zone2.py    # risultati in results/zone2_eval.csv
 ```
 
-| Metodo | Top-1 sera (zona 2) |
-|---|---|
-| Solo visivo (centered) | 0.375 |
-| Solo OCR | 0.120 (legge un nome nel 17% dei fotogrammi, giusto nel 72% di questi) |
-| Fusione fissa alpha = 0.10 | 0.365 |
-| Oracolo (visivo o OCR giusto) | 0.417 |
-| Voto di maggioranza per segmento | 5/12 |
+| Metodo | Top-1 sera (zona 2) | Prima della revisione dei segmenti |
+|---|---|---|
+| Solo visivo (centered) | **0.545** | 0.375 |
+| Solo OCR | 0.149 (legge un nome nel 19% dei fotogrammi, giusto nel 78% di questi) | 0.120 |
+| Fusione fissa alpha = 0.10 | **0.529** | 0.365 |
+| Oracolo (visivo o OCR giusto) | 0.579 | 0.417 |
+| Voto di maggioranza per segmento | 7/13 | 5/12 |
 
 Caso casuale: 1/11 = 0.09. Per confronto, sulla sera della zona 1 CLIP ottiene 0.726.
 
-Perché il calo (osservato sui fotogrammi, non ancora misurato separatamente):
-- **Video di sera molto più bui** della zona 1 (luminosità media circa 45 su 255) e molte saracinesche
-  chiuse (es. Bar Pasticceria P28: 1/13).
-- **Inquadrature di passaggio**: video lunghi girati camminando, spesso di sbieco lungo il marciapiede;
-  di giorno le stesse vetrine sono riprese più di fronte.
-- **Etichette rumorose**: i segmenti t_start/t_end sono una bozza (campionata ogni 3 s). Alcuni
-  fotogrammi etichettati come un locale mostrano in realtà il marciapiede o la saracinesca accanto
-  (es. fine del segmento P30 in IMG_6879). Vanno ricontrollati prima di trarre conclusioni.
-- L'OCR di sera legge pochissimo, quindi la fusione non aiuta: con l'OCR quasi muto alpha conta poco.
-- Open-set: la confidenza della fusione non separa noti e sconosciuti (AUROC 0.44): una soglia fissa
-  non basterebbe qui.
+Cosa si vede:
+- **Le etichette contavano molto**: la prima bozza dei segmenti includeva marciapiede e negozi vicini.
+  Restringendo i segmenti ai fotogrammi in cui il locale si vede davvero il visivo passa da 0.375 a
+  0.545. Il segmento P21 (Libreria Universitaria) è stato escluso: nella stessa inquadratura c'è
+  un'insegna "Caffè" che potrebbe essere Caffè Noir (da verificare).
+- **Resta un calo di circa 18 punti rispetto alla zona 1**: video di sera molto più bui (luminosità
+  media circa 45 su 255), inquadrature di sbieco camminando, saracinesche chiuse (Bar Pasticceria
+  P28: 0/8, Solo Pizza P30: 0/7).
+- **Un nuovo "locale calamita"**: molti errori finiscono su Fabula Pâtisserie (P31), come il Fagottino
+  nella zona 1. "centered" non basta a eliminarlo del tutto.
+- **La fusione non aiuta di sera**: l'OCR legge un nome solo nel 19% dei fotogrammi, quindi decide
+  quasi sempre il visivo; con alpha = 0.10 la fusione perde anzi 1-2 punti.
+- **Open-set**: la confidenza della fusione separa poco il cartellone dai locali (AUROC 0.64 su sole
+  11 immagini sconosciute): serve un segnale migliore della sola confidenza.
 
-Analisi (non risultati, perché guardano il test): con il punteggio "max" il visivo scende a 0.255,
-quindi la correzione "centered" della zona 1 aiuta anche qui (+12 punti).
+Analisi (non risultati, perché guardano il test): con il punteggio "max" il visivo scende a 0.372,
+quindi la correzione "centered" della zona 1 aiuta anche qui (+17 punti); alpha tra 0.2 e 0.4
+darebbe 0.554, cioè l'alpha della zona 1 è un po' troppo sbilanciato verso il testo per la sera.
 
 ## Demo video con riquadri (`demo_live.py`)
 

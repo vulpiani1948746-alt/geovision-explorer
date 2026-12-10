@@ -1,225 +1,133 @@
 image,true,known,pred_visual,pred_text,pred_fusion,p_fusion_top1,ocr_text
-data/zone2_test/P20/IMG_6881_t0143.00s.jpg,P20,1,P20,nessuna,P20,0.1455,IPE
-data/zone2_test/P20/IMG_6881_t0143.50s.jpg,P20,1,P20,nessuna,P20,0.1762,32
-data/zone2_test/P20/IMG_6881_t0144.00s.jpg,P20,1,P22,nessuna,P22,0.1802,JP
-data/zone2_test/P20/IMG_6881_t0144.50s.jpg,P20,1,P28,nessuna,P28,0.1747,
-data/zone2_test/P20/IMG_6881_t0145.00s.jpg,P20,1,P20,nessuna,P20,0.1818,
-data/zone2_test/P20/IMG_6881_t0145.50s.jpg,P20,1,P20,nessuna,P20,0.1818,
-data/zone2_test/P20/IMG_6881_t0146.00s.jpg,P20,1,P20,nessuna,P20,0.1818,
 data/zone2_test/P20/IMG_6881_t0146.50s.jpg,P20,1,P20,nessuna,P20,0.1818,0
-data/zone2_test/P20/IMG_6881_t0147.00s.jpg,P20,1,P20,nessuna,P20,0.1815,7e
-data/zone2_test/P20/IMG_6881_t0147.50s.jpg,P20,1,P20,P20,P20,0.2259,Cffie
+data/zone2_test/P20/IMG_6881_t0147.00s.jpg,P20,1,P20,nessuna,P20,0.1812,7e
+data/zone2_test/P20/IMG_6881_t0147.50s.jpg,P20,1,P20,P20,P20,0.2201,Cffie
 data/zone2_test/P20/IMG_6881_t0148.00s.jpg,P20,1,P20,nessuna,P20,0.1818,Cfe 
-data/zone2_test/P22/IMG_6876_t0023.00s.jpg,P22,1,P28,P22,P28,0.2656,2 | Bar
-data/zone2_test/P22/IMG_6876_t0023.50s.jpg,P22,1,P28,P22,P28,0.252,Bar
-data/zone2_test/P22/IMG_6876_t0024.00s.jpg,P22,1,P20,nessuna,P20,0.1818,
-data/zone2_test/P22/IMG_6876_t0024.50s.jpg,P22,1,P28,P22,P28,0.3643,BAR | ubreria | Dus
-data/zone2_test/P22/IMG_6876_t0025.00s.jpg,P22,1,P28,nessuna,P28,0.1746,lal
-data/zone2_test/P22/IMG_6876_t0025.50s.jpg,P22,1,P28,nessuna,P28,0.1693,
-data/zone2_test/P22/IMG_6876_t0026.00s.jpg,P22,1,P20,nessuna,P20,0.1818,
-data/zone2_test/P22/IMG_6876_t0026.50s.jpg,P22,1,P28,nessuna,P28,0.1818,
-data/zone2_test/P22/IMG_6876_t0027.00s.jpg,P22,1,P20,nessuna,P20,0.1817,
-data/zone2_test/P22/IMG_6876_t0027.50s.jpg,P22,1,P28,nessuna,P28,0.1818,Ria
-data/zone2_test/P22/IMG_6876_t0028.00s.jpg,P22,1,P28,nessuna,P28,0.1685,
-data/zone2_test/P22/IMG_6876_t0028.50s.jpg,P22,1,P28,nessuna,P28,0.1643,
-data/zone2_test/P22/IMG_6876_t0029.00s.jpg,P22,1,P28,nessuna,P28,0.1818,
-data/zone2_test/P22/IMG_6876_t0029.50s.jpg,P22,1,P20,nessuna,P20,0.1814,
-data/zone2_test/P22/IMG_6876_t0030.00s.jpg,P22,1,P28,nessuna,P28,0.1802,6 | Atea
-data/zone2_test/P22/IMG_6876_t0030.50s.jpg,P22,1,P28,nessuna,P28,0.1651,5 | { | Aeee | 
-data/zone2_test/P22/IMG_6876_t0031.00s.jpg,P22,1,P22,nessuna,P22,0.1805,{ | co8
+data/zone2_test/P22/IMG_6876_t0028.50s.jpg,P22,1,P28,nessuna,P28,0.1616,
+data/zone2_test/P22/IMG_6876_t0029.00s.jpg,P22,1,P28,nessuna,P28,0.161,
+data/zone2_test/P22/IMG_6876_t0029.50s.jpg,P22,1,P20,nessuna,P20,0.1818,
+data/zone2_test/P22/IMG_6876_t0030.00s.jpg,P22,1,P28,nessuna,P28,0.1805,6 | Atea
+data/zone2_test/P22/IMG_6876_t0030.50s.jpg,P22,1,P28,nessuna,P28,0.1735,5 | { | Aeee | 
+data/zone2_test/P22/IMG_6876_t0031.00s.jpg,P22,1,P22,nessuna,P22,0.1815,{ | co8
 data/zone2_test/P22/IMG_6876_t0031.50s.jpg,P22,1,P22,nessuna,P22,0.1818,{ | reea
 data/zone2_test/P22/IMG_6876_t0032.00s.jpg,P22,1,P22,nessuna,P22,0.1818,
 data/zone2_test/P22/IMG_6876_t0032.50s.jpg,P22,1,P22,nessuna,P22,0.1818,
-data/zone2_test/P22/IMG_6876_t0033.00s.jpg,P22,1,P22,nessuna,P22,0.1801, | re
-data/zone2_test/P22/IMG_6876_t0033.50s.jpg,P22,1,P22,nessuna,P22,0.1538,
-data/zone2_test/P22/IMG_6876_t0034.00s.jpg,P22,1,P22,nessuna,P22,0.1721,'Retteras | Srour
-data/zone2_test/P22/IMG_6876_t0034.50s.jpg,P22,1,P22,nessuna,P22,0.1814,Muocc | Pfettera ' | Jour_
-data/zone2_test/P22/IMG_6876_t0035.00s.jpg,P22,1,P31,nessuna,P31,0.1589,atrettera | Atour
-data/zone2_test/P22/IMG_6876_t0035.50s.jpg,P22,1,P22,nessuna,P22,0.1782,a | Htaopu | rour | Kouogcol
-data/zone2_test/P22/IMG_6876_t0036.00s.jpg,P22,1,P22,nessuna,P22,0.1394,Ccal
-data/zone2_test/P22/IMG_6876_t0036.50s.jpg,P22,1,P31,nessuna,P31,0.1801,Ecni
-data/zone2_test/P22/IMG_6876_t0037.00s.jpg,P22,1,P23,nessuna,P23,0.1793,
-data/zone2_test/P22/IMG_6876_t0037.50s.jpg,P22,1,P28,nessuna,P28,0.1816,
-data/zone2_test/P22/IMG_6876_t0038.00s.jpg,P22,1,P28,nessuna,P28,0.1818,
-data/zone2_test/P22/IMG_6881_t0130.00s.jpg,P22,1,P23,nessuna,P23,0.181,
-data/zone2_test/P22/IMG_6881_t0130.50s.jpg,P22,1,P23,nessuna,P23,0.1818,2ENTPOE
-data/zone2_test/P22/IMG_6881_t0131.00s.jpg,P22,1,P28,P26,P26,0.1622,SAMPA | JENTRO | Lhodt
-data/zone2_test/P22/IMG_6881_t0131.50s.jpg,P22,1,P20,P26,P20,0.17,Ba | (FNTRO STAMPA | ilodti
-data/zone2_test/P22/IMG_6881_t0132.00s.jpg,P22,1,P22,nessuna,P22,0.1754,5 | Ba | 27 | CENTROS7 | Ibaochi
-data/zone2_test/P22/IMG_6881_t0132.50s.jpg,P22,1,P22,P22,P22,0.2128,"BAT | CEN"" | [Tibacchi  | 5"
-data/zone2_test/P22/IMG_6881_t0133.00s.jpg,P22,1,P22,P22,P22,0.2429,BAF | [Tbacchi
+data/zone2_test/P22/IMG_6876_t0033.00s.jpg,P22,1,P22,nessuna,P22,0.1818, | re
+data/zone2_test/P22/IMG_6876_t0033.50s.jpg,P22,1,P22,nessuna,P22,0.1818,
+data/zone2_test/P22/IMG_6876_t0034.00s.jpg,P22,1,P22,nessuna,P22,0.1818,'Retteras | Srour
+data/zone2_test/P22/IMG_6876_t0034.50s.jpg,P22,1,P22,nessuna,P22,0.1818,Muocc | Pfettera ' | Jour_
+data/zone2_test/P22/IMG_6876_t0035.00s.jpg,P22,1,P31,nessuna,P31,0.1717,atrettera | Atour
+data/zone2_test/P22/IMG_6876_t0035.50s.jpg,P22,1,P22,nessuna,P22,0.1801,a | Htaopu | rour | Kouogcol
+data/zone2_test/P22/IMG_6876_t0036.00s.jpg,P22,1,P22,nessuna,P22,0.1818,Ccal
+data/zone2_test/P22/IMG_6881_t0133.00s.jpg,P22,1,P22,P22,P22,0.243,BAF | [Tbacchi
 data/zone2_test/P22/IMG_6881_t0133.50s.jpg,P22,1,P22,P22,P22,0.2754,Bap | [Tabacchi 
-data/zone2_test/P22/IMG_6881_t0134.00s.jpg,P22,1,P22,P22,P22,0.4737,/Tabacchi  | Bar
+data/zone2_test/P22/IMG_6881_t0134.00s.jpg,P22,1,P22,P22,P22,0.4736,/Tabacchi  | Bar
 data/zone2_test/P22/IMG_6881_t0134.50s.jpg,P22,1,P22,P22,P22,0.5315,BAR | [Tabacchi | | earey
 data/zone2_test/P22/IMG_6881_t0135.00s.jpg,P22,1,P22,P22,P22,0.6549,"""1A | BAR | 2o4 | [Tabacchi ]"
 data/zone2_test/P22/IMG_6881_t0135.50s.jpg,P22,1,P22,P22,P22,0.2788,Tibacchi | 4 | cchi)
 data/zone2_test/P22/IMG_6881_t0136.00s.jpg,P22,1,P22,P22,P22,0.7751,Gterd | BAR | 2p4 Hol | Tabaccu | Caarra
-data/zone2_test/P22/IMG_6881_t0136.50s.jpg,P22,1,P22,nessuna,P22,0.1803,4
-data/zone2_test/P22/IMG_6881_t0137.00s.jpg,P22,1,P31,P22,P28,0.2801,72 | BAR | 1
-data/zone2_test/P22/IMG_6881_t0137.50s.jpg,P22,1,P22,P22,P22,0.3642,48as2 | BAR | 5/ | oiuno)
-data/zone2_test/P22/IMG_6881_t0138.00s.jpg,P22,1,P28,P22,P28,0.3576,Ooodo | goeen | BAR | Coo?
+data/zone2_test/P22/IMG_6881_t0136.50s.jpg,P22,1,P22,nessuna,P22,0.1814,4
+data/zone2_test/P22/IMG_6881_t0137.00s.jpg,P22,1,P31,P22,P22,0.2676,72 | BAR | 1
+data/zone2_test/P22/IMG_6881_t0137.50s.jpg,P22,1,P22,P22,P22,0.3659,48as2 | BAR | 5/ | oiuno)
+data/zone2_test/P22/IMG_6881_t0138.00s.jpg,P22,1,P22,P22,P22,0.3378,Ooodo | goeen | BAR | Coo?
 data/zone2_test/P22/IMG_6881_t0138.50s.jpg,P22,1,P22,P22,P22,0.3659,Douo | 5482 | BAR | Ic co5
 data/zone2_test/P22/IMG_6881_t0139.00s.jpg,P22,1,P22,P22,P22,0.3659,74GGE | BAR | Ic oo? | 0ouo
-data/zone2_test/P22/IMG_6881_t0139.50s.jpg,P22,1,P22,P22,P22,0.3658,Douro | E8rge | BAR | Ceo | Morefg .
-data/zone2_test/P22/IMG_6881_t0140.00s.jpg,P22,1,P22,nessuna,P22,0.1818,Pn
-data/zone2_test/P22/IMG_6881_t0140.50s.jpg,P22,1,P22,nessuna,P22,0.1818,
-data/zone2_test/P22/IMG_6881_t0141.00s.jpg,P22,1,P22,nessuna,P22,0.1818,99; | Mogefn
-data/zone2_test/P23/IMG_6876_t0038.00s.jpg,P23,1,P28,nessuna,P28,0.1818,
-data/zone2_test/P23/IMG_6876_t0038.50s.jpg,P23,1,P28,nessuna,P28,0.1313,
-data/zone2_test/P23/IMG_6876_t0039.00s.jpg,P23,1,P23,nessuna,P23,0.1797,
-data/zone2_test/P23/IMG_6876_t0039.50s.jpg,P23,1,P31,nessuna,P31,0.176,
-data/zone2_test/P23/IMG_6876_t0040.00s.jpg,P23,1,P23,nessuna,P23,0.1727,
-data/zone2_test/P23/IMG_6876_t0040.50s.jpg,P23,1,P20,nessuna,P20,0.1409,
-data/zone2_test/P23/IMG_6876_t0041.00s.jpg,P23,1,P32,nessuna,P32,0.1802,
-data/zone2_test/P23/IMG_6876_t0041.50s.jpg,P23,1,P23,nessuna,P23,0.1812,
-data/zone2_test/P23/IMG_6876_t0042.00s.jpg,P23,1,P23,nessuna,P23,0.1581,860
+data/zone2_test/P23/IMG_6876_t0038.00s.jpg,P23,1,P28,nessuna,P28,0.1796,
+data/zone2_test/P23/IMG_6876_t0038.50s.jpg,P23,1,P23,nessuna,P23,0.1792,
+data/zone2_test/P23/IMG_6876_t0039.00s.jpg,P23,1,P23,nessuna,P23,0.1817,
+data/zone2_test/P23/IMG_6876_t0039.50s.jpg,P23,1,P31,nessuna,P31,0.169,
+data/zone2_test/P23/IMG_6876_t0040.00s.jpg,P23,1,P23,nessuna,P23,0.1776,
+data/zone2_test/P23/IMG_6876_t0040.50s.jpg,P23,1,P23,nessuna,P23,0.1742,
+data/zone2_test/P23/IMG_6876_t0041.00s.jpg,P23,1,P32,nessuna,P32,0.1804,
+data/zone2_test/P23/IMG_6876_t0041.50s.jpg,P23,1,P23,nessuna,P23,0.1799,
+data/zone2_test/P23/IMG_6876_t0042.00s.jpg,P23,1,P23,nessuna,P23,0.1302,860
 data/zone2_test/P23/IMG_6876_t0042.50s.jpg,P23,1,P32,nessuna,P32,0.1818,080 |  | K | au
 data/zone2_test/P23/IMG_6876_t0043.00s.jpg,P23,1,P23,nessuna,P23,0.1818,5
-data/zone2_test/P23/IMG_6876_t0043.50s.jpg,P23,1,P32,nessuna,P32,0.147,"4 | O | 0e0 | 1 | srckfva | ""dhora"
+data/zone2_test/P23/IMG_6876_t0043.50s.jpg,P23,1,P32,nessuna,P32,0.1615,"4 | O | 0e0 | 1 | srckfva | ""dhora"
 data/zone2_test/P23/IMG_6876_t0044.00s.jpg,P23,1,P23,nessuna,P23,0.1818,Uil | Sooiil | G579 | @ppimidellaclasse | Krdliona | neuis | Meo | Cale
 data/zone2_test/P23/IMG_6876_t0044.50s.jpg,P23,1,P23,P23,P23,0.2076,6 | 7n | @PQIMIDELLICLISS | Yaliana | vgailsaco | Ea | Sale
 data/zone2_test/P23/IMG_6876_t0045.00s.jpg,P23,1,P23,P23,P23,0.9998,1 | Ivosicoca | Eseguici | @PRIMIDELLACLASSE | Fast | Class | food | all' | italiana | AOeLode | ii | 1 | 1 | Visita | la | SCaniCal
 data/zone2_test/P23/IMG_6876_t0045.50s.jpg,P23,1,P31,P23,P23,0.7228,1 | scox | VosEGic | MiDeLLACLASSE | rood | Classp | italiana | V | 1 | 1 | 1
-data/zone2_test/P23/IMG_6876_t0046.00s.jpg,P23,1,P32,nessuna,P32,0.1804,
-data/zone2_test/P23/IMG_6876_t0046.50s.jpg,P23,1,P23,nessuna,P23,0.1814,
-data/zone2_test/P23/IMG_6876_t0047.00s.jpg,P23,1,P32,nessuna,P32,0.1348,s
-data/zone2_test/P26/IMG_6876_t0050.00s.jpg,P26,1,P20,nessuna,P20,0.1818,
-data/zone2_test/P26/IMG_6876_t0050.50s.jpg,P26,1,P29,nessuna,P29,0.1255,
-data/zone2_test/P26/IMG_6876_t0051.00s.jpg,P26,1,P29,nessuna,P29,0.1786,
-data/zone2_test/P26/IMG_6876_t0051.50s.jpg,P26,1,P20,nessuna,P20,0.1809,4
-data/zone2_test/P26/IMG_6876_t0052.00s.jpg,P26,1,P29,nessuna,P29,0.1517,
-data/zone2_test/P26/IMG_6876_t0052.50s.jpg,P26,1,P28,nessuna,P28,0.1443,7
-data/zone2_test/P26/IMG_6876_t0053.00s.jpg,P26,1,P32,nessuna,P32,0.1458,4
-data/zone2_test/P26/IMG_6876_t0053.50s.jpg,P26,1,P26,nessuna,P26,0.1805,""""
+data/zone2_test/P26/IMG_6876_t0053.50s.jpg,P26,1,P26,nessuna,P26,0.1812,""""
 data/zone2_test/P26/IMG_6876_t0054.00s.jpg,P26,1,P26,nessuna,P26,0.1818,""""
-data/zone2_test/P26/IMG_6876_t0054.50s.jpg,P26,1,P32,nessuna,P32,0.1399,""""
-data/zone2_test/P26/IMG_6876_t0055.00s.jpg,P26,1,P20,nessuna,P20,0.117,4
-data/zone2_test/P26/IMG_6876_t0055.50s.jpg,P26,1,P26,nessuna,P26,0.1304,964 | trolaramg | 6 | 7
-data/zone2_test/P26/IMG_6876_t0056.00s.jpg,P26,1,P23,nessuna,P23,0.1643,04 | 6 | / | 7
-data/zone2_test/P26/IMG_6876_t0056.50s.jpg,P26,1,P32,nessuna,P32,0.1807,99n | Idclamo 010 | ovo orivaue | Ounquo | 7625 | ~ss | 0 | 4
-data/zone2_test/P26/IMG_6876_t0057.00s.jpg,P26,1,P26,nessuna,P26,0.1817,"2"" | Inaleme at0 | pesslomo @rvore | ovnge | weoar | 2 | @ | Fsose |  | 7 | git` | 484' | Sonsegka '"
+data/zone2_test/P26/IMG_6876_t0054.50s.jpg,P26,1,P32,nessuna,P32,0.1387,""""
+data/zone2_test/P26/IMG_6876_t0055.00s.jpg,P26,1,P20,nessuna,P20,0.1398,4
+data/zone2_test/P26/IMG_6876_t0055.50s.jpg,P26,1,P26,nessuna,P26,0.1438,964 | trolaramg | 6 | 7
+data/zone2_test/P26/IMG_6876_t0056.00s.jpg,P26,1,P23,nessuna,P23,0.1391,04 | 6 | / | 7
+data/zone2_test/P26/IMG_6876_t0056.50s.jpg,P26,1,P32,nessuna,P32,0.1811,99n | Idclamo 010 | ovo orivaue | Ounquo | 7625 | ~ss | 0 | 4
+data/zone2_test/P26/IMG_6876_t0057.00s.jpg,P26,1,P26,nessuna,P26,0.1818,"2"" | Inaleme at0 | pesslomo @rvore | ovnge | weoar | 2 | @ | Fsose |  | 7 | git` | 484' | Sonsegka '"
 data/zone2_test/P26/IMG_6876_t0057.50s.jpg,P26,1,P26,nessuna,P26,0.1818,Inalomg @c | pouslamo arrlvare | ouuwquc | 8216 | eyy | 499 | =s | Agit | 4 | eheter | 322 | hiaen | aaamong | consegNAE | FMeda
 data/zone2_test/P26/IMG_6876_t0058.00s.jpg,P26,1,P26,nessuna,P26,0.1818,~k | houocral | Inslomo 0 {0 | possiamo arrivare | ovunque | 3 | 7 | Ei | 5.99 | 4 | 1 | Sceghlacocs | Oineer | lacana( | Oner | Siane | 'Sceqlla | coreeonaar | Piggr | cdnuc | Ge | nresczo | [CONSEGN
-data/zone2_test/P26/IMG_6876_t0058.50s.jpg,P26,1,P26,nessuna,P26,0.1814,a | Ipvocrate | 8 | ha | Insieme 0 {0 | Possiamo arrivare | ovunquo_ | 01 | NA | 1k | Ili Firiouanu | 5.99 | 5s | Mu70 | Pegulacoos | nosonee | cara | starcal | Scegfla | consegna | Intiro | {casa | n
+data/zone2_test/P26/IMG_6876_t0058.50s.jpg,P26,1,P26,nessuna,P26,0.1816,a | Ipvocrate | 8 | ha | Insieme 0 {0 | Possiamo arrivare | ovunquo_ | 01 | NA | 1k | Ili Firiouanu | 5.99 | 5s | Mu70 | Pegulacoos | nosonee | cara | starcal | Scegfla | consegna | Intiro | {casa | n
 data/zone2_test/P26/IMG_6876_t0059.00s.jpg,P26,1,P26,nessuna,P26,0.1818,Incleme @te | arrivore | ovunque | 6188 | 8 | Hannn | 699 | s | 7210 | Pecafomo 
-data/zone2_test/P26/IMG_6876_t0059.50s.jpg,P26,1,P32,nessuna,P32,0.1787,Insieme @ te | arrivare | ovunque | varemumcodomo | arn | acvocha | F | F | IFEM | eefise | 5.99 | 3222 | Lohauy | 90010 | Possiamo € | prég7 | 2
-data/zone2_test/P26/IMG_6876_t0060.00s.jpg,P26,1,P32,P23,P32,0.1817,Insieme ate | arrivare | ovunque | 284 | U | FrIll[ | ~Pushiee] | aguicolork _ | IIl | Weivice [PieMi | FPerEGi MvTIE | ~JSK PhoMUZIOEII | SUeVSc | Url | 5.99 | pPossiamo | Ineisf | Asengrafal
-data/zone2_test/P27/IMG_6876_t0060.00s.jpg,P27,1,P32,P23,P32,0.1817,Insieme ate | arrivare | ovunque | 284 | U | FrIll[ | ~Pushiee] | aguicolork _ | IIl | Weivice [PieMi | FPerEGi MvTIE | ~JSK PhoMUZIOEII | SUeVSc | Url | 5.99 | pPossiamo | Ineisf | Asengrafal
-data/zone2_test/P27/IMG_6876_t0060.50s.jpg,P27,1,P31,nessuna,P31,0.1599,on | Dppmumingroma | Monoo | 924*9 | 'ron lunzonano | @ prendert Cro  | dalo citù | Dertamunanona | Il | KovCalac | Ebesi] | anti coloril | J | Wuru(ruM | [usilw noisd | 'IESK PKUIOZIOEAI | Eusy | TUS
-data/zone2_test/P27/IMG_6876_t0061.00s.jpg,P27,1,P31,nessuna,P31,0.1792,Co | 6 | Conon | Ga | 206 | Tanti coloril | SushSe | PENU OfFeRTA | 5.99 | serigrafal ` | oo
-data/zone2_test/P27/IMG_6876_t0061.50s.jpg,P27,1,P27,nessuna,P27,0.1812,Lori! | SUShse | CENÒ OFFERTA _ | 5.99 | uia7 Trr) | 204 | Canuhiatava | Pouaif | alac | Ronia
-data/zone2_test/P27/IMG_6876_t0062.00s.jpg,P27,1,P31,nessuna,P31,0.1814,20 | Sustse | Micw OFaRtA  | 5104 | AE
+data/zone2_test/P26/IMG_6876_t0059.50s.jpg,P26,1,P32,nessuna,P32,0.1753,Insieme @ te | arrivare | ovunque | varemumcodomo | arn | acvocha | F | F | IFEM | eefise | 5.99 | 3222 | Lohauy | 90010 | Possiamo € | prég7 | 2
+data/zone2_test/P27/IMG_6876_t0061.00s.jpg,P27,1,P31,nessuna,P31,0.1784,Co | 6 | Conon | Ga | 206 | Tanti coloril | SushSe | PENU OfFeRTA | 5.99 | serigrafal ` | oo
+data/zone2_test/P27/IMG_6876_t0061.50s.jpg,P27,1,P27,nessuna,P27,0.1815,Lori! | SUShse | CENÒ OFFERTA _ | 5.99 | uia7 Trr) | 204 | Canuhiatava | Pouaif | alac | Ronia
+data/zone2_test/P27/IMG_6876_t0062.00s.jpg,P27,1,P31,nessuna,P31,0.1811,20 | Sustse | Micw OFaRtA  | 5104 | AE
 data/zone2_test/P27/IMG_6876_t0062.50s.jpg,P27,1,P31,nessuna,P31,0.1818,TAKE | AWAY | 209 | 2
 data/zone2_test/P27/IMG_6876_t0063.00s.jpg,P27,1,P31,nessuna,P31,0.1818,
 data/zone2_test/P27/IMG_6876_t0063.50s.jpg,P27,1,P31,nessuna,P31,0.1818,MAnas
 data/zone2_test/P27/IMG_6876_t0064.00s.jpg,P27,1,P31,P27,P31,0.1817,Houe | as)
-data/zone2_test/P28/IMG_6881_t0094.00s.jpg,P28,1,P32,nessuna,P32,0.1816,
-data/zone2_test/P28/IMG_6881_t0094.50s.jpg,P28,1,P28,nessuna,P28,0.1434,
-data/zone2_test/P28/IMG_6881_t0095.00s.jpg,P28,1,P32,nessuna,P32,0.1811,7
-data/zone2_test/P28/IMG_6881_t0095.50s.jpg,P28,1,P32,nessuna,P32,0.1795,
-data/zone2_test/P28/IMG_6881_t0096.00s.jpg,P28,1,P32,nessuna,P32,0.1537,
+data/zone2_test/P28/IMG_6881_t0096.00s.jpg,P28,1,P32,nessuna,P32,0.1651,
 data/zone2_test/P28/IMG_6881_t0096.50s.jpg,P28,1,P23,nessuna,P23,0.1817,Zull
-data/zone2_test/P28/IMG_6881_t0097.00s.jpg,P28,1,P23,nessuna,P23,0.1534,1
-data/zone2_test/P28/IMG_6881_t0097.50s.jpg,P28,1,P31,nessuna,P31,0.1677,A
-data/zone2_test/P28/IMG_6881_t0098.00s.jpg,P28,1,P31,nessuna,P31,0.1818,ZLaMAL
-data/zone2_test/P28/IMG_6881_t0098.50s.jpg,P28,1,P29,nessuna,P29,0.1627,PMLLAN
-data/zone2_test/P28/IMG_6881_t0099.00s.jpg,P28,1,P31,nessuna,P31,0.1814,P
-data/zone2_test/P28/IMG_6881_t0099.50s.jpg,P28,1,P31,nessuna,P31,0.1318,Bl
-data/zone2_test/P28/IMG_6881_t0100.00s.jpg,P28,1,P32,nessuna,P32,0.1817,
-data/zone2_test/P29/IMG_6876_t0137.00s.jpg,P29,1,P26,nessuna,P26,0.1407,
-data/zone2_test/P29/IMG_6876_t0137.50s.jpg,P29,1,P23,nessuna,P23,0.1817,
-data/zone2_test/P29/IMG_6876_t0138.00s.jpg,P29,1,P26,nessuna,P26,0.1435,"VVA; ,"
-data/zone2_test/P29/IMG_6876_t0138.50s.jpg,P29,1,P26,nessuna,P26,0.1741,Nn | VeVone | 7
-data/zone2_test/P29/IMG_6876_t0139.00s.jpg,P29,1,P26,nessuna,P26,0.1818,Penno | Vvamia | V
-data/zone2_test/P29/IMG_6876_t0139.50s.jpg,P29,1,P26,nessuna,P26,0.1672,"10 | Vemimie | 4 | "" | Wsbo "
-data/zone2_test/P29/IMG_6876_t0140.00s.jpg,P29,1,P29,nessuna,P29,0.1793,Jh | 10 ' | U | NM | % | Ahzr | ne L | 4 | W7solio; | Ivtlo
-data/zone2_test/P29/IMG_6876_t0140.50s.jpg,P29,1,P22,nessuna,P22,0.1804,Io' | 9 | one [ | 4
-data/zone2_test/P29/IMG_6876_t0141.00s.jpg,P29,1,P29,nessuna,P29,0.1813,8 | 4 | Ckag | | 0
+data/zone2_test/P28/IMG_6881_t0097.00s.jpg,P28,1,P23,nessuna,P23,0.1671,1
+data/zone2_test/P28/IMG_6881_t0097.50s.jpg,P28,1,P31,nessuna,P31,0.1575,A
+data/zone2_test/P28/IMG_6881_t0098.00s.jpg,P28,1,P31,nessuna,P31,0.1817,ZLaMAL
+data/zone2_test/P28/IMG_6881_t0098.50s.jpg,P28,1,P31,nessuna,P31,0.1376,PMLLAN
+data/zone2_test/P28/IMG_6881_t0099.00s.jpg,P28,1,P31,nessuna,P31,0.1808,P
+data/zone2_test/P28/IMG_6881_t0099.50s.jpg,P28,1,P31,nessuna,P31,0.1662,Bl
+data/zone2_test/P29/IMG_6876_t0140.50s.jpg,P29,1,P29,nessuna,P29,0.1523,Io' | 9 | one [ | 4
+data/zone2_test/P29/IMG_6876_t0141.00s.jpg,P29,1,P29,nessuna,P29,0.1816,8 | 4 | Ckag | | 0
 data/zone2_test/P29/IMG_6876_t0141.50s.jpg,P29,1,P29,nessuna,P29,0.1818,"4 | """
 data/zone2_test/P29/IMG_6876_t0142.00s.jpg,P29,1,P29,nessuna,P29,0.1818,4 | 4 | 
 data/zone2_test/P29/IMG_6876_t0142.50s.jpg,P29,1,P29,nessuna,P29,0.1818,"0 | ~LA | "" | ICOe"
-data/zone2_test/P29/IMG_6876_t0143.00s.jpg,P29,1,P29,nessuna,P29,0.1816,n | oon98Y | So | 0 | 4 | 3ACINOUE
+data/zone2_test/P29/IMG_6876_t0143.00s.jpg,P29,1,P29,nessuna,P29,0.1815,n | oon98Y | So | 0 | 4 | 3ACINOUE
 data/zone2_test/P29/IMG_6876_t0143.50s.jpg,P29,1,P29,nessuna,P29,0.1818,Al | 08p1 | AzUIF | 2026 | 4 | (CIACOUe
 data/zone2_test/P29/IMG_6876_t0144.00s.jpg,P29,1,P29,nessuna,P29,0.1818,4 | [RQIE
-data/zone2_test/P29/IMG_6876_t0144.50s.jpg,P29,1,P31,nessuna,P31,0.1805,V | J
-data/zone2_test/P29/IMG_6876_t0145.00s.jpg,P29,1,P29,nessuna,P29,0.1728,V | IIR
+data/zone2_test/P29/IMG_6876_t0144.50s.jpg,P29,1,P31,nessuna,P31,0.1794,V | J
+data/zone2_test/P29/IMG_6876_t0145.00s.jpg,P29,1,P29,nessuna,P29,0.1746,V | IIR
 data/zone2_test/P29/IMG_6876_t0145.50s.jpg,P29,1,P31,nessuna,P31,0.1818,JICRIOIE
-data/zone2_test/P29/IMG_6876_t0146.00s.jpg,P29,1,P31,nessuna,P31,0.1817,@ACRGIe
+data/zone2_test/P29/IMG_6876_t0146.00s.jpg,P29,1,P31,nessuna,P31,0.1818,@ACRGIe
 data/zone2_test/P29/IMG_6876_t0146.50s.jpg,P29,1,P31,nessuna,P31,0.1818,GCIoe
 data/zone2_test/P29/IMG_6876_t0147.00s.jpg,P29,1,P31,nessuna,P31,0.1818,SKQIB
-data/zone2_test/P29/IMG_6876_t0147.50s.jpg,P29,1,P31,nessuna,P31,0.1801,
-data/zone2_test/P29/IMG_6876_t0148.00s.jpg,P29,1,P31,nessuna,P31,0.1813,
-data/zone2_test/P29/IMG_6876_t0148.50s.jpg,P29,1,P26,nessuna,P26,0.1806,
-data/zone2_test/P29/IMG_6876_t0149.00s.jpg,P29,1,P26,nessuna,P26,0.1806,
-data/zone2_test/P29/IMG_6876_t0149.50s.jpg,P29,1,P33,nessuna,P33,0.1818,
-data/zone2_test/P29/IMG_6876_t0150.00s.jpg,P29,1,P33,nessuna,P33,0.1818,85 | 0 | a
-data/zone2_test/P29/IMG_6876_t0150.50s.jpg,P29,1,P33,nessuna,P33,0.1818,Ils | MM | 0 | Cank | 6 | PRasis
-data/zone2_test/P29/IMG_6876_t0151.00s.jpg,P29,1,P31,nessuna,P31,0.1478,6 | MAM} | 2 | Caakk | 6 | PRASZ | 0
-data/zone2_test/P29/IMG_6876_t0151.50s.jpg,P29,1,P23,P22,P22,0.1887,Bar | MMMN | 66 Quets | 185 | PEPIII | { | PRAs7s | 0
-data/zone2_test/P29/IMG_6876_t0152.00s.jpg,P29,1,P33,P22,P22,0.2352,"8MM | dg @souo ' | 6850 | 2 | Ve"" ` | Aaceiane | PRANZS ) | 6 | BAR | M | PERITITG | patarun"
-data/zone2_test/P29/IMG_6879_t0000.00s.jpg,P29,1,P29,nessuna,P29,0.1813,
-data/zone2_test/P29/IMG_6879_t0000.50s.jpg,P29,1,P31,nessuna,P31,0.1529,P7Z
-data/zone2_test/P29/IMG_6879_t0001.00s.jpg,P29,1,P20,nessuna,P20,0.1818,
-data/zone2_test/P29/IMG_6879_t0001.50s.jpg,P29,1,P26,nessuna,P26,0.1532,
-data/zone2_test/P29/IMG_6879_t0002.00s.jpg,P29,1,P20,nessuna,P20,0.158,
-data/zone2_test/P29/IMG_6879_t0002.50s.jpg,P29,1,P23,nessuna,P23,0.1817,6M | 0 | PERITIT
-data/zone2_test/P29/IMG_6879_t0003.00s.jpg,P29,1,P33,nessuna,P33,0.1818,
-data/zone2_test/P29/IMG_6881_t0000.00s.jpg,P29,1,P20,nessuna,P20,0.1679,RDAC | W
+data/zone2_test/P29/IMG_6879_t0000.00s.jpg,P29,1,P29,nessuna,P29,0.1815,
+data/zone2_test/P29/IMG_6879_t0000.50s.jpg,P29,1,P31,nessuna,P31,0.1537,P7Z
+data/zone2_test/P29/IMG_6879_t0001.00s.jpg,P29,1,P22,nessuna,P22,0.1429,
+data/zone2_test/P29/IMG_6881_t0000.00s.jpg,P29,1,P23,nessuna,P23,0.181,RDAC | W
 data/zone2_test/P29/IMG_6881_t0000.50s.jpg,P29,1,P20,nessuna,P20,0.1818,N | 6C025LO
-data/zone2_test/P29/IMG_6881_t0001.00s.jpg,P29,1,P20,nessuna,P20,0.1327,0 | FC0BE
-data/zone2_test/P29/IMG_6881_t0001.50s.jpg,P29,1,P22,P29,P22,0.1756,PEZZA | W
+data/zone2_test/P29/IMG_6881_t0001.00s.jpg,P29,1,P20,nessuna,P20,0.1818,0 | FC0BE
+data/zone2_test/P29/IMG_6881_t0001.50s.jpg,P29,1,P22,P29,P22,0.176,PEZZA | W
 data/zone2_test/P29/IMG_6881_t0002.00s.jpg,P29,1,P29,nessuna,P29,0.1817,1 | N
-data/zone2_test/P29/IMG_6881_t0002.50s.jpg,P29,1,P20,nessuna,P20,0.1818,FC | W | 0I0
-data/zone2_test/P29/IMG_6881_t0003.00s.jpg,P29,1,P20,nessuna,P20,0.1816,Euug
-data/zone2_test/P30/IMG_6879_t0006.00s.jpg,P30,1,P22,nessuna,P22,0.1817,
-data/zone2_test/P30/IMG_6879_t0006.50s.jpg,P30,1,P22,nessuna,P22,0.1764,0
-data/zone2_test/P30/IMG_6879_t0007.00s.jpg,P30,1,P26,nessuna,P26,0.1817,4
-data/zone2_test/P30/IMG_6879_t0007.50s.jpg,P30,1,P20,nessuna,P20,0.1389,4
-data/zone2_test/P30/IMG_6879_t0008.00s.jpg,P30,1,P28,nessuna,P28,0.1779,4
-data/zone2_test/P30/IMG_6879_t0008.50s.jpg,P30,1,P20,nessuna,P20,0.179,ann 
+data/zone2_test/P30/IMG_6879_t0006.50s.jpg,P30,1,P26,nessuna,P26,0.1816,0
+data/zone2_test/P30/IMG_6879_t0007.00s.jpg,P30,1,P26,nessuna,P26,0.1741,4
+data/zone2_test/P30/IMG_6879_t0007.50s.jpg,P30,1,P20,nessuna,P20,0.1606,4
+data/zone2_test/P30/IMG_6879_t0008.00s.jpg,P30,1,P22,nessuna,P22,0.1797,4
+data/zone2_test/P30/IMG_6879_t0008.50s.jpg,P30,1,P20,nessuna,P20,0.1806,ann 
 data/zone2_test/P30/IMG_6879_t0009.00s.jpg,P30,1,P23,nessuna,P23,0.1818,6
 data/zone2_test/P30/IMG_6879_t0009.50s.jpg,P30,1,P29,nessuna,P29,0.1817,4
-data/zone2_test/P30/IMG_6879_t0010.00s.jpg,P30,1,P20,nessuna,P20,0.14,Ru? | 4 | aca | 6 | 0688s
-data/zone2_test/P30/IMG_6879_t0010.50s.jpg,P30,1,P20,nessuna,P20,0.1782,1 | V | Jro | 068Ss
-data/zone2_test/P30/IMG_6879_t0011.00s.jpg,P30,1,P31,nessuna,P31,0.1787,8? | 1ce | 05 | 06884 | EMy
-data/zone2_test/P30/IMG_6879_t0011.50s.jpg,P30,1,P31,nessuna,P31,0.1754,RUR | Lor | aico | FILM | 05 | 068Ss | ACADEMY
-data/zone2_test/P30/IMG_6879_t0012.00s.jpg,P30,1,P20,nessuna,P20,0.1716,2 / | 4 | 5 | oscy
+data/zone2_test/P33/IMG_6876_t0149.00s.jpg,P33,1,P31,nessuna,P31,0.1307,
+data/zone2_test/P33/IMG_6876_t0149.50s.jpg,P33,1,P33,nessuna,P33,0.1818,
+data/zone2_test/P33/IMG_6876_t0150.00s.jpg,P33,1,P33,nessuna,P33,0.1818,85 | 0 | a
+data/zone2_test/P33/IMG_6876_t0150.50s.jpg,P33,1,P33,nessuna,P33,0.1818,Ils | MM | 0 | Cank | 6 | PRasis
+data/zone2_test/P33/IMG_6876_t0151.00s.jpg,P33,1,P31,nessuna,P31,0.1506,6 | MAM} | 2 | Caakk | 6 | PRASZ | 0
+data/zone2_test/P33/IMG_6876_t0151.50s.jpg,P33,1,P23,P22,P22,0.1887,Bar | MMMN | 66 Quets | 185 | PEPIII | { | PRAs7s | 0
+data/zone2_test/P33/IMG_6876_t0152.00s.jpg,P33,1,P33,P22,P22,0.2352,"8MM | dg @souo ' | 6850 | 2 | Ve"" ` | Aaceiane | PRANZS ) | 6 | BAR | M | PERITITG | patarun"
+data/zone2_test/P33/IMG_6879_t0002.00s.jpg,P33,1,P22,nessuna,P22,0.1781,
+data/zone2_test/P33/IMG_6879_t0002.50s.jpg,P33,1,P23,nessuna,P23,0.1817,6M | 0 | PERITIT
 data/zone2_test/P33/IMG_6879_t0003.00s.jpg,P33,1,P33,nessuna,P33,0.1818,
 data/zone2_test/P33/IMG_6879_t0003.50s.jpg,P33,1,P33,P22,P22,0.2205,"Bar | do @spodo  | 76850 | 0 | PERITIN | Drw  | Kustnci  | PRANZG | ARC | V | IMUMMA | "" | 'i"""
 data/zone2_test/P33/IMG_6879_t0004.00s.jpg,P33,1,P33,P22,P22,0.2653,"""no | do | 76850 | APERITIVO | Drink | Rustici misti | Ananae | PRANZO | SSbaci | BAR | COORhn | @nporbo  | cmatw€   t/ | F | patatine"
 data/zone2_test/P33/IMG_6879_t0004.50s.jpg,P33,1,P33,P22,P22,0.2657,do | Cno | (8350 | APERITIVO | (atwononua | Wifi | Drink | Rustici | 5.00 | GANZO | AQnRs | sSbracin | BAR | CoCRthh | Qspewto  | chpevitincta | 0 | misti | patatine
 data/zone2_test/P33/IMG_6879_t0005.00s.jpg,P33,1,P33,nessuna,P33,0.1818,VO | isti | ne | 0
-data/zone2_test/P33/IMG_6879_t0005.50s.jpg,P33,1,P33,nessuna,P33,0.1733,0
-data/zone2_test/P33/IMG_6879_t0006.00s.jpg,P33,1,P22,nessuna,P22,0.1817,
-data/zone2_unknown/AD/IMG_6876_t0124.00s.jpg,AD,0,P20,nessuna,P20,0.1818,
-data/zone2_unknown/AD/IMG_6876_t0124.50s.jpg,AD,0,P20,P29,P20,0.1675,Pne | Pizza Marghcrua
-data/zone2_unknown/AD/IMG_6876_t0125.00s.jpg,AD,0,P20,nessuna,P20,0.1555,M
-data/zone2_unknown/AD/IMG_6876_t0125.50s.jpg,AD,0,P27,nessuna,P27,0.1789,Unl | 4
-data/zone2_unknown/AD/IMG_6876_t0126.00s.jpg,AD,0,P20,nessuna,P20,0.1796,
-data/zone2_unknown/AD/IMG_6876_t0126.50s.jpg,AD,0,P26,P29,P26,0.1727,"PZAUIQUE | Pizza Margheritara | W | 807"""
+data/zone2_test/P33/IMG_6879_t0005.50s.jpg,P33,1,P33,nessuna,P33,0.1805,0
+data/zone2_unknown/AD/IMG_6876_t0125.00s.jpg,AD,0,P26,nessuna,P26,0.1815,M
+data/zone2_unknown/AD/IMG_6876_t0125.50s.jpg,AD,0,P26,nessuna,P26,0.1816,Unl | 4
+data/zone2_unknown/AD/IMG_6876_t0126.00s.jpg,AD,0,P26,nessuna,P26,0.1792,
+data/zone2_unknown/AD/IMG_6876_t0126.50s.jpg,AD,0,P26,P29,P26,0.1729,"PZAUIQUE | Pizza Margheritara | W | 807"""
 data/zone2_unknown/AD/IMG_6876_t0127.00s.jpg,AD,0,P26,P29,P30,0.1768,PZZACIIQUE | Pizza Margheritaia | 5 | Va? Iopocnre | 18 / A 20 | YML | F | Ale
 data/zone2_unknown/AD/IMG_6876_t0127.50s.jpg,AD,0,P26,P29,P29,0.2027,PZZACHOE | Pizza Margherutaia | Ualeococralekeeizg | Roina | In
-data/zone2_unknown/AD/IMG_6876_t0128.00s.jpg,AD,0,P26,nessuna,P26,0.1804,Pf | € | T | I
+data/zone2_unknown/AD/IMG_6876_t0128.00s.jpg,AD,0,P26,nessuna,P26,0.1817,Pf | € | T | I
 data/zone2_unknown/AD/IMG_6876_t0128.50s.jpg,AD,0,P26,P29,P29,0.236,10-5 | PIZZACINQUE | Pizza Margheritain | Hfqua | 0 Coca ColaiC Birca | 5e | Vlale Iepocrate 118/120 | Roma | I | 0 | T
-data/zone2_unknown/AD/IMG_6876_t0129.00s.jpg,AD,0,P20,nessuna,P20,0.1478,50
-data/zone2_unknown/AD/IMG_6876_t0129.50s.jpg,AD,0,P27,nessuna,P27,0.1804,We | (uhoru Vni | 56 | Ulnle Iuuoctote | 17o | 186/1141 | Vad | Vud | 'Matrheuaay | 1n/ | Cav | lu
-data/zone2_unknown/AD/IMG_6876_t0130.00s.jpg,AD,0,P27,nessuna,P27,0.1817,6e | @7 | Vola | Ju
-data/zone2_unknown/P21/IMG_6876_t0012.00s.jpg,P21,0,P28,P20,P28,0.1786,"Cafe """
-data/zone2_unknown/P21/IMG_6876_t0012.50s.jpg,P21,0,P28,nessuna,P28,0.1818,2 - | Vlc | Cfe
-data/zone2_unknown/P21/IMG_6876_t0013.00s.jpg,P21,0,P28,P20,P20,0.3589,T2lio | Cffe
-data/zone2_unknown/P21/IMG_6876_t0013.50s.jpg,P21,0,P20,P20,P20,0.4299,Caffe
-data/zone2_unknown/P21/IMG_6876_t0014.00s.jpg,P21,0,P20,P20,P20,0.3344,Cffe
-data/zone2_unknown/P21/IMG_6876_t0014.50s.jpg,P21,0,P28,nessuna,P28,0.1769,Cend | 2
-data/zone2_unknown/P21/IMG_6876_t0015.00s.jpg,P21,0,P28,nessuna,P28,0.1789,
-data/zone2_unknown/P21/IMG_6876_t0015.50s.jpg,P21,0,P28,nessuna,P28,0.1815,LBREII| | Cfe
-data/zone2_unknown/P21/IMG_6876_t0016.00s.jpg,P21,0,P28,nessuna,P28,0.1817,Cfe | 6s
-data/zone2_unknown/P21/IMG_6876_t0016.50s.jpg,P21,0,P28,nessuna,P28,0.1814,
-data/zone2_unknown/P21/IMG_6876_t0017.00s.jpg,P21,0,P28,P20,P20,0.3374,LBBEZD ( | 1n | Cffe | 1990 | BAr | ProMo | Voren
-data/zone2_unknown/P21/IMG_6876_t0017.50s.jpg,P21,0,P28,P20,P20,0.4082,LIBREII | 1/5 / Rsi 1ai ( | Caffe | Bar
-data/zone2_unknown/P21/IMG_6876_t0018.00s.jpg,P21,0,P28,P20,P20,0.3947,LIBREIIA | 1 | Caffe | Bar | ubrerua
-data/zone2_unknown/P21/IMG_6876_t0018.50s.jpg,P21,0,P28,P20,P20,0.2749,LBRERL | 1/1/ RSi7 6// | | Caffe | Bar
-data/zone2_unknown/P21/IMG_6876_t0019.00s.jpg,P21,0,P28,P20,P20,0.3327,1BAEIZ ! | 1 | Caffe _ | Bar | Voreria
-data/zone2_unknown/P21/IMG_6876_t0019.50s.jpg,P21,0,P28,nessuna,P28,0.1818,Nnnns | 5 | M | IBREBLL
-data/zone2_unknown/P21/IMG_6876_t0020.00s.jpg,P21,0,P20,nessuna,P20,0.1561,4 | (95
-data/zone2_unknown/P21/IMG_6876_t0020.50s.jpg,P21,0,P20,nessuna,P20,0.1471,
-data/zone2_unknown/P21/IMG_6876_t0021.00s.jpg,P21,0,P28,nessuna,P28,0.1818,8 | 49199 | Vorer | 1
+data/zone2_unknown/AD/IMG_6876_t0129.00s.jpg,AD,0,P22,nessuna,P22,0.1608,50
+data/zone2_unknown/AD/IMG_6876_t0129.50s.jpg,AD,0,P27,nessuna,P27,0.1585,We | (uhoru Vni | 56 | Ulnle Iuuoctote | 17o | 186/1141 | Vad | Vud | 'Matrheuaay | 1n/ | Cav | lu
+data/zone2_unknown/AD/IMG_6876_t0130.00s.jpg,AD,0,P26,nessuna,P26,0.1578,6e | @7 | Vola | Ju
