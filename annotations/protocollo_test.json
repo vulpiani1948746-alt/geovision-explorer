@@ -1,0 +1,122 @@
+{
+ "scritto": "2026-12-14 12:15",
+ "metodo": "annotations/metodo_congelato.json",
+ "scenari": {
+  "A - negozi noti": "database = zona 1 + locali annotati di giorno; test = video di sera",
+  "B - strada mai vista": "database = sola zona 1; test = tutti i video"
+ },
+ "misura_principale": "scenario A, IBRIDO CONGELATO: locali annotati e annunciati almeno una volta nel video; nomi annunciati non annotati in quel video",
+ "misura_severa": "annuncio entro 3 s dal tratto annotato",
+ "nomi_non_annotati": "contano come sbagliati; si ricontrollano a mano e si riporta anche il conteggio corretto",
+ "posizione": "percorso detto da chi ha filmato + mappa; non usa i secondi annotati. IMG_7003 e IMG_6958 a 1,2 m/s; IMG_0005 a velocità costante fino a piazza Bologna; altri video: GPS di partenza",
+ "percorsi": {
+  "IMG_7003": {
+   "pts": [
+    [
+     41.9091,
+     12.5204
+    ],
+    [
+     41.90926,
+     12.52105
+    ],
+    [
+     41.90928,
+     12.52133
+    ],
+    [
+     41.90924,
+     12.5216
+    ],
+    [
+     41.90876,
+     12.5234
+    ],
+    [
+     41.9087,
+     12.52363
+    ]
+   ],
+   "speed": 1.2
+  },
+  "IMG_6958": {
+   "pts": [
+    [
+     41.9091,
+     12.5214
+    ],
+    [
+     41.90924,
+     12.5216
+    ],
+    [
+     41.90876,
+     12.5234
+    ],
+    [
+     41.9087,
+     12.52363
+    ]
+   ],
+   "speed": 1.2
+  },
+  "IMG_0005": {
+   "pts": [
+    [
+     41.9097,
+     12.521
+    ],
+    [
+     41.91168,
+     12.52086
+    ],
+    [
+     41.91324,
+     12.52072
+    ]
+   ],
+   "speed": null
+  }
+ },
+ "max_fotogrammi_riferimento": 50,
+ "locali_sera": [
+  "Colette",
+  "Feffo's bar",
+  "Furia",
+  "Gnam Gnam",
+  "La Piadineria",
+  "Lino",
+  "Matrem Bakery",
+  "Mr chan",
+  "Piadineria",
+  "Stendal Bar",
+  "Sushi Lab",
+  "formaggio"
+ ],
+ "nel_database": [
+  "Colette",
+  "Furia",
+  "Gnam Gnam",
+  "La Piadineria",
+  "Lino",
+  "Matrem Bakery",
+  "Mr chan",
+  "Piadineria",
+  "Stendal Bar",
+  "Sushi Lab"
+ ],
+ "in_mappa": [
+  "Colette",
+  "Feffo's bar",
+  "La Piadineria",
+  "Matrem Bakery",
+  "Stendal Bar",
+  "Sushi Lab"
+ ],
+ "impronte": {
+  "annotations/piazza_bologna_gt.csv": "daeba17aa66001b6",
+  "annotations/piazza_bologna_gt_2.csv": "0ea256718c316afb",
+  "geovision_sealed.py": "89023fe6e2da7838",
+  "annotations/metodo_congelato.json": "68aacb132fec4b70"
+ }
+}

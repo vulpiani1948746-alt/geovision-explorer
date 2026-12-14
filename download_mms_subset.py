@@ -42,11 +42,14 @@ def main() -> None:
                 dest.write_bytes(f.read())
             counts[parts[1]] = counts.get(parts[1], 0) + 1
 
+    
     if not args.keep_archive:
-        archive.unlink()
-        archive.parent.rmdir()
-    print(f"Estratte {sum(counts.values())} immagini da {len(counts)} luoghi in {out}")
+        archive.unlink(missing_ok=True)
 
+    print(
+        f"Estratte {sum(counts.values())} immagini "
+        f"da {len(counts)} luoghi in {out}"
+    )
 
 if __name__ == "__main__":
     main()

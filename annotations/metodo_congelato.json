@@ -1,0 +1,48 @@
+{
+ "data": "2026-12-12 14:07",
+ "note": "Controllo GPS tenuto: deciso dal gruppo il 12/12/2026, prima di guardare i fotogrammi di Piazza Bologna.",
+ "parametri": {
+  "regola": "ibrido (prima il database, poi la mappa)",
+  "ocr_mappa": "clahe",
+  "filtro": {
+   "keep": 0.95,
+   "gruppi_addestramento": [
+    "zona1",
+    "esquilino_sanlorenzo",
+    "via_ariosto",
+    "zona2"
+   ]
+  },
+  "controllo_gps_m": 60.0,
+  "annuncio": {
+   "finestra": 4,
+   "voti_minimi": 2,
+   "pausa_s": 15.0
+  },
+  "raggio_candidati_osm_m": 250,
+  "passo_fotogrammi_s": 0.5
+ },
+ "confronto_nomi": {
+  "min_conf": 0.2,
+  "token_sim": 80,
+  "token_sim_short": 90,
+  "generic_names_by_text": false,
+  "sigma_m": 50.0,
+  "w_dist": 0.6,
+  "tau": 0.5,
+  "window": 4,
+  "min_votes": 2,
+  "cooldown_s": 15.0
+ },
+ "impronte": {
+  "geovision_hybrid.py": "a7915739c42e956f",
+  "geovision_openworld.py": "a07f18a86270168e",
+  "geovision_read.py": "ac34415b1d402601",
+  "geovision_signs.py": "cc47935e0c33d2e4",
+  "geovision_engine.py": "ca3d4f564c442999",
+  "geovision_experiments.py": "a5a24321511c674d",
+  "annotations/sign_labels.csv": "09f5ec372e7c34f4",
+  "results/advanced_demo/models/fusion.joblib": "c0ea70cdf4c4e5bf",
+  "results/advanced_demo/models/openset.joblib": "5b80ccc66a263bea"
+ }
+}
