@@ -1,0 +1,9 @@
+metodo,giorno R@1,giorno R@5,sera R@1,sera R@5,sera: nome sbagliato (%),sconosciuti: nome detto (%),testo usato (%)
+A  solo visivo (CLIP+DINOv2),82.5,97.5,84.9,95.7,15.1,100.0,0.0
+A' solo visivo (DINOv2),67.8,86.8,74.6,93.6,25.4,100.0,0.0
+"B1 TextInPlace, filtro cifre",78.0,97.2,83.9,95.7,16.1,100.0,20.3
+"B2 TextInPlace, senza filtro",83.0,99.2,84.3,95.7,15.7,100.0,51.5
+"C1 nostra: parole, approssimato",93.8,99.8,85.6,95.7,14.4,100.0,60.8
+C2 nostra: parole contro nomi,92.0,99.2,87.0,95.7,13.0,100.0,56.8
+D  nostra fusione adattiva,97.0,99.5,85.6,97.0,14.4,100.0,0.0
+E  sistema (fusione + media + sconosciuto),81.2,,57.9,,0.0,0.0,0.0

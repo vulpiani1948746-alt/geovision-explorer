@@ -1,0 +1,4 @@
+variante,lovo_top1,soglia,auroc_oof,sera: fusione R@1,sera: nome giusto,sera: nome sbagliato,sconosciuti: nome detto
+CLIP + DINOv2,0.97,0.7018,0.888,85.3,60.2,0.0,0.0
+BoQ + DINOv2,0.995,0.8528,0.931,89.0,62.5,0.0,0.0
+solo BoQ,1.0,0.8243,0.95,89.0,63.9,0.0,0.0

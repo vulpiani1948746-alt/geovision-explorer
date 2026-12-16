@@ -15,3 +15,8 @@ results/*
 # Sistema
 .DS_Store
 .ipynb_checkpoints/
+
+# Esperimenti TextInPlace / BoQ / SALAD: solo le tabelle (niente immagini, OCR grezzo, descrittori)
+!results/textinplace/
+results/textinplace/*
+!results/textinplace/*.csv
