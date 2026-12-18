@@ -1,0 +1,11 @@
+insieme,metodo,7. corregge,6. peggiora,saldo,video con correzioni,video con peggioramenti,R@1 %
+giorno,B1 TextInPlace cifre,10,36,-26,3,11,76.0
+giorno,B2 TextInPlace senza filtro,27,26,1,5,12,82.8
+giorno,C1 parole approssimate,51,5,46,5,3,94.0
+giorno,C2 parole contro nomi,43,5,38,5,3,92.0
+giorno,fusione,59,4,55,6,2,96.2
+sera,B1 TextInPlace cifre,0,4,-4,0,2,83.6
+sera,B2 TextInPlace senza filtro,1,5,-4,1,2,83.6
+sera,C1 parole approssimate,4,2,2,3,2,85.6
+sera,C2 parole contro nomi,8,2,6,4,1,87.0
+sera,fusione,14,12,2,6,3,85.6

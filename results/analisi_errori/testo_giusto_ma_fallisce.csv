@@ -1,0 +1,7 @@
+insieme,metodo,parola giusta letta,locale comunque sbagliato,nessuna foto giusta tra le 10,foto giusta senza la parola leggibile,"parola anche nel riferimento, ma vince un altro"
+giorno,B2 TextInPlace senza filtro,189,24,0,0,24
+giorno,C1 parole approssimate,189,1,0,0,1
+giorno,C2 parole contro nomi,189,0,0,0,0
+sera,B2 TextInPlace senza filtro,64,6,1,0,5
+sera,C1 parole approssimate,64,2,1,0,1
+sera,C2 parole contro nomi,64,1,1,0,0

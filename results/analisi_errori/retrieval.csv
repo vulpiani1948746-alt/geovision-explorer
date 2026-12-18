@@ -1,0 +1,9 @@
+insieme,metodo,immagini,primo,2. nei primi 5 ma non primo,1. fuori dai primi 5,R@1 %,R@5 %
+giorno,CLIP,400,333.0,57.0,10,83.2,97.5
+giorno,DINOv2,400,271.0,76.0,53,67.8,86.8
+giorno,CLIP + DINOv2 (A),400,330.0,60.0,10,82.5,97.5
+giorno,candidati del sistema (CLIP5 + DINOv2 5 + OCR1),400,,,1,,99.8
+sera,CLIP,299,217.0,60.0,22,72.6,92.6
+sera,DINOv2,299,223.0,57.0,19,74.6,93.6
+sera,CLIP + DINOv2 (A),299,254.0,32.0,13,84.9,95.7
+sera,candidati del sistema (CLIP5 + DINOv2 5 + OCR1),299,,,2,,99.3

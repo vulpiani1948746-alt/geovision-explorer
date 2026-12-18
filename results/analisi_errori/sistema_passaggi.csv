@@ -1,0 +1,61 @@
+scenario,video,luce,locale,nome,nel database,su OSM,fotogrammi,fot. etichetta giusta,fot. scelta giusta del database,fot. letto dalla mappa,primo fotogramma giusto (s),annuncio (s),esito
+noto,IMG_9019,giorno,P01,Calzedonia,False,True,23,1,0,1,7.51,,"9. riconosciuto in qualche fotogramma, mai annunciato (stabilizzazione)"
+noto,IMG_9020,giorno,P02,Bar Gelateria,True,False,31,22,30,0,3.0,4.0,ok: annunciato
+tolto,IMG_9020,giorno,P02,Bar Gelateria,False,False,31,0,0,0,,,10. non nel database e non su OpenStreetMap
+noto,IMG_9022,giorno,P03,Kebabone,True,True,40,38,40,29,0.0,0.5,ok: annunciato
+tolto,IMG_9022,giorno,P03,Kebabone,False,True,40,29,0,29,0.0,0.5,ok: annunciato
+noto,IMG_9026,giorno,P04,Pezzotti (Bar Gelateria),True,True,13,9,13,6,0.0,0.5,ok: annunciato
+tolto,IMG_9026,giorno,P04,Pezzotti (Bar Gelateria),False,True,13,6,0,6,0.0,0.5,ok: annunciato
+noto,IMG_9029,giorno,P06,A Casa di Ale,True,False,35,34,35,0,0.0,0.5,ok: annunciato
+tolto,IMG_9029,giorno,P06,A Casa di Ale,False,False,35,0,0,0,,,10. non nel database e non su OpenStreetMap
+noto,IMG_9032,giorno,P07,Il Fagottino,True,False,38,25,38,0,0.5,1.0,ok: annunciato
+tolto,IMG_9032,giorno,P07,Il Fagottino,False,False,38,0,0,0,,,10. non nel database e non su OpenStreetMap
+noto,IMG_9037,giorno,P08,Pizza Light,True,False,47,44,47,0,0.5,2.0,ok: annunciato
+tolto,IMG_9037,giorno,P08,Pizza Light,False,False,47,0,0,0,,,10. non nel database e non su OpenStreetMap
+noto,IMG_9041,giorno,P10,Pane & Vino Alimentari,True,True,55,25,28,0,0.0,0.5,ok: annunciato
+noto,IMG_9041,giorno,P11,Professione Casa,True,False,55,15,16,0,14.51,15.01,ok: annunciato
+noto,IMG_9041,giorno,P12,Garden Bar,True,True,55,11,11,13,22.02,22.52,ok: annunciato
+noto,IMG_9047,giorno,P13,Osteria degli Ubertini,True,True,39,23,37,4,8.01,8.51,ok: annunciato
+tolto,IMG_9047,giorno,P13,Osteria degli Ubertini,False,True,39,4,0,4,8.01,8.51,ok: annunciato
+noto,IMG_9048,giorno,P13,Osteria degli Ubertini,True,True,12,12,12,0,0.0,0.5,ok: annunciato
+tolto,IMG_9048,giorno,P13,Osteria degli Ubertini,False,True,12,0,0,0,,,"su OpenStreetMap, ma il nome non viene mai letto"
+noto,IMG_9052,giorno,P14,California Cookhouse,True,False,26,25,26,0,0.5,1.0,ok: annunciato
+tolto,IMG_9052,giorno,P14,California Cookhouse,False,False,26,0,0,0,,,10. non nel database e non su OpenStreetMap
+noto,IMG_9053,giorno,P14,California Cookhouse,True,False,12,12,12,0,0.0,0.5,ok: annunciato
+tolto,IMG_9053,giorno,P14,California Cookhouse,False,False,12,0,0,0,,,10. non nel database e non su OpenStreetMap
+noto,IMG_9058,giorno,P15,Pinsa & Fantasia,True,False,31,31,31,0,0.0,0.5,ok: annunciato
+tolto,IMG_9058,giorno,P15,Pinsa & Fantasia,False,False,31,0,0,0,,,10. non nel database e non su OpenStreetMap
+noto,IMG_9066,giorno,P17,Bonellino,True,False,35,27,35,0,0.0,0.5,ok: annunciato
+tolto,IMG_9066,giorno,P17,Bonellino,False,False,35,0,0,0,,,10. non nel database e non su OpenStreetMap
+noto,IMG_9072,giorno,P18,Il Cannolo Siciliano,True,True,22,15,17,0,3.5,4.0,ok: annunciato
+tolto,IMG_9072,giorno,P18,Il Cannolo Siciliano,False,True,22,0,0,0,,,"su OpenStreetMap, ma il nome non viene mai letto"
+noto,IMG_9076,giorno,P19,Corsetti Gastronomia,True,True,11,9,11,3,1.0,1.5,ok: annunciato
+tolto,IMG_9076,giorno,P19,Corsetti Gastronomia,False,True,11,3,0,3,4.0,4.5,ok: annunciato
+noto,IMG_9077,giorno,P19,Corsetti Gastronomia,True,True,8,8,8,3,0.0,0.5,ok: annunciato
+tolto,IMG_9077,giorno,P19,Corsetti Gastronomia,False,True,8,3,0,3,1.5,3.0,ok: annunciato
+noto,IMG_9102,sera,P19,Corsetti Gastronomia,True,True,29,6,15,4,5.01,6.01,ok: annunciato
+tolto,IMG_9102,sera,P19,Corsetti Gastronomia,False,True,29,4,0,4,6.51,9.02,ok: annunciato
+noto,IMG_9104,sera,P18,Il Cannolo Siciliano,True,True,28,9,18,0,4.51,5.01,ok: annunciato
+tolto,IMG_9104,sera,P18,Il Cannolo Siciliano,False,True,28,0,0,0,,,"su OpenStreetMap, ma il nome non viene mai letto"
+noto,IMG_9107,sera,P17,Bonellino,True,False,17,3,17,0,5.51,6.01,ok: annunciato
+tolto,IMG_9107,sera,P17,Bonellino,False,False,17,0,0,0,,,10. non nel database e non su OpenStreetMap
+noto,IMG_9108,sera,P01,Calzedonia,False,True,18,0,0,0,,,"su OpenStreetMap, ma il nome non viene mai letto"
+noto,IMG_9109,sera,P02,Bar Gelateria,True,False,13,7,13,0,0.0,0.5,ok: annunciato
+tolto,IMG_9109,sera,P02,Bar Gelateria,False,False,13,0,0,0,,,10. non nel database e non su OpenStreetMap
+noto,IMG_9111,sera,P03,Kebabone,True,True,32,32,32,16,0.0,0.5,ok: annunciato
+tolto,IMG_9111,sera,P03,Kebabone,False,True,32,16,0,16,0.0,2.5,ok: annunciato
+noto,IMG_9115,sera,P04,Pezzotti (Bar Gelateria),True,True,42,20,32,0,0.5,2.0,ok: annunciato
+tolto,IMG_9115,sera,P04,Pezzotti (Bar Gelateria),False,True,42,0,0,0,,,"su OpenStreetMap, ma il nome non viene mai letto"
+noto,IMG_9121,sera,P06,A Casa di Ale,True,False,49,25,44,0,11.52,12.52,ok: annunciato
+tolto,IMG_9121,sera,P06,A Casa di Ale,False,False,49,0,0,0,,,10. non nel database e non su OpenStreetMap
+noto,IMG_9125,sera,P08,Pizza Light,True,False,13,13,13,0,0.0,0.5,ok: annunciato
+tolto,IMG_9125,sera,P08,Pizza Light,False,False,13,0,0,0,,,10. non nel database e non su OpenStreetMap
+noto,IMG_9127,sera,P08,Pizza Light,True,False,19,16,19,0,1.5,2.0,ok: annunciato
+tolto,IMG_9127,sera,P08,Pizza Light,False,False,19,0,0,0,,,10. non nel database e non su OpenStreetMap
+noto,IMG_9128,sera,P09,Onoranze Funebri Fabozzi,False,False,30,0,0,0,,,10. non nel database e non su OpenStreetMap
+noto,IMG_9130,sera,P10,Pane & Vino Alimentari,True,True,47,11,16,0,0.0,0.5,ok: annunciato
+noto,IMG_9130,sera,P12,Garden Bar,True,True,47,22,23,22,10.0,10.5,ok: annunciato
+noto,IMG_9133,sera,P13,Osteria degli Ubertini,True,True,35,26,35,11,1.0,4.51,ok: annunciato
+tolto,IMG_9133,sera,P13,Osteria degli Ubertini,False,True,35,11,0,11,8.52,9.02,ok: annunciato
+noto,IMG_9138,sera,P14,California Cookhouse,True,False,12,4,12,0,0.0,0.5,ok: annunciato
+noto,IMG_9138,sera,P15,Pinsa & Fantasia,True,False,12,0,0,0,,,database: mai scelto il locale giusto

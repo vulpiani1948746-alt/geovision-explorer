@@ -1,0 +1,11 @@
+testo,immagini,%,insieme,controllo_insegna_a_caso
+0 nessuna parola letta,21,5.2,giorno,21.0
+1 letto altro,106,26.5,giorno,336.0
+"2 quasi giusta (0,6-0,8)",19,4.8,giorno,28.0
+3 solo parola generica giusta,65,16.2,giorno,15.0
+4 parola distintiva giusta,189,47.2,giorno,
+0 nessuna parola letta,80,26.8,sera,80.0
+1 letto altro,61,20.4,sera,201.0
+"2 quasi giusta (0,6-0,8)",19,6.4,sera,12.0
+3 solo parola generica giusta,75,25.1,sera,6.0
+4 parola distintiva giusta,64,21.4,sera,

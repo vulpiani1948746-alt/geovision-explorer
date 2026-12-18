@@ -1,0 +1,13 @@
+scenario,luce,esito,passaggi
+noto,giorno,"9. riconosciuto in qualche fotogramma, mai annunciato (stabilizzazione)",1
+noto,giorno,ok: annunciato,18
+noto,sera,10. non nel database e non su OpenStreetMap,1
+noto,sera,database: mai scelto il locale giusto,1
+noto,sera,ok: annunciato,13
+noto,sera,"su OpenStreetMap, ma il nome non viene mai letto",1
+tolto,giorno,10. non nel database e non su OpenStreetMap,8
+tolto,giorno,ok: annunciato,5
+tolto,giorno,"su OpenStreetMap, ma il nome non viene mai letto",2
+tolto,sera,10. non nel database e non su OpenStreetMap,5
+tolto,sera,ok: annunciato,3
+tolto,sera,"su OpenStreetMap, ma il nome non viene mai letto",2
