@@ -1,0 +1,9 @@
+insieme,metodo,rapporto,coppie valide: giusto (mediana),coppie valide: sbagliato (mediana),inlier giusto (mediana),inlier sbagliato (mediana),AUC,giusti sopra il 99% degli sbagliati (%),solo geometria: primo giusto (%)
+giorno,SIFT,0.65,28.0,5.0,17.0,0.0,0.912,62.2,80.0
+giorno,SIFT,0.75,67.0,24.0,28.0,6.0,0.895,51.4,73.8
+giorno,ORB,0.75,29.0,12.0,12.0,5.0,0.881,59.9,75.2
+giorno,ORB,0.8,63.0,38.0,17.0,7.0,0.884,63.4,76.8
+sera,SIFT,0.65,8.0,6.0,4.0,0.0,0.675,25.6,39.8
+sera,SIFT,0.75,32.0,28.0,8.0,7.0,0.64,21.2,37.1
+sera,ORB,0.75,17.0,15.0,6.0,5.0,0.622,15.2,33.8
+sera,ORB,0.8,47.0,43.0,8.0,7.0,0.624,15.2,32.1

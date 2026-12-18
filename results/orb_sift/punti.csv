@@ -1,0 +1,9 @@
+insieme,metodo,punti (mediana),punti (minimo),immagini al tetto di 2000 (%)
+foto di riferimento,ORB,2000.0,2000,100
+foto di riferimento,SIFT,2000.0,2000,100
+giorno,ORB,2000.0,2000,100
+giorno,SIFT,2000.0,1894,100
+sera,ORB,2000.0,2000,100
+sera,SIFT,2000.0,1331,87
+sera_sconosciuti,ORB,2000.0,2000,100
+sera_sconosciuti,SIFT,2000.0,1955,98

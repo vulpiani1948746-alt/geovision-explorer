@@ -213,6 +213,29 @@ Codice: `geovision_engine.py` (motore), `geovision_experiments.py` (addestrament
 `geovision_render.py` (video), `run_advanced_demo.py`, `webcam_demo.py`. Uscite in `results/advanced_demo/`
 (non versionata: i modelli si ricostruiscono da soli in circa 1 minuto se mancano).
 
+## Analisi degli errori, testo e ORB contro SIFT (notebook 11)
+
+`11_analisi_errori.ipynb` raccoglie le analisi fatte **dopo** il congelamento, solo sulla zona 1. Il sistema congelato
+non cambia e Piazza Bologna non viene letta.
+
+**Per leggere i risultati** basta aprire il notebook ed eseguire tutte le celle: usa tabelle e grafici già presenti nel
+repository, senza video né modelli. Spunti per relazione e slide: `results/analisi_errori/NOTE_relazione_e_slide.md`.
+
+**Per rifare i calcoli** servono anche i dati e le cache locali (`data/`, `results/open_world/cache/`,
+`results/advanced_demo/`), che non sono su GitHub. I comandi, in ordine, sono nella prima cella del notebook.
+
+| Script | Che cosa fa | Tabelle |
+|---|---|---|
+| `geovision_text_ocr.py`, `geovision_errors_data.py` | letture delle foto e punteggi comuni | cache locali |
+| `geovision_errors.py`, `geovision_errors_visual.py` | analisi degli errori e controllo a occhio | `results/analisi_errori/` |
+| `geovision_text_analysis.py` | riordino ispirato a TextInPlace | `results/testo_riferimenti/` |
+| `geovision_orb.py` | ORB contro SIFT | `results/orb_sift/` |
+| `geovision_data_conditions.py` | dati disponibili per il metric learning | `results/fase_E/` |
+| `geovision_errors_figures.py` | grafici | `results/analisi_errori/figure/` |
+
+`annotations/controllo_visivo_testo.csv` è stato compilato da Claude: **va ricontrollato a mano** prima di citarlo.
+Fotogrammi, esempi e tavole mostrano passanti e targhe: restano sul computer, mai su GitHub (repository pubblico).
+
 ## Struttura
 
 ```

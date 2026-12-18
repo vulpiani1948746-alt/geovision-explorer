@@ -1,0 +1,11 @@
+variante,K immagini,giorno R@1 %,sera R@1 %
+"formula del paper, senza filtro",5,83.0,84.6
+"formula del paper, senza filtro",10,82.8,83.6
+"formula del paper, senza filtro",20,78.0,81.9
+"formula del paper, senza filtro",50,74.8,77.6
+"formula del paper, senza filtro",100,74.8,75.3
+parole approssimate (C1),5,90.5,86.0
+parole approssimate (C1),10,94.0,85.6
+parole approssimate (C1),20,93.8,86.6
+parole approssimate (C1),50,93.0,85.6
+parole approssimate (C1),100,93.0,82.3

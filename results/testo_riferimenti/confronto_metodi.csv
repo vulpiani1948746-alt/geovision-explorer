@@ -1,0 +1,7 @@
+metodo,giorno R@1 % (qui),giorno R@1 % (compagne),giorno IC95 contro A,sera R@1 % (qui),sera R@1 % (compagne),sera IC95 contro A,nota di protocollo
+A visivo CLIP+DINOv2,82.5,82.5,[+0.0; +0.0],84.9,84.9,[+0.0; +0.0],nessun testo
+"B1 TextInPlace, filtro cifre",76.0,78.0,[-11.9; -0.2],83.6,83.9,[-3.5; -0.3],"formula e filtro del paper; lettore, ramo visivo e K diversi"
+"B2 TextInPlace, senza filtro",82.8,83.0,[-7.6; +11.4],83.6,84.3,[-3.9; +0.4],"formula del paper, filtro tolto"
+C1 parole approssimate,94.0,93.8,[+1.0; +26.1],85.6,85.6,[+0.0; +2.0],"nostra variante, stesse informazioni di B"
+C2 parole contro nomi,92.0,92.0,[-0.8; +23.6],87.0,87.0,[+0.3; +5.2],usa i NOMI scritti a mano (informazione in più)
+D fusione adattiva,96.2,97.0,[+1.9; +30.2],85.6,85.6,[-3.8; +7.0],addestrata sul giorno (giorno = LOVO); usa nomi e SIFT

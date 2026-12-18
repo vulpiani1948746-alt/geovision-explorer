@@ -20,3 +20,19 @@ results/*
 !results/textinplace/
 results/textinplace/*
 !results/textinplace/*.csv
+
+# Analisi degli errori, testo, ORB (notebook 11): solo tabelle e grafici senza fotogrammi
+!results/analisi_errori/
+results/analisi_errori/*
+!results/analisi_errori/*.csv
+!results/analisi_errori/figure/
+!results/analisi_errori/NOTE_relazione_e_slide.md
+!results/testo_riferimenti/
+results/testo_riferimenti/*
+!results/testo_riferimenti/*.csv
+!results/orb_sift/
+results/orb_sift/*
+!results/orb_sift/*.csv
+!results/fase_E/
+results/fase_E/*
+!results/fase_E/*.csv

@@ -1,0 +1,16 @@
+locale,foto di riferimento,fotogrammi di giorno,video di giorno,video di sera,due video di giorno (train e validation separati),giorno e sera
+P02,1,31,1,1,False,True
+P03,1,40,1,1,False,True
+P04,4,13,1,1,False,True
+P06,2,35,1,1,False,True
+P07,4,38,1,0,False,False
+P08,2,47,1,2,False,True
+P10,3,0,0,0,False,False
+P11,1,0,0,0,False,False
+P12,1,0,0,0,False,False
+P13,3,51,2,1,True,True
+P14,3,38,2,0,True,False
+P15,3,31,1,0,False,False
+P17,5,35,1,1,False,True
+P18,3,22,1,1,False,True
+P19,3,19,2,1,True,True

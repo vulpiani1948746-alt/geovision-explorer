@@ -1,0 +1,122 @@
+metodo,insieme,effetto,key,video,vero,scelto,prova più forte,parole
+B2 formula del paper,giorno,peggiora,data/rome_test/P02/IMG_9020_t002.50s.jpg,IMG_9020,P02,P12,parola generica,bar
+B2 formula del paper,giorno,peggiora,data/rome_test/P02/IMG_9020_t003.00s.jpg,IMG_9020,P02,P12,parola generica,bar
+B2 formula del paper,giorno,peggiora,data/rome_test/P02/IMG_9020_t011.01s.jpg,IMG_9020,P02,P08,contiene cifre,3
+B2 formula del paper,giorno,peggiora,data/rome_test/P03/IMG_9022_t015.52s.jpg,IMG_9022,P03,P13,contiene cifre,"00, 4"
+B2 formula del paper,giorno,peggiora,data/rome_test/P03/IMG_9022_t016.52s.jpg,IMG_9022,P03,P13,contiene cifre,4
+B2 formula del paper,giorno,peggiora,data/rome_test/P04/IMG_9026_t001.00s.jpg,IMG_9026,P04,P06,contiene cifre,"4, 5"
+B2 formula del paper,giorno,peggiora,data/rome_test/P04/IMG_9026_t004.50s.jpg,IMG_9026,P04,P06,contiene cifre,4
+B2 formula del paper,giorno,peggiora,data/rome_test/P06/IMG_9029_t000.50s.jpg,IMG_9029,P06,P08,1-2 lettere,c
+B2 formula del paper,giorno,peggiora,data/rome_test/P06/IMG_9029_t006.50s.jpg,IMG_9029,P06,P07,contiene cifre,0
+B2 formula del paper,giorno,peggiora,data/rome_test/P06/IMG_9029_t008.00s.jpg,IMG_9029,P06,P08,1-2 lettere,e
+B2 formula del paper,giorno,peggiora,data/rome_test/P06/IMG_9029_t012.01s.jpg,IMG_9029,P06,P13,contiene cifre,0
+B2 formula del paper,giorno,peggiora,data/rome_test/P06/IMG_9029_t013.01s.jpg,IMG_9029,P06,P14,contiene cifre,8
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t000.00s.jpg,IMG_9032,P07,P07,parola generica,"1, bar"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t000.50s.jpg,IMG_9032,P07,P07,parola generica,"1, bar"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t001.00s.jpg,IMG_9032,P07,P07,parola generica,"1, bar"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t003.00s.jpg,IMG_9032,P07,P07,nome del locale,"bar, cocktail"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t003.50s.jpg,IMG_9032,P07,P07,nome del locale,"bar, cocktail"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t005.50s.jpg,IMG_9032,P07,P07,nome del locale,"gastronomia, salato"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t006.00s.jpg,IMG_9032,P07,P07,nome del locale,"gastronomia, pruo, salato"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t006.51s.jpg,IMG_9032,P07,P07,nome del locale,"gastronomia, salato"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t007.01s.jpg,IMG_9032,P07,P07,nome del locale,"6, salato"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t007.51s.jpg,IMG_9032,P07,P07,nome del locale,"0, 1, bar, salato"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t008.01s.jpg,IMG_9032,P07,P07,nome del locale,"bar, dolce, gastronomia, salato"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t008.51s.jpg,IMG_9032,P07,P07,nome del locale,"bar, gastronomia, salato"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t009.51s.jpg,IMG_9032,P07,P07,nome del locale,"bar, gastronomia, salato"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t010.01s.jpg,IMG_9032,P07,P07,nome del locale,salato
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t011.51s.jpg,IMG_9032,P07,P07,parola generica,"bar, gastronomia, moone"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t012.01s.jpg,IMG_9032,P07,P07,nome del locale,"0, bar, gastronomia, moone, salato"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t012.51s.jpg,IMG_9032,P07,P07,nome del locale,"0, bar, salato"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t013.01s.jpg,IMG_9032,P07,P07,nome del locale,"0, bar, salato"
+B2 formula del paper,giorno,corregge,data/rome_test/P07/IMG_9032_t013.51s.jpg,IMG_9032,P07,P07,nome del locale,"bar, gastronomia, glovo, salato"
+B2 formula del paper,giorno,peggiora,data/rome_test/P07/IMG_9032_t017.01s.jpg,IMG_9032,P07,P03,1-2 lettere,ie
+B2 formula del paper,giorno,peggiora,data/rome_test/P08/IMG_9037_t001.50s.jpg,IMG_9037,P08,P07,contiene cifre,"0, 1"
+B2 formula del paper,giorno,peggiora,data/rome_test/P08/IMG_9037_t002.00s.jpg,IMG_9037,P08,P07,contiene cifre,1
+B2 formula del paper,giorno,peggiora,data/rome_test/P08/IMG_9037_t004.50s.jpg,IMG_9037,P08,P13,contiene cifre,"0, 5"
+B2 formula del paper,giorno,peggiora,data/rome_test/P08/IMG_9037_t015.01s.jpg,IMG_9037,P08,P17,contiene cifre,1292
+B2 formula del paper,giorno,peggiora,data/rome_test/P08/IMG_9037_t016.01s.jpg,IMG_9037,P08,P17,1-2 lettere,s
+B2 formula del paper,giorno,corregge,data/rome_test/P08/IMG_9037_t018.01s.jpg,IMG_9037,P08,P08,parola generica,"pezza, whatsapp"
+B2 formula del paper,giorno,peggiora,data/rome_test/P14/IMG_9052_t007.50s.jpg,IMG_9052,P14,P03,contiene cifre,5
+B2 formula del paper,giorno,corregge,data/rome_test/P14/IMG_9052_t012.00s.jpg,IMG_9052,P14,P14,nome del locale,"1, burritos, online"
+B2 formula del paper,giorno,corregge,data/rome_test/P14/IMG_9052_t012.50s.jpg,IMG_9052,P14,P14,nome del locale,"1, burgers, burritos"
+B2 formula del paper,giorno,peggiora,data/rome_test/P14/IMG_9053_t000.00s.jpg,IMG_9053,P14,P10,contiene cifre,2
+B2 formula del paper,giorno,peggiora,data/rome_test/P15/IMG_9058_t002.00s.jpg,IMG_9058,P15,P18,contiene cifre,"0, 1, 7"
+B2 formula del paper,giorno,corregge,data/rome_test/P15/IMG_9058_t005.50s.jpg,IMG_9058,P15,P15,nome del locale,"calda, tavola"
+B2 formula del paper,giorno,corregge,data/rome_test/P15/IMG_9058_t006.00s.jpg,IMG_9058,P15,P15,nome del locale,"calda, tavola"
+B2 formula del paper,giorno,corregge,data/rome_test/P15/IMG_9058_t008.01s.jpg,IMG_9058,P15,P15,nome del locale,"calda, tavola"
+B2 formula del paper,giorno,corregge,data/rome_test/P15/IMG_9058_t009.01s.jpg,IMG_9058,P15,P15,nome del locale,"calda, pina, tavola"
+B2 formula del paper,giorno,peggiora,data/rome_test/P17/IMG_9066_t017.01s.jpg,IMG_9066,P17,P12,parola generica,bar
+B2 formula del paper,giorno,corregge,data/rome_test/P18/IMG_9072_t000.00s.jpg,IMG_9072,P18,P18,contiene cifre,2
+B2 formula del paper,giorno,peggiora,data/rome_test/P18/IMG_9072_t004.00s.jpg,IMG_9072,P18,P10,contiene cifre,29
+B2 formula del paper,giorno,peggiora,data/rome_test/P19/IMG_9076_t000.50s.jpg,IMG_9076,P19,P11,parola generica,gastronomia
+B2 formula del paper,giorno,peggiora,data/rome_test/P19/IMG_9076_t001.50s.jpg,IMG_9076,P19,P18,contiene cifre,2
+B2 formula del paper,giorno,peggiora,data/rome_test/P19/IMG_9076_t003.00s.jpg,IMG_9076,P19,P18,contiene cifre,"2, 7"
+B2 formula del paper,sera,corregge,data/rome_night_test/P04/IMG_9117.jpg,,P04,P04,parola generica,"qloco, roma, te"
+B2 formula del paper,sera,peggiora,data/rome_night_test/P15/IMG_9137.jpg,,P15,P10,contiene cifre,"2, r"
+B2 formula del paper,sera,peggiora,data/rome_night_test/P17/IMG_9105.jpg,,P17,P14,1-2 lettere,e
+B2 formula del paper,sera,peggiora,data/rome_night_test/P17/IMG_9106.jpg,,P17,P14,contiene cifre,1
+B2 formula del paper,sera,peggiora,data/rome_night_test/P19/IMG_9102_t002.00s.jpg,IMG_9102,P19,P08,1-2 lettere,c
+B2 formula del paper,sera,peggiora,data/rome_night_test/P19/IMG_9102_t010.02s.jpg,IMG_9102,P19,P07,contiene cifre,21
+C1 parole approssimate,giorno,corregge,data/rome_test/P02/IMG_9020_t000.00s.jpg,IMG_9020,P02,P02,parola generica,"bar~bari, stuk"
+C1 parole approssimate,giorno,corregge,data/rome_test/P02/IMG_9020_t000.50s.jpg,IMG_9020,P02,P02,parola generica,"bar~bari, stuk"
+C1 parole approssimate,giorno,corregge,data/rome_test/P02/IMG_9020_t002.00s.jpg,IMG_9020,P02,P02,parola generica,bar~bari
+C1 parole approssimate,giorno,peggiora,data/rome_test/P02/IMG_9020_t006.51s.jpg,IMG_9020,P02,P18,parola generica,gelateri~gelateria
+C1 parole approssimate,giorno,peggiora,data/rome_test/P02/IMG_9020_t007.51s.jpg,IMG_9020,P02,P18,parola generica,elateria~gelateria
+C1 parole approssimate,giorno,peggiora,data/rome_test/P02/IMG_9020_t008.01s.jpg,IMG_9020,P02,P18,parola generica,gelteri~gelateria
+C1 parole approssimate,giorno,corregge,data/rome_test/P02/IMG_9020_t013.51s.jpg,IMG_9020,P02,P02,altra scritta,cellulari~cellula
+C1 parole approssimate,giorno,corregge,data/rome_test/P02/IMG_9020_t014.01s.jpg,IMG_9020,P02,P02,altra scritta,cellulari~cellula
+C1 parole approssimate,giorno,corregge,data/rome_test/P02/IMG_9020_t014.51s.jpg,IMG_9020,P02,P02,altra scritta,cellulari~cellula
+C1 parole approssimate,giorno,corregge,data/rome_test/P02/IMG_9020_t015.01s.jpg,IMG_9020,P02,P02,altra scritta,cellulari~cellula
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t000.00s.jpg,IMG_9032,P07,P07,parola generica,"bar, lhcottino~lhcttino, mcomo~comho"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t000.50s.jpg,IMG_9032,P07,P07,parola generica,"bar, ihcottino~lhcttino"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t001.00s.jpg,IMG_9032,P07,P07,parola generica,"bar, como~comho"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t001.50s.jpg,IMG_9032,P07,P07,parola generica,"bar, hcomo~comho"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t003.00s.jpg,IMG_9032,P07,P07,nome del locale,"bar, cocktail"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t003.50s.jpg,IMG_9032,P07,P07,nome del locale,"bar, cocktail, pizzer~pizz"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t004.00s.jpg,IMG_9032,P07,P07,parola generica,"bar, piz~pizz"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t005.00s.jpg,IMG_9032,P07,P07,nome del locale,"gocktail~cocktail, gstrohoma~gastronomia, salato"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t005.50s.jpg,IMG_9032,P07,P07,nome del locale,"coektail~cocktail, gastronomia, salato"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t006.00s.jpg,IMG_9032,P07,P07,nome del locale,"coektai~cocktail, gastrono~gastronomia, gastronomia, salato"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t006.51s.jpg,IMG_9032,P07,P07,nome del locale,"gastaonom~gastaonoma, gastronomia~astronomia, gastronomia~gastaonoma, salato"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t007.01s.jpg,IMG_9032,P07,P07,nome del locale,"gasteonomia~gastronomia, salato"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t007.51s.jpg,IMG_9032,P07,P07,nome del locale,"astaono~gastaonoma, bar, gastronomia~astronomia, gastronomia~gastaonoma, salato"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t008.01s.jpg,IMG_9032,P07,P07,nome del locale,"bar, dolce~dolc, dolce, gastaonomi~astronomia, gastaonomi~gastaonoma, gastronomia~astronomia"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t008.51s.jpg,IMG_9032,P07,P07,nome del locale,"bar, dol~dolc, gastronomia~astronomia, gastronomia~gastaonoma, hcottino~lhcttino, salato"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t009.51s.jpg,IMG_9032,P07,P07,nome del locale,"bar, gastronomia, moons~moone, salato"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t010.01s.jpg,IMG_9032,P07,P07,nome del locale,"gastronovia~astronomia, salato"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t010.51s.jpg,IMG_9032,P07,P07,nome del locale,"bar, gastronomia~astronomia, gastronomia~gastaonoma, lrcotno~ilcoitno, sala~salato"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t011.01s.jpg,IMG_9032,P07,P07,nome del locale,"bar, gastronomia~astronomia, gastronomia~gastaonoma, lcottno~ilcoitno, lcottno~lhcttino, lcottno~ottno"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t011.51s.jpg,IMG_9032,P07,P07,parola generica,"bar, gastronomia~astronomia, gastronomia~gastaonoma, glovoo~glovo, lhcottno~lhcttino"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t012.01s.jpg,IMG_9032,P07,P07,nome del locale,"bar, gastronomia, glovoa~glovo, moone, salato, slato~salato"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t012.51s.jpg,IMG_9032,P07,P07,nome del locale,"bar, gastronomiia~gastronomia, salato"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t013.01s.jpg,IMG_9032,P07,P07,nome del locale,"bar, glovor~glovo, noone~moone, olce~dolce, salato"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t013.51s.jpg,IMG_9032,P07,P07,nome del locale,"bar, gastronomia, glovo, moon~moone, olce~dolce, salato"
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t014.01s.jpg,IMG_9032,P07,P07,altra scritta,fconvo~fconno
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t014.51s.jpg,IMG_9032,P07,P07,nome del locale,dolce
+C1 parole approssimate,giorno,corregge,data/rome_test/P07/IMG_9032_t016.51s.jpg,IMG_9032,P07,P07,altra scritta,como~comho
+C1 parole approssimate,giorno,corregge,data/rome_test/P08/IMG_9037_t018.01s.jpg,IMG_9037,P08,P08,parola generica,"3522448459~b522448459, pezza, saceala~8aceala, whatsapp"
+C1 parole approssimate,giorno,peggiora,data/rome_test/P08/IMG_9037_t018.51s.jpg,IMG_9037,P08,P17,altra scritta,pdza~dza
+C1 parole approssimate,giorno,corregge,data/rome_test/P14/IMG_9052_t003.00s.jpg,IMG_9052,P14,P14,nome del locale,"birgers~burgers, poke"
+C1 parole approssimate,giorno,corregge,data/rome_test/P14/IMG_9052_t007.00s.jpg,IMG_9052,P14,P14,nome del locale,"oroina~ordina, poke, urritos~burritos"
+C1 parole approssimate,giorno,corregge,data/rome_test/P14/IMG_9052_t008.00s.jpg,IMG_9052,P14,P14,nome del locale,poke
+C1 parole approssimate,giorno,corregge,data/rome_test/P14/IMG_9052_t008.50s.jpg,IMG_9052,P14,P14,nome del locale,poke~pokebg
+C1 parole approssimate,giorno,corregge,data/rome_test/P14/IMG_9052_t011.50s.jpg,IMG_9052,P14,P14,nome del locale,"onuine~online, ordina, poke"
+C1 parole approssimate,giorno,corregge,data/rome_test/P14/IMG_9052_t012.00s.jpg,IMG_9052,P14,P14,nome del locale,"burritos, online, poke"
+C1 parole approssimate,giorno,corregge,data/rome_test/P14/IMG_9052_t012.50s.jpg,IMG_9052,P14,P14,nome del locale,"burgers, burritos, poke"
+C1 parole approssimate,giorno,corregge,data/rome_test/P15/IMG_9058_t002.50s.jpg,IMG_9058,P15,P15,nome del locale,"calda, iavola~tavola"
+C1 parole approssimate,giorno,corregge,data/rome_test/P15/IMG_9058_t003.00s.jpg,IMG_9058,P15,P15,nome del locale,"calda, tavola"
+C1 parole approssimate,giorno,corregge,data/rome_test/P15/IMG_9058_t003.50s.jpg,IMG_9058,P15,P15,nome del locale,"calda, tavola"
+C1 parole approssimate,giorno,corregge,data/rome_test/P15/IMG_9058_t005.50s.jpg,IMG_9058,P15,P15,nome del locale,"calda, tavola"
+C1 parole approssimate,giorno,corregge,data/rome_test/P15/IMG_9058_t006.00s.jpg,IMG_9058,P15,P15,nome del locale,"calda, tavola"
+C1 parole approssimate,giorno,corregge,data/rome_test/P15/IMG_9058_t007.01s.jpg,IMG_9058,P15,P15,nome del locale,"calda, tavola"
+C1 parole approssimate,giorno,corregge,data/rome_test/P15/IMG_9058_t008.01s.jpg,IMG_9058,P15,P15,nome del locale,"calda, tavola"
+C1 parole approssimate,giorno,corregge,data/rome_test/P15/IMG_9058_t008.51s.jpg,IMG_9058,P15,P15,nome del locale,"calda, tavola"
+C1 parole approssimate,giorno,corregge,data/rome_test/P15/IMG_9058_t009.01s.jpg,IMG_9058,P15,P15,nome del locale,"calda, pina, tavola"
+C1 parole approssimate,giorno,peggiora,data/rome_test/P18/IMG_9072_t006.00s.jpg,IMG_9072,P18,P10,altra scritta,aie~aiec
+C1 parole approssimate,sera,corregge,data/rome_night_test/P04/IMG_9117.jpg,,P04,P04,parola generica,"barr~bar, prexute~spremute, qloco, roma"
+C1 parole approssimate,sera,corregge,data/rome_night_test/P08/IMG_9127_t000.00s.jpg,IMG_9127,P08,P08,parola generica,pizza~pizzat
+C1 parole approssimate,sera,peggiora,data/rome_night_test/P08/IMG_9127_t009.02s.jpg,IMG_9127,P08,P14,nome del locale,bowss~bowls
+C1 parole approssimate,sera,peggiora,data/rome_night_test/P19/IMG_9102_t002.51s.jpg,IMG_9102,P19,P03,contiene cifre,4502~402
+C1 parole approssimate,sera,corregge,data/rome_night_test/P19/IMG_9102_t013.03s.jpg,IMG_9102,P19,P19,nome del locale,corsetti~corsei
+C1 parole approssimate,sera,corregge,data/rome_night_test/P19/IMG_9102_t014.03s.jpg,IMG_9102,P19,P19,nome del locale,corseti~corsei

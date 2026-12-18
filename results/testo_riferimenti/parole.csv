@@ -1,0 +1,19 @@
+metodo,insieme,effetto,prova più forte,immagini,video
+B2 formula del paper,giorno,corregge,contiene cifre,1,1
+B2 formula del paper,giorno,corregge,nome del locale,21,3
+B2 formula del paper,giorno,corregge,parola generica,5,2
+B2 formula del paper,giorno,peggiora,1-2 lettere,4,3
+B2 formula del paper,giorno,peggiora,contiene cifre,18,10
+B2 formula del paper,giorno,peggiora,parola generica,4,3
+B2 formula del paper,sera,corregge,parola generica,1,1
+B2 formula del paper,sera,peggiora,1-2 lettere,2,2
+B2 formula del paper,sera,peggiora,contiene cifre,3,2
+C1 parole approssimate,giorno,corregge,altra scritta,6,2
+C1 parole approssimate,giorno,corregge,nome del locale,35,3
+C1 parole approssimate,giorno,corregge,parola generica,10,3
+C1 parole approssimate,giorno,peggiora,altra scritta,2,2
+C1 parole approssimate,giorno,peggiora,parola generica,3,1
+C1 parole approssimate,sera,corregge,nome del locale,2,1
+C1 parole approssimate,sera,corregge,parola generica,2,2
+C1 parole approssimate,sera,peggiora,contiene cifre,1,1
+C1 parole approssimate,sera,peggiora,nome del locale,1,1

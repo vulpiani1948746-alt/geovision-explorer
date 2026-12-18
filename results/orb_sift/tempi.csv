@@ -1,0 +1,3 @@
+metodo,punti+descrittori (ms/immagine),confronto+RANSAC (ms/coppia),"per fotogramma, 21 coppie (ms)",descrittori (KB/immagine)
+SIFT,22.1,12.5,284,995
+ORB,8.4,3.6,85,62

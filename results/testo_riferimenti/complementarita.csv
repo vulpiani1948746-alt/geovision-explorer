@@ -1,0 +1,5 @@
+insieme,testo da solo,parla su %,giusto quando parla %,entrambi giusti,solo visivo,solo testo,nessuno dei due,tetto (almeno uno giusto) %,visivo %,fusione adattiva %,'solo testo' recuperati dalla fusione
+giorno,testo contro riferimenti (parole approssimate),78.2,80.8,208,122,45,25,93.8,82.5,96.2,43/45
+giorno,testo contro nomi dei locali,65.0,85.8,181,149,42,28,93.0,82.5,96.2,42/42
+sera,testo contro riferimenti (parole approssimate),66.6,54.8,100,154,9,36,88.0,84.9,85.6,7/9
+sera,testo contro nomi dei locali,48.2,51.4,70,184,4,41,86.3,84.9,85.6,3/4
