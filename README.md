@@ -1,14 +1,14 @@
 # GeoVision Explorer
 
-Riconoscimento fine-grained di punti d'interesse (ristoranti, negozi) in immagini e video urbani,
-combinando informazioni visive, testuali (OCR) e temporali.
+Fine-grained recognition of points of interest (restaurants, shops) in urban images and videos,
+combining visual, textual (OCR) and temporal information.
 
-Progetto per il corso *Advanced Machine Learning and Computer Vision*.
+Project for the course *Advanced Machine Learning and Computer Vision*.
 
 - **Topic:** Real-Time Multimodal Point-of-Interest Recognition from Urban Videos
-- **Paper di riferimento:** TextInPlace (IROS 2025) — [arXiv](https://arxiv.org/abs/2503.06501) · [codice](https://github.com/HqiTao/TextInPlace)
-- **Domanda di ricerca:** l'adaptive fusion di segnali visivi, testuali e temporali migliora il
-  riconoscimento fine-grained dei POI in presenza di occlusioni e cambi di prospettiva?
+- **Reference paper:** TextInPlace (IROS 2025) — [arXiv](https://arxiv.org/abs/2503.06501) · [code](https://github.com/HqiTao/TextInPlace)
+- **Research question:** does an adaptive fusion of visual, textual and temporal cues improve
+  fine-grained POI recognition under occlusions and viewpoint changes?
 
 ## Setup
 
@@ -19,189 +19,190 @@ python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-## Utilizzo
+## Usage
 
 ```bash
-python download_dataset.py          # scarica il campione MMS-VPR in data/mms_vpr
-python prepare_dataset.py           # crea data/mms_reference e data/mms_test (split per condizione)
-python baseline_visual.py           # baseline OpenCLIP, salva results/baseline_visual.csv
-python extract_frames.py data/videos/video1.mp4 --every 1.0   # estrae un frame al secondo
+python download_dataset.py          # downloads the MMS-VPR sample into data/mms_vpr
+python prepare_dataset.py           # creates data/mms_reference and data/mms_test (split by condition)
+python baseline_visual.py           # OpenCLIP baseline, saves results/baseline_visual.csv
+python extract_frames.py data/videos/video1.mp4 --every 1.0   # extracts one frame per second
 ```
 
-`prepare_dataset.py --split condition` (default): reference = giorno/sole e foto social 2019–2021,
-test = notte/pioggia e foto social 2022–2025. `--split alternate` (pari/dispari) serve solo come
-verifica: immagini quasi identiche finiscono in entrambi i gruppi (data leakage).
+`prepare_dataset.py --split condition` (default): reference = day/sun and social photos 2019–2021,
+test = night/rain and social photos 2022–2025. `--split alternate` (even/odd) is only a sanity
+check: nearly identical images end up in both groups (data leakage).
 
-Il campione MMS-VPR è sotto licenza CC BY-NC-SA 4.0 e non è incluso nel repository: ognuno lo
-scarica con `download_dataset.py`.
+The MMS-VPR sample is licensed CC BY-NC-SA 4.0 and is not included in the repository: everyone
+downloads it with `download_dataset.py`.
 
-## Risultati
+## Results
 
-### Baseline visual-only su campione MMS-VPR (4 luoghi, OpenCLIP ViT-B-32 laion2b_s34b_b79k)
+### Visual-only baseline on the MMS-VPR sample (4 places, OpenCLIP ViT-B-32 laion2b_s34b_b79k)
 
 | Split | Reference | Test | Top-1 | Recall@3 |
 |---|---|---|---|---|
-| condition (giorno → notte/pioggia) | 23 | 37 | 0.892 (33/37) | 1.000 |
-| alternate (pari/dispari) | 30 | 30 | 0.800 (24/30) | 1.000 |
+| condition (day → night/rain) | 23 | 37 | 0.892 (33/37) | 1.000 |
+| alternate (even/odd) | 30 | 30 | 0.800 (24/30) | 1.000 |
 
-### Baseline visual-only su 25 luoghi vicini di MMS-VPR completo
+### Visual-only baseline on 25 nearby places of the full MMS-VPR
 
 ```bash
-python download_mms_subset.py      # scarica Images.tar.gz (2.1 GB), estrae 25 luoghi, cancella l'archivio
-python prepare_mms_subset.py       # split per video/data di origine, max 5 immagini per gruppo
+python download_mms_subset.py      # downloads Images.tar.gz (2.1 GB), extracts 25 places, deletes the archive
+python prepare_mms_subset.py       # split by source video/date, max 5 images per group
 python baseline_visual.py --reference data/mms_full_reference --test data/mms_full_test --k 5 --out results/baseline_visual_mms25.csv
 ```
 
-Luoghi: incroci N-1-\*, N-2-\*, N-3-\* e strade Eh-1-\*, Eh-2-\*, Eh-3-\* (prime tre righe della mappa).
-La maggior parte delle immagini sono frame di video (`IMG_0996_frame_155.jpg`): frame vicini sono
-quasi identici, quindi lo split raggruppa per video di origine (o per data, per le foto social).
+Places: crossroads N-1-\*, N-2-\*, N-3-\* and streets Eh-1-\*, Eh-2-\*, Eh-3-\* (first three rows of the map).
+Most images are video frames (`IMG_0996_frame_155.jpg`): nearby frames are almost identical, so the
+split groups them by source video (or by date, for social photos).
 
 | Split | Reference | Test | Top-1 | Recall@5 |
 |---|---|---|---|---|
-| per video/data (senza leakage) | 1732 | 805 | **0.481** | 0.793 |
-| casuale per immagine (`--random`, con leakage) | 1764 | 773 | 0.580 | 0.865 |
+| by video/date (no leakage) | 1732 | 805 | **0.481** | 0.793 |
+| random by image (`--random`, with leakage) | 1764 | 773 | 0.580 | 0.865 |
 
-- Lo split casuale gonfia l'accuracy di circa 10 punti: il benchmark ufficiale usa uno split
-  casuale 80/20 (CLIP 0.885 su 208 luoghi, con classificatore addestrato), quindi i numeri non
-  sono direttamente confrontabili.
-- Il margine top1–top2 è un segnale di incertezza utile: mediana 0.033 sulle predizioni corrette,
-  0.013 su quelle sbagliate. Rispondendo solo sul 50% delle immagini più sicure l'accuracy sale a
-  0.622, sul 25% a 0.761.
-- Le immagini sono larghe 256 px: adatte al riconoscimento visivo, non all'OCR delle insegne.
-  Per l'OCR servono video propri a risoluzione piena.
+- The random split inflates accuracy by about 10 points: the official benchmark uses a random
+  80/20 split (CLIP 0.885 on 208 places, with a trained classifier), so the numbers are not
+  directly comparable.
+- The top1–top2 margin is a useful uncertainty signal: median 0.033 on correct predictions,
+  0.013 on wrong ones. Answering only on the 50% most confident images raises accuracy to
+  0.622, on the 25% to 0.761.
+- The images are 256 px wide: fine for visual recognition, not for reading signs with OCR.
+  OCR needs our own full-resolution videos.
 
-Con 4 classi e 30–37 immagini, i numeri del campione servono solo a verificare la pipeline.
+With 4 classes and 30–37 images, the sample numbers only serve to check the pipeline.
 
-### Locali di Roma — uscita 1 (2 dicembre, giorno)
+### Rome shops — outing 1 (2 December, day)
 
 ```bash
-python prepare_rome.py      # foto -> data/rome_reference, fotogrammi dei video (1 ogni 0,5 s) -> data/rome_test
+python prepare_rome.py      # photos -> data/rome_reference, video frames (1 every 0.5 s) -> data/rome_test
 python baseline_visual.py --reference data/rome_reference --test data/rome_test --k 3 --scoring centered --out results/rome_visual_centered.csv
-python baseline_ocr.py      # EasyOCR + confronto con annotations/poi_names.csv
-python fusion_fixed.py      # fusione a pesi fissi (visivo "centered"), peso scelto leave-one-video-out
+python baseline_ocr.py      # EasyOCR + matching against annotations/poi_names.csv
+python fusion_fixed.py      # fixed-weight fusion ("centered" visual), weight chosen leave-one-video-out
 ```
 
-Annotazioni: `annotations/rome_day1.csv` (file -> locale) e `annotations/poi_names.csv` (nomi e parole
-chiave delle insegne). Database: 15 locali con foto di riferimento (39 foto; bar e gelateria Pezzotti
-sono lo stesso locale, P04). Test: 400 fotogrammi da 15 video di 12 locali. Calzedonia (P01) ha solo il
-video ed è usato come locale "sconosciuto".
+Annotations: `annotations/rome_day1.csv` (file -> shop) and `annotations/poi_names.csv` (names and
+sign keywords). Database: 15 shops with reference photos (39 photos; the Pezzotti bar and ice-cream
+shop are the same place, P04). Test: 400 frames from 15 videos of 12 shops. Calzedonia (P01) only has
+the video and is used as an "unknown" shop.
 
-| Metodo | Top-1 | Note |
+| Method | Top-1 | Notes |
 |---|---|---|
-| A. Visual-only (OpenCLIP, max) | 0.820 (328/400) | Recall@3 0.920; voto di maggioranza per video: 15/15 |
-| A'. Visual-only (OpenCLIP, centered) | 0.840 (336/400) | Recall@3 0.955; errori verso Il Fagottino da 47 a 19 |
-| B. OCR-only (EasyOCR + fuzzy matching) | 0.600 (240/400) | risponde sul 65% dei fotogrammi; quando risponde è giusto al 92,3% |
-| C. Fusione fissa (visivo max), alpha leave-one-video-out | 0.887 | |
-| C'. Fusione fissa (visivo centered), alpha = 0.5 | 0.868 | |
-| C'. Fusione fissa (visivo centered), alpha leave-one-video-out | **0.915** | alpha scelto = 0.1 per tutti i video; 15/15 video con voto di maggioranza |
+| A. Visual-only (OpenCLIP, max) | 0.820 (328/400) | Recall@3 0.920; majority vote per video: 15/15 |
+| A'. Visual-only (OpenCLIP, centered) | 0.840 (336/400) | Recall@3 0.955; errors towards Il Fagottino from 47 to 19 |
+| B. OCR-only (EasyOCR + fuzzy matching) | 0.600 (240/400) | answers on 65% of frames; when it answers it is right 92.3% of the time |
+| C. Fixed fusion (max visual), alpha leave-one-video-out | 0.887 | |
+| C'. Fixed fusion (centered visual), alpha = 0.5 | 0.868 | |
+| C'. Fixed fusion (centered visual), alpha leave-one-video-out | **0.915** | chosen alpha = 0.1 for every video; 15/15 videos with majority vote |
 
-Fusione: `P = alpha * softmax(sim/0.01) + (1 - alpha) * softmax(score_ocr)`. Quando l'OCR non legge
-nessun nome la parte testuale è uniforme e la decisione resta al visivo. Il peso alpha è scelto con
-leave-one-video-out (per ogni video, il migliore sugli altri 14), quindi non sul test.
+Fusion: `P = alpha * softmax(sim/0.01) + (1 - alpha) * softmax(score_ocr)`. When OCR reads no name,
+the text part is uniform and the decision is left to the visual part. The weight alpha is chosen
+leave-one-video-out (for each video, the best on the other 14), so not on the test.
 
-#### Il problema di Il Fagottino (hubness)
+#### The Il Fagottino problem (hubness)
 
-Con il punteggio "max", 47 errori visivi su 72 finivano su Il Fagottino (P07). Causa: 3 delle sue 4 foto
-di riferimento sono tra le più "generiche" dell'album (inquadrature larghe con alberi, marciapiede e
-altri negozi), quindi somigliano a molte facciate e attirano i fotogrammi incerti. È il fenomeno noto
-come *hubness* nella ricerca per similarità.
+With the "max" score, 47 of 72 visual errors went to Il Fagottino (P07). Cause: 3 of its 4 reference
+photos are among the most "generic" of the album (wide shots with trees, sidewalk and other shops),
+so they resemble many facades and attract uncertain frames. This is the phenomenon known as
+*hubness* in similarity search.
 
-Metodi di punteggio confrontati (`--scoring`; tutti usano solo le foto di riferimento, mai il test):
+Scoring methods compared (`--scoring`; all use only the reference photos, never the test):
 
-| Scoring | Roma (15 locali) | MMS-VPR (25 luoghi) | Errori verso P07 |
+| Scoring | Rome (15 shops) | MMS-VPR (25 places) | Errors towards P07 |
 |---|---|---|---|
 | max (baseline) | 0.820 | 0.481 | 47 |
-| mean (prototipo per locale) | 0.733 | 0.358 | 69 |
-| **centered** (sottrae l'embedding medio dell'album) | **0.840** | 0.475 | 19 |
-| csls (sottrae la "genericità" di ogni foto) | 0.715 | 0.481 | 12 |
+| mean (one prototype per shop) | 0.733 | 0.358 | 69 |
+| **centered** (subtracts the mean embedding of the album) | **0.840** | 0.475 | 19 |
+| csls (subtracts the "genericness" of each photo) | 0.715 | 0.481 | 12 |
 
-"centered" è il migliore su Roma e praticamente neutro su MMS-VPR: è il default di `fusion_fixed.py`.
-Attenzione: la scelta tra 4 metodi è stata fatta guardando il test di Roma; va confermata sulle riprese
-notturne. CSLS elimina quasi del tutto gli errori verso P07 ma ne crea altri verso altri locali.
+"centered" is the best on Rome and practically neutral on MMS-VPR: it is the default of `fusion_fixed.py`.
+Caution: the choice among the 4 methods was made looking at the Rome test; it must be confirmed on
+the night footage. CSLS almost removes the errors towards P07 but creates others towards other shops.
 
-Osservazioni:
-- I due metodi sbagliano in casi diversi: in 32 fotogrammi l'OCR è giusto e il visivo (max) sbagliato.
-- La fusione fissa con softmax si adatta già in parte da sola: se l'OCR non legge nulla, conta solo il
-  visivo. Il metodo adattivo (Esperimento D) dovrà quindi battere 0.915, non 0.840.
-- Errori rimasti con la fusione (34): ora distribuiti su più locali, nessuno domina.
-- Errori OCR: insegne con caratteri stilizzati o inclinate non vengono lette (Bonellino P17, Il Cannolo
-  Siciliano P18); parole comuni a più locali ("gastronomia") causano confusione.
-- "Moca" sull'insegna del bar Pezzotti è il marchio del caffè, non il nome del locale: i loghi dei
-  fornitori possono comparire su più locali e ingannare l'OCR.
-- Per Calzedonia (sconosciuto) il punteggio visivo è più basso (mediana 0.638 contro 0.733 dei locali
-  noti): una soglia può servire a rifiutare i locali sconosciuti.
-- Foto e video sono della stessa uscita: risultati ottimistici. La valutazione finale va fatta con
-  le riprese notturne o di un altro giorno come test.
-Su 4 errori dello split condition, 3 hanno un margine top1–top2 di circa 0.01: un primo indizio
-che il margine possa servire come segnale di incertezza per la fusione adattiva.
-Dettaglio per immagine in `results/`.
+Observations:
+- The two methods fail on different cases: in 32 frames OCR is right and the (max) visual is wrong.
+- Fixed fusion with softmax already adapts partly by itself: if OCR reads nothing, only the visual
+  part counts. The adaptive method (Experiment D) must therefore beat 0.915, not 0.840.
+- Remaining errors with fusion (34): now spread over several shops, none dominates.
+- OCR errors: signs with stylised or slanted letters are not read (Bonellino P17, Il Cannolo
+  Siciliano P18); words shared by several shops ("gastronomia") cause confusion.
+- "Moca" on the Pezzotti bar sign is the coffee brand, not the shop name: supplier logos can
+  appear on several shops and mislead OCR.
+- For Calzedonia (unknown) the visual score is lower (median 0.638 against 0.733 for known
+  shops): a threshold can help reject unknown shops.
+- Photos and videos come from the same outing: optimistic results. The final evaluation must use
+  the night footage or another day as the test.
 
-### Zona 2 (università) — test di generalizzazione su una strada nuova
+Of the 4 errors of the condition split, 3 have a top1–top2 margin of about 0.01: a first hint that
+the margin can serve as an uncertainty signal for adaptive fusion.
+Per-image details in `results/`.
 
-Metodo **congelato dalla zona 1** (nessun parametro scelto sulla zona 2): OpenCLIP "centered" + OCR,
-fusione fissa con alpha = 0.10. Database = foto + fotogrammi dei video di giorno (9 dic, 11 locali,
-162 immagini); test = fotogrammi dei video di sera (6 dic, 121 immagini di 9 locali) + 11 immagini di
-un cartellone pubblicitario (non è un locale). Annotazioni: `annotations/rome_zone2.csv` (segmenti con
-t_start/t_end ricontrollati fotogramma per fotogramma, ogni 0,5 s), nomi: `annotations/poi_names_zone2.csv`.
+### Zone 2 (university) — generalisation test on a new street
+
+Method **frozen from zone 1** (no parameter chosen on zone 2): OpenCLIP "centered" + OCR,
+fixed fusion with alpha = 0.10. Database = photos + day video frames (9 Dec, 11 shops,
+162 images); test = night video frames (6 Dec, 121 images of 9 shops) + 11 images of a
+billboard (not a shop). Annotations: `annotations/rome_zone2.csv` (segments with t_start/t_end
+checked frame by frame, every 0.5 s), names: `annotations/poi_names_zone2.csv`.
 
 ```bash
-python prepare_zone2.py     # estrae i fotogrammi dai video 4K (circa 6 minuti)
-python evaluate_zone2.py    # risultati in results/zone2_eval.csv
+python prepare_zone2.py     # extracts the frames from the 4K videos (about 6 minutes)
+python evaluate_zone2.py    # results in results/zone2_eval.csv
 ```
 
-| Metodo | Top-1 sera (zona 2) | Prima della revisione dei segmenti |
+| Method | Night top-1 (zone 2) | Before revising the segments |
 |---|---|---|
-| Solo visivo (centered) | **0.545** | 0.375 |
-| Solo OCR | 0.149 (legge un nome nel 19% dei fotogrammi, giusto nel 78% di questi) | 0.120 |
-| Fusione fissa alpha = 0.10 | **0.529** | 0.365 |
-| Oracolo (visivo o OCR giusto) | 0.579 | 0.417 |
-| Voto di maggioranza per segmento | 7/13 | 5/12 |
+| Visual only (centered) | **0.545** | 0.375 |
+| OCR only | 0.149 (reads a name in 19% of frames, right in 78% of those) | 0.120 |
+| Fixed fusion alpha = 0.10 | **0.529** | 0.365 |
+| Oracle (visual or OCR right) | 0.579 | 0.417 |
+| Majority vote per segment | 7/13 | 5/12 |
 
-Caso casuale: 1/11 = 0.09. Per confronto, sulla sera della zona 1 CLIP ottiene 0.726.
+Chance level: 1/11 = 0.09. For comparison, on the zone 1 night CLIP reaches 0.726.
 
-Cosa si vede:
-- **Le etichette contavano molto**: la prima bozza dei segmenti includeva marciapiede e negozi vicini.
-  Restringendo i segmenti ai fotogrammi in cui il locale si vede davvero il visivo passa da 0.375 a
-  0.545. Il segmento P21 (Libreria Universitaria) è escluso: nella stessa inquadratura c'è l'insegna
-  "Caffè" del bar-tabacchi P22 (ragione sociale On The Road Immobiliare S.r.l.), quindi un locale
-  noto e uno sconosciuto insieme.
-- **Resta un calo di circa 18 punti rispetto alla zona 1**: video di sera molto più bui (luminosità
-  media circa 45 su 255), inquadrature di sbieco camminando, saracinesche chiuse (Bar Pasticceria
+What we see:
+- **Labels mattered a lot**: the first draft of the segments included sidewalk and nearby shops.
+  Restricting the segments to the frames where the shop is really visible raises the visual score
+  from 0.375 to 0.545. Segment P21 (Libreria Universitaria) is excluded: the same shot contains the
+  "Caffè" sign of the bar-tobacconist P22 (registered as On The Road Immobiliare S.r.l.), so a known
+  and an unknown shop appear together.
+- **A drop of about 18 points remains compared with zone 1**: much darker night videos (mean
+  brightness about 45 of 255), oblique shots while walking, closed shutters (Bar Pasticceria
   P28: 0/8, Solo Pizza P30: 0/7).
-- **Un nuovo "locale calamita"**: molti errori finiscono su Fabula Pâtisserie (P31), come il Fagottino
-  nella zona 1. "centered" non basta a eliminarlo del tutto.
-- **La fusione non aiuta di sera**: l'OCR legge un nome solo nel 19% dei fotogrammi, quindi decide
-  quasi sempre il visivo; con alpha = 0.10 la fusione perde anzi 1-2 punti.
-- **Open-set**: la confidenza della fusione separa poco il cartellone dai locali (AUROC 0.64 su sole
-  11 immagini sconosciute): serve un segnale migliore della sola confidenza.
+- **A new "magnet" shop**: many errors go to Fabula Pâtisserie (P31), like Il Fagottino in
+  zone 1. "centered" is not enough to remove it completely.
+- **Fusion does not help at night**: OCR reads a name in only 19% of frames, so the visual part
+  almost always decides; with alpha = 0.10 fusion actually loses 1–2 points.
+- **Open-set**: the fusion confidence separates the billboard from the shops poorly (AUROC 0.64 on
+  only 11 unknown images): a better signal than confidence alone is needed.
 
-Analisi (non risultati, perché guardano il test): con il punteggio "max" il visivo scende a 0.372,
-quindi la correzione "centered" della zona 1 aiuta anche qui (+17 punti); alpha tra 0.2 e 0.4
-darebbe 0.554, cioè l'alpha della zona 1 è un po' troppo sbilanciato verso il testo per la sera.
+Analysis (not results, because it looks at the test): with the "max" score the visual part drops to
+0.372, so the zone 1 "centered" correction helps here too (+17 points); alpha between 0.2 and 0.4
+would give 0.554, i.e. the zone 1 alpha leans a bit too much towards text for the night.
 
-## Demo video con riquadri (`demo_live.py`)
+## Video demo with boxes (`demo_live.py`)
 
 ```bash
-python demo_live.py --video data/rome/night1_2026-12-04_raw/IMG_9130.MOV   # sera: Pane & Vino, Garden Bar
-python demo_live.py --video data/rome/day1_2026-12-02_raw/IMG_9041.MOV     # giorno: 3 negozi in panoramica
-python demo_live.py --video ... --render-only    # rifà solo la grafica dall'analisi in cache
+python demo_live.py --video data/rome/night1_2026-12-04_raw/IMG_9130.MOV   # night: Pane & Vino, Garden Bar
+python demo_live.py --video data/rome/day1_2026-12-02_raw/IMG_9041.MOV     # day: 3 shops in a pan
+python demo_live.py --video ... --render-only    # only redraws the graphics from the cached analysis
 ```
 
-Un fotogramma ogni 0,5 s passa per la pipeline del progetto (CLIP centered su foto + frame di giorno,
-OCR, SIFT + RANSAC, fusione alpha = 0,1). Un locale riceve un riquadro solo con una prova
-**localizzata**: insegna letta in modo univoco (confidenza OCR ≥ 0,3) oppure ≥ 20 inlier RANSAC che
-cadono sulla zona dell'insegna nella foto di riferimento. Tracking: il riquadro compare dopo 2
-conferme su 3 campioni, si muove in modo fluido e svanisce quando il locale esce. Le insegne lette
-che non sono nel database vengono mostrate come "Non in database". Analisi offline (~1 minuto per
-20 s di video sul Mac); se il video è di giorno, i suoi frame vengono tolti dal database.
-Output: `results/demo_live_<video>.mp4` (H.264). `demo_video.py` resta la versione precedente.
+One frame every 0.5 s goes through the project pipeline (CLIP centered on photos + day frames,
+OCR, SIFT + RANSAC, fusion alpha = 0.1). A shop gets a box only with **localised** evidence: a sign
+read unambiguously (OCR confidence ≥ 0.3) or ≥ 20 RANSAC inliers falling on the sign area of the
+reference photo. Tracking: the box appears after 2 confirmations out of 3 samples, moves smoothly
+and fades when the shop leaves the frame. Signs that are read but not in the database are shown as
+"Not in database". Offline analysis (~1 minute per 20 s of video on the Mac); if the video is a day
+video, its frames are removed from the database.
+Output: `results/demo_live_<video>.mp4` (H.264). `demo_video.py` is the previous version.
 
-## Demo avanzata (notebook 03)
+## Advanced demo (notebook 03)
 
-`03_geovision_explorer_advanced_demo.ipynb` porta la fusione adattiva del notebook 02 su **video grezzi**:
-CLIP + DINOv2 + EasyOCR + SIFT/RANSAC → fusione adattiva → media temporale (N = 5) → rifiuto dei locali
-sconosciuti → predizione, confidenza, indizi e video annotato. Nessun ground truth durante l'inferenza;
-fusione e soglia open-set addestrate/calibrate solo sul giorno. Dettagli, risultati e stato in
+`03_geovision_explorer_advanced_demo.ipynb` brings the adaptive fusion of notebook 02 to **raw videos**:
+CLIP + DINOv2 + EasyOCR + SIFT/RANSAC → adaptive fusion → temporal averaging (N = 5) → rejection of
+unknown shops → prediction, confidence, cues and annotated video. No ground truth during inference;
+fusion and open-set threshold trained/calibrated on day data only. Details, results and status in
 [ADVANCED_DEMO.md](ADVANCED_DEMO.md).
 
 ```bash
@@ -209,59 +210,61 @@ python3 -m pip install -r requirements_advanced.txt
 python3 run_advanced_demo.py --video data/rome/night1_2026-12-04_raw/IMG_9115.MOV
 ```
 
-Codice: `geovision_engine.py` (motore), `geovision_experiments.py` (addestramento e valutazione),
-`geovision_render.py` (video), `run_advanced_demo.py`, `webcam_demo.py`. Uscite in `results/advanced_demo/`
-(non versionata: i modelli si ricostruiscono da soli in circa 1 minuto se mancano).
+Code: `geovision_engine.py` (engine), `geovision_experiments.py` (training and evaluation),
+`geovision_render.py` (video), `run_advanced_demo.py`, `webcam_demo.py`. Outputs in `results/advanced_demo/`
+(not versioned: the models rebuild themselves in about 1 minute if missing).
 
-## Analisi degli errori, testo e ORB contro SIFT (notebook 11)
+## Error analysis, text and ORB vs SIFT (notebook 11)
 
-`11_analisi_errori.ipynb` raccoglie le analisi fatte **dopo** il congelamento, solo sulla zona 1. Il sistema congelato
-non cambia e Piazza Bologna non viene letta.
+`11_analisi_errori.ipynb` collects the analyses made **after** the method was frozen, on zone 1 only. The frozen
+system does not change and Piazza Bologna is not read.
 
-**Per leggere i risultati** basta aprire il notebook ed eseguire tutte le celle: usa tabelle e grafici già presenti nel
-repository, senza video né modelli. Spunti per relazione e slide: `results/analisi_errori/NOTE_relazione_e_slide.md`.
+**To read the results** just open the notebook and run all cells: it uses tables and figures already in the
+repository, with no videos or models. Notes for the report and slides: `results/analisi_errori/NOTE_relazione_e_slide.md`.
 
-**Per rifare i calcoli** servono anche i dati e le cache locali (`data/`, `results/open_world/cache/`,
-`results/advanced_demo/`), che non sono su GitHub. I comandi, in ordine, sono nella prima cella del notebook.
+**To redo the computations** you also need the local data and caches (`data/`, `results/open_world/cache/`,
+`results/advanced_demo/`), which are not on GitHub. The commands, in order, are in the first cell of the notebook.
 
-| Script | Che cosa fa | Tabelle |
+| Script | What it does | Tables |
 |---|---|---|
-| `geovision_text_ocr.py`, `geovision_errors_data.py` | letture delle foto e punteggi comuni | cache locali |
-| `geovision_errors.py`, `geovision_errors_visual.py` | analisi degli errori e controllo a occhio | `results/analisi_errori/` |
-| `geovision_text_analysis.py` | riordino ispirato a TextInPlace | `results/testo_riferimenti/` |
-| `geovision_orb.py` | ORB contro SIFT | `results/orb_sift/` |
-| `geovision_data_conditions.py` | dati disponibili per il metric learning | `results/fase_E/` |
-| `geovision_errors_figures.py` | grafici | `results/analisi_errori/figure/` |
+| `geovision_text_ocr.py`, `geovision_errors_data.py` | photo readings and shared scores | local caches |
+| `geovision_errors.py`, `geovision_errors_visual.py` | error analysis and visual check | `results/analisi_errori/` |
+| `geovision_text_analysis.py` | re-ranking inspired by TextInPlace | `results/testo_riferimenti/` |
+| `geovision_orb.py` | ORB vs SIFT | `results/orb_sift/` |
+| `geovision_data_conditions.py` | data available for metric learning | `results/fase_E/` |
+| `geovision_errors_figures.py` | figures | `results/analisi_errori/figure/` |
 
-`annotations/controllo_visivo_testo.csv` è stato controllato riga per riga dal gruppo, insieme.
-Fotogrammi, esempi e tavole mostrano passanti e targhe: restano sul computer, mai su GitHub (repository pubblico).
+`annotations/controllo_visivo_testo.csv` was checked row by row by the group, together.
+Frames, examples and contact sheets show passers-by and licence plates: they stay on our computers, never on GitHub (public repository).
 
-## Struttura
+## Structure
 
 ```
 geovision-explorer/
-├── data/                 # non versionata, vedi data/README.md
-├── results/              # output degli esperimenti (CSV)
-├── download_dataset.py         # campione MMS-VPR (4 luoghi)
+├── data/                 # not versioned, see data/README.md
+├── results/              # experiment outputs (CSV)
+├── download_dataset.py         # MMS-VPR sample (4 places)
 ├── prepare_dataset.py
-├── download_mms_subset.py      # 25 luoghi da MMS-VPR completo
+├── download_mms_subset.py      # 25 places from the full MMS-VPR
 ├── prepare_mms_subset.py
 ├── baseline_visual.py
 └── extract_frames.py
 ```
 
-## Stato
+## Status
 
-| Fase | Descrizione | Stato |
+| Phase | Description | Status |
 |---|---|---|
-| 1 | Baseline visual-only (OpenCLIP) su MMS-VPR | fatto |
-| 2 | Dataset ristoranti (10–20 POI, split per sessione) | uscita 1 fatta, manca la notte |
-| 3 | Miglioramento baseline visiva | hubness ridotta con "centered" |
-| 4 | Baseline OCR-only | prima versione fatta |
-| 5 | Fusione a pesi fissi | fatta (0.915) |
-| 6 | Adaptive fusion (contributo) | da fare |
-| 7+ | Video, multi-POI, demo | estensioni |
+| 1 | Visual-only baseline (OpenCLIP) on MMS-VPR | done |
+| 2 | Shop dataset (split by session) | done: zone 1 day + night, zone 2, Piazza Bologna |
+| 3 | Improving the visual baseline | done: "centered" scoring, CLIP + DINOv2 |
+| 4 | OCR-only baseline | done |
+| 5 | Fixed-weight fusion | done (0.915 by day, 0.71 at night) |
+| 6 | Adaptive fusion (contribution) | done (0.856 at night, 0.866 with temporal smoothing) |
+| 7 | Open-set rejection, hybrid system with OpenStreetMap | done (notebooks 03, 04, 08) |
+| 8 | Sealed test in Piazza Bologna | done once on 14/12 (notebook 09) |
+| 9 | Demo, error analysis, TextInPlace comparison | done (notebooks 10, 11) |
 
 ## Team
 
-Divisione indicativa: dataset e annotazioni · visual recognition · OCR e fusione · video ed evaluation.
+Indicative split: dataset and annotations · visual recognition · OCR and fusion · video and evaluation.
