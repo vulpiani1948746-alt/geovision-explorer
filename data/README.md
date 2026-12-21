@@ -1,17 +1,17 @@
 # data/
 
-Questa cartella non è versionata (vedi `.gitignore`), tranne questo file.
+This folder is not versioned (see `.gitignore`), except for this file.
 
-Struttura attesa:
+Expected structure:
 
 ```
 data/
-├── mms_vpr/            # campione MMS-VPR (download_dataset.py)
-├── mms_reference/      # split di riferimento (prepare_dataset.py)
-├── mms_test/           # split di test (prepare_dataset.py)
-├── videos/             # video personali (copiarli qui a mano)
-└── frames/             # frame estratti (extract_frames.py)
+├── mms_vpr/            # MMS-VPR sample (download_dataset.py)
+├── mms_reference/      # reference split (prepare_dataset.py)
+├── mms_test/           # test split (prepare_dataset.py)
+├── videos/             # our own videos (copy them here by hand)
+└── frames/             # extracted frames (extract_frames.py)
 ```
 
-Video e frame possono contenere volti e targhe: non caricarli su GitHub.
-Condividerli nel gruppo tramite Drive o simili.
+Videos and frames may contain faces and licence plates: do not upload them to GitHub.
+Share them within the group through Drive or similar.
