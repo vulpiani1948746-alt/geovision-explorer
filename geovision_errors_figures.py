@@ -47,7 +47,7 @@ def charts():
              ("nome_generico", "Insegna senza nome proprio"), ("non_trovata", "Nome leggibile, nessun riquadro")]
     fig, ax = plt.subplots(figsize=(8, 2.9))
     hbars(ax, [l for _, l in order], [int(v[k]) for k, _ in order], [BLUE] + [GRAY] * 4)
-    ax.set_title(f"Zona 1, sera: perché EasyOCR non dà il nome\n(controllo a occhio su {v.sum()} immagini, da ricontrollare)")
+    ax.set_title(f"Zona 1, sera: perché EasyOCR non dà il nome\n(controllo a occhio su {v.sum()} immagini)")
     save(fig, "2_perche_non_legge.png")
 
     r = pd.read_csv(OUT / "riordino.csv")

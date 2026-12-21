@@ -233,7 +233,7 @@ repository, senza video né modelli. Spunti per relazione e slide: `results/anal
 | `geovision_data_conditions.py` | dati disponibili per il metric learning | `results/fase_E/` |
 | `geovision_errors_figures.py` | grafici | `results/analisi_errori/figure/` |
 
-`annotations/controllo_visivo_testo.csv` è un'annotazione preliminare con un solo annotatore: **va ricontrollato a mano** prima di citarlo.
+`annotations/controllo_visivo_testo.csv` è stato controllato riga per riga dal gruppo, insieme.
 Fotogrammi, esempi e tavole mostrano passanti e targhe: restano sul computer, mai su GitHub (repository pubblico).
 
 ## Struttura

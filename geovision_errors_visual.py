@@ -9,8 +9,8 @@ di video e tempo (scelta meccanica, fatta prima di guardare). Per ognuna si dise
   letta_male     un riquadro copre il nome, ma le lettere sono sbagliate                        (errore di LETTURA)
   nome_generico  l'insegna non ha parole distintive ("Bar Gelateria"): il testo da solo non può identificarla
 
-Le annotazioni in annotations/controllo_visivo_testo.csv sono preliminari (un solo annotatore, a occhio sulle tavole): vanno
-ricontrollate a mano prima di citarle nella relazione. Non sono mai usate da nessun metodo.
+Le annotazioni in annotations/controllo_visivo_testo.csv sono state fatte a occhio sulle tavole e controllate
+riga per riga dal gruppo. Non sono mai usate da nessun metodo.
 
   python geovision_errors_visual.py tavole    -> results/analisi_errori/controllo_visivo/ (immagini: NON su GitHub)
   python geovision_errors_visual.py riassunto -> results/analisi_errori/controllo_visivo.csv
